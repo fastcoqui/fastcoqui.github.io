@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:31:54Z",
+ "updated": "2026-11-29T00:58:55Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Update 2026.38 — The Undocumented Changes",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5103/tesla-update-2026-38-the-undocumented-changes",
+   "date": "2026-11-28T21:47:00Z",
+   "snippet": "We take a look at the undocumented changes in Tesla update 2026.38. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/tesla-screen-license-plate.webp/40a7d1e572b2ed8a214f0a2856208f06/tesla-screen-license-plate.jpg"
+  },
   {
    "title": "Tap to Drive, Tap to Park: Tesla FSD V15 Update Coming Soon",
    "source": "Not a Tesla App",
@@ -94,14 +102,6 @@
    "date": "2026-11-26T22:10:00Z",
    "snippet": "Tesla registered a record 285 Cybercabs in one day, bringing its Texas total to 1,107, according to data from the Texas DMV. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/15.webp/aef7d5fb6d6344025518919d950c50b7/15.jpg"
-  },
-  {
-   "title": "Tesla Owner Adds Massaging Seats With Custom UI",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5094/tesla-owner-adds-massaging-seats-with-custom-ui",
-   "date": "2026-11-26T21:40:00Z",
-   "snippet": "Well-known Tesla tinkerer Michał Gapiński added seat massage to his Model Y using the lumbar motor, with a custom UI offering Wave, Roll, and Knead modes. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-seat-massager-mod-with-lumbar-motor-1.webp/d1e7d9e4bab7ccd6e11945373c5aa47d/tesla-seat-massager-mod-with-lumbar-motor-1.jpg"
   }
  ]
 }
