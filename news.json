@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:58:55Z",
+ "updated": "2026-11-29T22:24:45Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "What Happens If You Cut in Front of Someone at a Supercharger Queue",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5105/what-happens-if-you-cut-in-front-of-someone-at-a-supercharger-queue",
+   "date": "2026-11-29T20:02:00Z",
+   "snippet": "Skip Tesla’s Supercharger waitlist and you’ll get a warning that repeat violations could restrict your access to busy sites. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/charging/tesla-supercharger-waitlist-violation-notification.webp/4d02b6d3e4cfaae87c69c6ddb78f9151/tesla-supercharger-waitlist-violation-notification.jpg"
+  },
   {
    "title": "Tesla Update 2026.38 — The Undocumented Changes",
    "source": "Not a Tesla App",
@@ -94,14 +102,6 @@
    "date": "2026-11-27T14:45:00Z",
    "snippet": "Tesla update 2026.44.3.1 adds manual battery preconditioning for faster DC charging, with mobile controls requiring app version 4.63.0. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-battery-preconditioning-on.webp/de918e3c83920d5f0c4696b5c4947f22/tesla-battery-preconditioning-on.jpg"
-  },
-  {
-   "title": "Tesla’s Cybercab Fleet Tops 1,000 Vehicles in Texas",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5095/teslas-cybercab-fleet-tops-1000-vehicles-in-texas",
-   "date": "2026-11-26T22:10:00Z",
-   "snippet": "Tesla registered a record 285 Cybercabs in one day, bringing its Texas total to 1,107, according to data from the Texas DMV. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/15.webp/aef7d5fb6d6344025518919d950c50b7/15.jpg"
   }
  ]
 }
