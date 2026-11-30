@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:37:15Z",
+ "updated": "2026-11-30T20:42:09Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,46 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Update 2026.44.3.1 Now Leaves Climate On If Other Passengers Remain in the Vehicle",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5108/tesla-update-20264431-now-leaves-climate-on-if-other-passengers-remain-in-the-vehicle",
+   "date": "2026-11-30T19:34:00Z",
+   "snippet": "Tesla’s 2026.44.3.1 update keeps the car on when passengers stay inside, even without a key nearby, and it’s available on all models. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-update/climate-icon.jpg/259a2e341582a029a436b536ba366cc0/climate-icon.jpg"
+  },
+  {
+   "title": "EU Says Tesla FSD Approval Vote ‘Likely’ in December",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5107/eu-says-tesla-fsd-approval-vote-likely-in-december",
+   "date": "2026-11-30T18:55:00Z",
+   "snippet": "The EU is preparing a draft decision on Tesla Assisted Driving that will likely go before member states on December 15. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd/136.jpeg/944f343990ff29a21b2dee1664eeb025/136.jpg"
+  },
+  {
+   "title": "Tesla Semi charging receipt highlights major energy cost edge over diesel",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-semi-charging-major-energy-cost-edge-over-diesel/",
+   "date": "2026-11-30T18:51:56Z",
+   "snippet": "A recent charging session at Tesla’s new Megacharger for Semi in Hodgkins, Illinois, delivered 734.48 kWh to a Tesla Semi for just $161.58, a flat rate of $0.22 per kWh. The…",
+   "image": null
+  },
+  {
+   "title": "Tesla Full Self-Driving v15.0.1: the good and the bad",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-full-self-driving-v15-good-bad-review/",
+   "date": "2026-11-30T16:55:52Z",
+   "snippet": "Tesla Full Self-Driving version 15 has been out for a couple weeks now, and there is enough information out there from others, along with my own personal experiences, that shows…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
+  },
+  {
+   "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/",
+   "date": "2026-11-30T14:42:41Z",
+   "snippet": "Tesla (TSLA) stock gained 15.7% last week, its best week in 18 months, and the SpaceX merger is the reason. Shares went from $345.82 at the November 20 close to $400 on Friday…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/01/Elon-Musk-self-dealing-Tesla-Spa.jpg?quality=82&#038;strip=all&#038;w=1600"
+  },
   {
    "title": "Cybertruck All-Time Sales Revealed as Production Nears End",
    "source": "Not a Tesla App",
@@ -62,46 +102,6 @@
    "date": "2026-11-27T19:33:00Z",
    "snippet": "Tesla filed to acquire Emag, a German maker of machines for humanoid robot parts, as it scales up Optimus production. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/optimus/optimus-human-hands-3.webp/add26bc704a5fd1f8f19c8e0efca2e24/optimus-human-hands-3.jpg"
-  },
-  {
-   "title": "EU Shares Agenda for Tesla FSD Meeting With Possible Vote",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5098/eu-shares-agenda-for-tesla-fsd-meeting-with-possible-vote",
-   "date": "2026-11-27T18:12:00Z",
-   "snippet": "The EU will discuss Tesla Assisted Driving on December 15, and a vote on EU-wide approval is possible but not guaranteed. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-approval-italy.png/f263e125e3d6397060c745c4feb4d612/tesla-fsd-approval-italy.jpg"
-  },
-  {
-   "title": "Used Tesla Cybertruck prices jump after Musk kills it, one asks $150K",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/11/27/used-cybertruck-prices-jump-after-tesla-kills-it/",
-   "date": "2026-11-27T17:06:53Z",
-   "snippet": "Used Cybertruck prices are up 10 to 15% in the month since Tesla announced it would end production of its electric pickup, according to listing data from CarGurus and Visor. Some…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/used-cybertruck-cyberbeast-150790-listing.jpg?quality=82&#038;strip=all&#038;w=1516"
-  },
-  {
-   "title": "Tesla aims to bolster Optimus with newest company acquisition",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/",
-   "date": "2026-11-27T16:37:01Z",
-   "snippet": "Tesla is set to make a major acquisition as it plans to buy a more than a century-old German manufacturing systems supplier. The move targets EMAG, a specialist in precision…",
-   "image": null
-  },
-  {
-   "title": "Tesla is rolling out its biggest battery upgrade through a software update",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-rolling-out-biggest-battery-upgrade-software-update/",
-   "date": "2026-11-27T15:18:29Z",
-   "snippet": "Tesla is rolling out what is likely its biggest battery feature in years through a software update, as owners are starting to reveal the new addition is hitting their cars. Tesla…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f447.png"
-  },
-  {
-   "title": "Closer Look at Tesla's New Grouped Charger Pins in Update 2026.44 [VIDEO]",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5097/closer-look-at-teslas-new-grouped-charger-pins-in-update-202644",
-   "date": "2026-11-27T15:00:00Z",
-   "snippet": "Tesla’s 2026.44.1 update groups nearby chargers into one pin on the map and adds more third-party chargers in Europe. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-update/tesla-supercharger-cluster-pins-2026-44.png/e76fda784fa9febb8f0c77786453a234/tesla-supercharger-cluster-pins-2026-44.jpg"
   }
  ]
 }
