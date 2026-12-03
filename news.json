@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:10:42Z",
+ "updated": "2026-12-03T17:43:21Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,22 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
+   "date": "2026-12-03T16:10:26Z",
+   "snippet": "AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won’t make it to production. According to The Information, which cited two people familiar with the matter…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-AI5-chip-hero.jpeg?quality=82&#038;strip=all&#038;w=1600"
+  },
+  {
+   "title": "Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
+   "date": "2026-12-03T14:25:45Z",
+   "snippet": "Bitcoin crashed to about $51,000 on Thursday, and the two Elon Musk companies that still keep it on their balance sheets are taking a big hit. At that price, Tesla and SpaceX’s…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/05/Elon-Musk-Tesla-Money-hero.png?w=1600"
+  },
   {
    "title": "Tesla firebomber pleads guilty as US Justice Dept. publishes full details",
    "source": "Teslarati",
@@ -86,22 +102,6 @@
    "date": "2026-12-02T15:59:14Z",
    "snippet": "Tesla Full Self-Driving’s one shortcoming is that, while it will learn where you like to park generally, you still cannot choose a parking spot when the suite is operational…",
    "image": null
-  },
-  {
-   "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
-   "date": "2026-12-02T14:59:13Z",
-   "snippet": "Tesla (TSLA) shareholders have until 11:59 pm ET tonight to cast their votes for tomorrow’s annual meeting at Giga Texas. Only one item on the ballot is contested: the re-election…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla’s 2026 Shareholder Meeting: When and How to Watch",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5118/how-to-watch-teslas-2026-shareholder-meeting",
-   "date": "2026-12-02T13:00:00Z",
-   "snippet": "Watch Tesla’s 2026 shareholder meeting live from Giga Texas on X or YouTube, plus what to expect and what’s on the ballot. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-reference/amazing-abundance-roadster-event-1796220192.webp/84769255ef11940c5534a5347e54061b/amazing-abundance-roadster-event-1796220192.jpg"
   }
  ]
 }
