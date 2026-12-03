@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:27:07Z",
+ "updated": "2026-12-03T14:10:42Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -8,100 +8,100 @@
  ],
  "items": [
   {
-   "title": "How to Watch Tesla’s 2026 Shareholder Meeting",
+   "title": "Tesla firebomber pleads guilty as US Justice Dept. publishes full details",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-firebomber-guilty-us-justice/",
+   "date": "2026-12-03T05:48:47Z",
+   "snippet": "Salem man pleads guilty to firebombing Tesla dealership with Molotov cocktails, causing over $500,000 damage. The post Tesla firebomber pleads guilty as US Justice Dept. publishes…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
+  },
+  {
+   "title": "Tesla FSD v15.0.2 Release Notes",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/software-updates/version/2026.38.6.12/release-notes",
+   "date": "2026-12-03T03:11:55Z",
+   "snippet": "We take a look at the release notes and what's new in Tesla update 2026.38.6.12. Read More",
+   "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.38/fsd-supervised-v1501.png/9a3077f1f06b19defc512d2d85b0d373/fsd-supervised-v1501.jpg"
+  },
+  {
+   "title": "Tesla Adds Supercharger Voting to the Tesla App",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app",
+   "date": "2026-12-03T02:17:00Z",
+   "snippet": "Supercharger Voting is now in the Tesla app under Charging > Badges, with automatic login and up to five votes per round. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-supercharger-voting.webp/daa77371f9312fc6dd85f7f17f4c5108/tesla-app-supercharger-voting.jpg"
+  },
+  {
+   "title": "Tesla Robotaxis Have Surpassed 10 Million Autonomous Miles",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/817581/tesla-robotaxi-10-million-miles/",
+   "date": "2026-12-03T00:03:37Z",
+   "snippet": "Its service area has now expanded in Austin plus the Cybercab soon arrives in Miami.",
+   "image": "https://cdn.motor1.com/images/mgl/9mWZXv/s3/tesla-cybercab-robotaxi.jpg"
+  },
+  {
+   "title": "Tesla to Launch Cybercab Rides in Miami on December 10",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5121/tesla-to-launch-cybercab-rides-in-miami-on-december-10",
+   "date": "2026-12-02T23:12:00Z",
+   "snippet": "Tesla will launch Cybercab rides in Miami on December 10, its first Cybercab city outside Texas, with up to 250 Cybercabs. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab-launch-miami-december-10-hero.webp/284358259fa6d4c7985444d5c72060de/cybercab-launch-miami-december-10-hero.jpg"
+  },
+  {
+   "title": "Tesla Expands Austin Robotaxi Service Area by More Than 50%",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5120/tesla-expands-austin-robotaxi-service-area-by-more-than-50",
+   "date": "2026-12-02T21:51:00Z",
+   "snippet": "Tesla’s Austin Robotaxi area grows 56% to 689 square miles, now covering Round Rock, ahead of Tesla's annual shareholder meeting. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-robotaxi-austin-geofence-old-vs-new-december-2-2026.webp/7f26bb43e526a78376ccee5c0a316bd1/tesla-robotaxi-austin-geofence-old-vs-new-december-2-2026.jpg"
+  },
+  {
+   "title": "Edmunds Names Tesla Model 3 Its Top Rated Electric Car for 2027",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5119/edmunds-names-tesla-model-3-its-top-rated-electric-car-for-2027",
+   "date": "2026-12-02T20:55:00Z",
+   "snippet": "Edmunds names the 2027 Tesla Model 3 its Top Rated Electric Car for the fifth time, with an 8.4/10 score. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/large.jpg/c41ca221ff62e59f5ec0c4e15bfdba3a/large.jpg"
+  },
+  {
+   "title": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+   "date": "2026-12-02T20:11:09Z",
+   "snippet": "Terafab, the chip venture SpaceX and Tesla launched in March, is already behind schedule. Delivery of a key ASML lithography machine has been pushed back because the facility…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/08/Tesla-SpaceX-terafab.jpeg?quality=82&#038;strip=all&#038;w=1600"
+  },
+  {
+   "title": "Tesla Cybertruck gets a big upgrade ahead of its unfortunate ending",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-cybertruck-big-upgrade-ahead-unfortunate-ending/",
+   "date": "2026-12-02T17:07:55Z",
+   "snippet": "Tesla Cybertruck is receiving one final significant upgrade even as production approaches its end. Tesla announced recently that even tighter turns are now rolling out to new…",
+   "image": null
+  },
+  {
+   "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-fsd-pick-your-parking-spot-this-weekend/",
+   "date": "2026-12-02T15:59:14Z",
+   "snippet": "Tesla Full Self-Driving’s one shortcoming is that, while it will learn where you like to park generally, you still cannot choose a parking spot when the suite is operational…",
+   "image": null
+  },
+  {
+   "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/",
+   "date": "2026-12-02T14:59:13Z",
+   "snippet": "Tesla (TSLA) shareholders have until 11:59 pm ET tonight to cast their votes for tomorrow’s annual meeting at Giga Texas. Only one item on the ballot is contested: the re-election…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&#038;strip=all&#038;w=1600"
+  },
+  {
+   "title": "Tesla’s 2026 Shareholder Meeting: When and How to Watch",
    "source": "Not a Tesla App",
    "link": "https://www.notateslaapp.com/news/5118/how-to-watch-teslas-2026-shareholder-meeting",
    "date": "2026-12-02T13:00:00Z",
    "snippet": "Watch Tesla’s 2026 shareholder meeting live from Giga Texas on X or YouTube, plus what to expect and what’s on the ballot. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/2026-annual-shareholder-meeting-hero.webp/6ded71d060f8e91c050bdbb9038cd3b8/2026-annual-shareholder-meeting-hero.jpg"
-  },
-  {
-   "title": "Welcome to Vice City: Tesla Cybercab gets a Miami launch date",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
-   "date": "2026-12-02T06:29:40Z",
-   "snippet": "Tesla teases a December 10 date for Cybercab in Miami, its first city outside Texas. The post Welcome to Vice City: Tesla Cybercab gets a Miami launch date appeared first on…",
-   "image": null
-  },
-  {
-   "title": "Tesla's Next FSD V15 Update Could Arrive This Weekend, Says Musk",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5117/teslas-next-fsd-v15-update-could-arrive-this-weekend-says-musk",
-   "date": "2026-12-02T04:34:00Z",
-   "snippet": "Musk says the next FSD v15 update with more parking improvements is “hopefully” coming this weekend. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-22.webp/3a6bedf3124712b57d0c61cf11c958b6/tesla-reality-view-22.jpg"
-  },
-  {
-   "title": "Tesla’s Fremont Factory Builds Its 4 Millionth Vehicle",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5116/teslas-fremont-factory-builds-its-4-millionth-vehicle",
-   "date": "2026-12-01T22:11:00Z",
-   "snippet": "Tesla’s Fremont Factory has built its 4 millionth vehicle, about 40% of all Teslas ever produced. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-4000000-vehicles-built-at-fremont.webp/76409d343ffca4f19056825166d15bd8/tesla-4000000-vehicles-built-at-fremont.jpg"
-  },
-  {
-   "title": "More FSD V15 Parking Improvements Coming in Next Release",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release",
-   "date": "2026-12-01T20:54:00Z",
-   "snippet": "Tesla FSD engineer Phil Duan confirms more parking improvements are coming in the next FSD v15 release. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-27.webp/9ab935ec864828adf9a3d0614a08071d/tesla-reality-view-27.jpg"
-  },
-  {
-   "title": "Tesla Cybertruck Is the Fastest-Selling Used Truck in the U.S.",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5114/tesla-cybertruck-is-the-fastest-selling-used-truck-in-the-us",
-   "date": "2026-12-01T20:18:00Z",
-   "snippet": "The Cybertruck was the fastest-selling used truck in October at 39.1 days, according to iSeeCars, ahead of the Maverick hybrid and R1T. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/cybertruck/tesla-cybercab-spacex-fleet.png/e834c10ee13fbe33a7e246610b1b7f75/tesla-cybercab-spacex-fleet.jpg"
-  },
-  {
-   "title": "Tesla FSD’s Reality View will get a ‘point and go’ feature soon",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-fsd-reality-view-point-and-go-feature-soon/",
-   "date": "2026-12-01T19:33:53Z",
-   "snippet": "Tesla Full Self-Driving’s new “Reality View” is set to get a new feature that Elon Musk says will act like a “point and go” gesture to enable seamless travel in areas where…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
-  },
-  {
-   "title": "The Top 3 Features Tesla Owners Want Most for November 2026",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5113/the-top-3-features-tesla-owners-want-most-for-november-2026",
-   "date": "2026-12-01T16:58:00Z",
-   "snippet": "The top feature requests for Teslas for November 2026. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/feature-request-tesla-app-store.webp/ccc6a1cf78a4bf3b4ac2d71fb62aae9e/feature-request-tesla-app-store.jpg"
-  },
-  {
-   "title": "Tesla Patents Brake-by-Wire System That Eliminates Hydraulics",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5112/tesla-patents-brake-by-wire-system-that-eliminates-hydraulics",
-   "date": "2026-12-01T16:34:00Z",
-   "snippet": "Tesla patents a fully electronic brake-by-wire system with independent controllers, redundant power supplies, and multiple electrical fail-safes. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab-brake-by-wire.webp/f73386159fb6846f6c622667cc5ab16f/cybercab-brake-by-wire.jpg"
-  },
-  {
-   "title": "Tesla registration figures in Europe will shock you",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-registration-figures-europe-will-shock-you-november-2026/",
-   "date": "2026-12-01T15:21:10Z",
-   "snippet": "Tesla’s registration figures in Europe for the month of November might shock you, as some markets that were previously noted as weak for the automaker outperformed expectations…",
-   "image": null
-  },
-  {
-   "title": "Tesla delivers 4 Semis to RoadEx, an 80-truck LA port drayage fleet",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/01/tesla-semi-delivery-roadex-america-port-drayage/",
-   "date": "2026-12-01T14:26:42Z",
-   "snippet": "RoadEx America, a drayage company with 80 trucks hauling containers out of the ports of Los Angeles and Long Beach, just took delivery of its first four Tesla Semi electric…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/09/tesla-semi-customer-deliveries.jpg?quality=82&#038;strip=all&#038;w=1200"
-  },
-  {
-   "title": "Tesla's 2026 Holiday Update: What to Expect This Christmas — Part 2",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5090/teslas-2026-holiday-update-what-to-expect-this-christmas-part-2",
-   "date": "2026-12-01T13:00:00Z",
-   "snippet": "We continue our list of what could arrive in Tesla’s 2026 Holiday Update. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-reference/nata-holiday.webp/9ff5128f0e257f2d7828d57fb5c4de20/nata-holiday.jpg"
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-reference/amazing-abundance-roadster-event-1796220192.webp/84769255ef11940c5534a5347e54061b/amazing-abundance-roadster-event-1796220192.jpg"
   }
  ]
 }
