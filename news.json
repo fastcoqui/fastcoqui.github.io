@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:03:49Z",
+ "updated": "2026-12-04T20:11:47Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,54 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "2026 Tesla Shareholder Meeting Recap: Optimus, FSD, Cybercab & More",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
+   "date": "2026-12-04T20:00:00Z",
+   "snippet": "Everything Tesla announced at its 2026 shareholder meeting, from FSD and Cybercab to Optimus, AI5, and the Cybertruck. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-reference/amazing-abundance-roadster-event-1796411798.webp/ae95222a529f0c45eca4d09148bf84ad/amazing-abundance-roadster-event-1796411798.jpg"
+  },
+  {
+   "title": "Elon Musk confirms Tesla Cybertruck v2, but it isn’t what you think",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
+   "date": "2026-12-04T19:21:40Z",
+   "snippet": "Tesla CEO Elon Musk just confirmed that the company will have a Cybertruck v2, but the entire idea of it will surprise you. Musk stated on X today that Tesla would one day have…",
+   "image": null
+  },
+  {
+   "title": "Tesla Assisted Driving gets partial approval in China, but it’s still hands-on",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
+   "date": "2026-12-04T17:13:34Z",
+   "snippet": "Tesla Assisted Driving, which is known as Full Self-Driving in the United States, received partial approval for operation in China, but there are some distinct differences between…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1e8-1f1f3.png"
+  },
+  {
+   "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/",
+   "date": "2026-12-04T17:01:33Z",
+   "snippet": "Elon Musk admitted at Tesla’s annual shareholder meeting that the self-driving computer in roughly 4 million Tesla vehicles, Hardware 3 (HW3), has a hardware bug. He said a flaw…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2019/07/Tesla-computer-hardware-3-e1564566732949.jpeg?quality=82&#038;strip=all&#038;w=1200"
+  },
+  {
+   "title": "Tesla’s ‘partial’ China approval: $9,600 for hands-on, older FSD v14",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/",
+   "date": "2026-12-04T15:04:42Z",
+   "snippet": "Tesla started pushing its “Full Self-Driving” software to owners in China today, selling it as “Tesla Assisted Driving” for ¥64,000 ($9,600). Only 10 vehicle configurations…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/02/Tesla-FSd-China.png?w=1600"
+  },
+  {
+   "title": "Tesla expands Austin Robotaxi geofence to include major suburbs",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/",
+   "date": "2026-12-04T13:24:35Z",
+   "snippet": "Tesla has once again expanded its geofence for the Robotaxi platform in Austin, Texas, which now spans 690 square miles. On December 2, Tesla revealed a new a map of Austin…",
+   "image": null
+  },
   {
    "title": "Tesla FSD HW3 owners got the Elon Musk answer they’ve waited for",
    "source": "Teslarati",
@@ -16,7 +64,7 @@
    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
   },
   {
-   "title": "Optimus Will Be 80% of Tesla’s Future Revenue, Says Musk",
+   "title": "Optimus Will Be 80% of Tesla’s Future Revenue, Consumer Vehicles Less Than 5%, Says Musk",
    "source": "Not a Tesla App",
    "link": "https://www.notateslaapp.com/news/5129/musk-optimus-will-be-80-of-teslas-future-revenue",
    "date": "2026-12-04T01:59:00Z",
@@ -40,68 +88,20 @@
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/MKBHD-Tesla-Cybercan-Elon-Musk.jpg?quality=82&#038;strip=all&#038;w=1600"
   },
   {
+   "title": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/",
+   "date": "2026-12-03T23:01:38Z",
+   "snippet": "Musk said Tesla hasn't yet finished the software required for a personally owned Cybercab not to get stuck yet.",
+   "image": "https://cdn.motor1.com/images/mgl/9mWZXv/s3/tesla-cybercab-robotaxi.jpg"
+  },
+  {
    "title": "Musk Says No Plans for Tesla App Store, but Screen Mirroring Is Coming",
    "source": "Not a Tesla App",
    "link": "https://www.notateslaapp.com/news/5127/elon-musk-talks-about-making-a-tesla-app-store",
    "date": "2026-12-03T22:54:00Z",
    "snippet": "Musk says there are no plans for a Tesla app store yet, but phone and laptop screen projection is coming. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/feature-request-tesla-app-store.webp/ccc6a1cf78a4bf3b4ac2d71fb62aae9e/feature-request-tesla-app-store.jpg"
-  },
-  {
-   "title": "Elon Musk weighs Tesla Cybertruck vs. Cybercab argument at Shareholder Meeting",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/elon-musk-weighs-tesla-cybertruck-vs-cybercab-argument-shareholder-meeting/",
-   "date": "2026-12-03T22:46:16Z",
-   "snippet": "Elon Musk took some time at the 2026 Tesla Shareholder Meeting to openly weigh the Cybertruck vs. Cybercab argument, and whether maximizing shareholder value is more important…",
-   "image": null
-  },
-  {
-   "title": "Musk: Tesla Has 1.7M FSD Customers, EU Approval Likely This Month",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5126/musk-tesla-has-17m-fsd-customers-eu-approval-this-month",
-   "date": "2026-12-03T22:14:00Z",
-   "snippet": "Musk says Tesla has over 1.7 million FSD customers and expects EU and China approval this month. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd_giftcard-1790711572.jpg/2007acb44a5e2531b9b75042b4a2ae2c/fsd_giftcard-1790711572.jpg"
-  },
-  {
-   "title": "Musk leaves door open to saving Tesla Cybertruck after pushback",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting/",
-   "date": "2026-12-03T21:34:23Z",
-   "snippet": "Elon Musk addressed the Cybertruck’s end at Tesla’s annual shareholder meeting today, after shareholders in the room made it clear they weren’t happy about it. He defended the…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/10/Cybertruck_34-e1793032990825.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla’s 2026 Shareholder Meeting: Watch Replay",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5118/how-to-watch-teslas-2026-shareholder-meeting",
-   "date": "2026-12-03T20:43:00Z",
-   "snippet": "Watch Tesla’s 2026 shareholder meeting live from Giga Texas on X or YouTube, plus what to expect and what’s on the ballot. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-reference/amazing-abundance-roadster-event-1796220192.webp/84769255ef11940c5534a5347e54061b/amazing-abundance-roadster-event-1796220192.jpg"
-  },
-  {
-   "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
-   "date": "2026-12-03T20:38:53Z",
-   "snippet": "A California judge has sided with the state in its race discrimination case against Tesla. In a tentative decision, Judge Peter Borkon found that discrimination against Black…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2020/04/tesla-fremont-1200.jpg?quality=82&#038;strip=all&#038;w=1200"
-  },
-  {
-   "title": "Musk: Tesla Cybercabs to Start Driving on Highways Soon",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5125/musk-tesla-cybercabs-to-start-driving-on-highways-soon",
-   "date": "2026-12-03T18:49:00Z",
-   "snippet": "Musk confirms Tesla Robotaxi highway operations are coming soon, which could put the Cybercab on highways for the first time. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab-2.webp/cfc30d1a1b7ea83d9ff89bb896c64bf7/cybercab-2.jpg"
-  },
-  {
-   "title": "Tesla Reportedly Cancels Next-Gen AI4.5 FSD Computer",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5124/tesla-reportedly-cancels-next-gen-ai45-fsd-computer",
-   "date": "2026-12-03T17:48:00Z",
-   "snippet": "Tesla has reportedly canceled its AI4.5 FSD computer over memory bandwidth issues, though Tesla is yet to confirm the decision. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/hardware/ai4-chip-hardware.webp/05de79ca973273cf526f21e496776305/ai4-chip-hardware.jpg"
   }
  ]
 }
