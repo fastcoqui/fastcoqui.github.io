@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:35:07Z",
+ "updated": "2026-12-05T16:43:59Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,54 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla’s Robovan Diner is coming to Superchargers, with one big catch",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-robovan-diner-supercharger/",
+   "date": "2026-12-05T16:34:19Z",
+   "snippet": "Tesla built a Robovan style mobile diner. Elon Musk named it. It's headed to Superchargers. The post Tesla’s Robovan Diner is coming to Superchargers, with one big catch appeared…",
+   "image": null
+  },
+  {
+   "title": "Musk Reveals HW3 Bug That Crippled Performance: What’s Next for HW3 FSD Owners?",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5139/musk-reveals-hw3-bug-that-crippled-performance-whats-next-for-hw3-fsd-owners",
+   "date": "2026-12-05T16:23:00Z",
+   "snippet": "A hardware bug cut HW3’s memory bandwidth to 1/8 of AI4’s. Here’s what it means for HW3 FSD owners waiting on upgrades. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/hardware/model-3-hardware.webp/89c8cb3a0af9acdc7c372ec81afeeea3/model-3-hardware.jpg"
+  },
+  {
+   "title": "Tesla Raises Model Y L Price & Cybertruck Order Fee",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5137/tesla-raises-model-y-l-price-cybertruck-order-fee",
+   "date": "2026-12-05T15:23:00Z",
+   "snippet": "The Model Y L Launch Series rises to $63,990 and the Cybertruck order fee jumps to $1,000, with deliveries pushed into 2027. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/model-y-2025/model-y-l/model-y-l-autumn.webp/f0e7cc85ced9014c1a45d19aacebaeb7/model-y-l-autumn.jpg"
+  },
+  {
+   "title": "Tesla’s Mobile Robovan Diner Is Coming to Superchargers",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5135/teslas-mobile-robovan-diner-is-coming-to-superchargers",
+   "date": "2026-12-05T15:00:00Z",
+   "snippet": "Tesla plans to bring its Cybertruck-powered Robovan diner, which Musk calls the “Cyberdiner,” to select Superchargers. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robovan/tesla-robovan-diner-shareholder-meeting.png/9ebf73983a9aa9494067f94325e33e4a/tesla-robovan-diner-shareholder-meeting.jpg"
+  },
+  {
+   "title": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+   "date": "2026-12-05T14:31:39Z",
+   "snippet": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland. It’s going to be a busy one, too…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/watt_ev_MAIN.jpg?quality=82&#038;strip=all&#038;w=1600"
+  },
+  {
+   "title": "NHTSA Rejects Petition to Recall 2.2 Million Tesla Vehicles",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5136/nhtsa-rejects-petition-to-recall-22-million-tesla-vehicles",
+   "date": "2026-12-05T14:21:00Z",
+   "snippet": "NHTSA closed a petition to recall 2.2 million Teslas over unintended acceleration, blaming driver error. Two Cybercab probes are still open, though. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/multiple-models/group_65.jpg/eae5cbf5cb0e12585c562077bb8a9e25/group_65.jpg"
+  },
   {
    "title": "Tesla Launches $195 Cybertruck Console Bridge",
    "source": "Not a Tesla App",
@@ -54,54 +102,6 @@
    "date": "2026-12-04T17:13:34Z",
    "snippet": "Tesla Assisted Driving, which is known as Full Self-Driving in the United States, received partial approval for operation in China, but there are some distinct differences between…",
    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1e8-1f1f3.png"
-  },
-  {
-   "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/",
-   "date": "2026-12-04T17:01:33Z",
-   "snippet": "Elon Musk admitted at Tesla’s annual shareholder meeting that the self-driving computer in roughly 4 million Tesla vehicles, Hardware 3 (HW3), has a hardware bug. He said a flaw…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2019/07/Tesla-computer-hardware-3-e1564566732949.jpeg?quality=82&#038;strip=all&#038;w=1200"
-  },
-  {
-   "title": "Tesla’s ‘partial’ China approval: $9,600 for hands-on, older FSD v14",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/",
-   "date": "2026-12-04T15:04:42Z",
-   "snippet": "Tesla started pushing its “Full Self-Driving” software to owners in China today, selling it as “Tesla Assisted Driving” for ¥64,000 ($9,600). Only 10 vehicle configurations…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/02/Tesla-FSd-China.png?w=1600"
-  },
-  {
-   "title": "Tesla expands Austin Robotaxi geofence to include major suburbs",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/",
-   "date": "2026-12-04T13:24:35Z",
-   "snippet": "Tesla has once again expanded its geofence for the Robotaxi platform in Austin, Texas, which now spans 690 square miles. On December 2, Tesla revealed a new a map of Austin…",
-   "image": null
-  },
-  {
-   "title": "Tesla FSD HW3 owners got the Elon Musk answer they’ve waited for",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/",
-   "date": "2026-12-04T05:32:25Z",
-   "snippet": "Musk says HW3 FSD buyers get transfers and discounts as Tesla eyes EU, China approvals. The post Tesla FSD HW3 owners got the Elon Musk answer they’ve waited for appeared first on…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
-  },
-  {
-   "title": "Optimus Will Be 80% of Tesla’s Future Revenue, Consumer Vehicles Less Than 5%, Says Musk",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5129/musk-optimus-will-be-80-of-teslas-future-revenue",
-   "date": "2026-12-04T01:59:00Z",
-   "snippet": "Musk says Optimus will be 80% of Tesla’s revenue, Robotaxi 15%, and everything else 5%, with scaled robot production by late 2027. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/optimus/optimus-human-hands-2.webp/33dcaf6b89878453a59f0426bc1c60b0/optimus-human-hands-2.jpg"
-  },
-  {
-   "title": "Musk Says FSD Transfers Are Coming Back for HW3 Owners",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5128/musk-says-fsd-transfers-are-coming-back-for-hw3-owners",
-   "date": "2026-12-04T00:44:00Z",
-   "snippet": "Musk says HW3 owners who bought FSD will be able to transfer it to a new Tesla, possibly with a discount for waiting. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2023/fsd-beta-v11.3-1.jpg/812d6091aaf23e44d73de4be9e85e484/fsd-beta-v11.3-1.jpg"
   }
  ]
 }
