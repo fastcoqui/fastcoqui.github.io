@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:11:47Z",
+ "updated": "2026-12-05T05:35:07Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,30 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Launches $195 Cybertruck Console Bridge",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5134/tesla-launches-195-cybertruck-console-bridge",
+   "date": "2026-12-04T23:35:00Z",
+   "snippet": "Tesla’s new $195 Cybertruck Center Console Bridge adds two storage compartments as the truck heads toward its end-of-summer 2027 finale. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/cybertruck/cybertruck-center-console-bridge-1.png/e044213e6c1aa211e1d8f2daa9018ecc/cybertruck-center-console-bridge-1.jpg"
+  },
+  {
+   "title": "Musk Hints At CarPlay-Like Phone Projection For Teslas",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/817848/tesla-carplay-screen-mirroring-feature/",
+   "date": "2026-12-04T21:56:45Z",
+   "snippet": "A custom in-car app store isn't in the works, but Elon Musk says that Tesla is working on screen mirroring for its cars.",
+   "image": "https://cdn.motor1.com/images/mgl/P3V9w4/s3/tesla-fsd-v15.jpg"
+  },
+  {
+   "title": "Tesla FSD V14 Finally Starts Rolling Out in China",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5132/tesla-fsd-v14-finally-starts-rolling-out-in-china",
+   "date": "2026-12-04T20:56:00Z",
+   "snippet": "FSD v14.3.8 is rolling out in China after Tesla reportedly secured partial approval. It costs 64,000 yuan, with no subscription available yet. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v14-ui.webp/0527c768d39954fea0ff5eb4fb506ce5/fsd-v14-ui.jpg"
+  },
   {
    "title": "2026 Tesla Shareholder Meeting Recap: Optimus, FSD, Cybercab & More",
    "source": "Not a Tesla App",
@@ -78,30 +102,6 @@
    "date": "2026-12-04T00:44:00Z",
    "snippet": "Musk says HW3 owners who bought FSD will be able to transfer it to a new Tesla, possibly with a discount for waiting. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/2023/fsd-beta-v11.3-1.jpg/812d6091aaf23e44d73de4be9e85e484/fsd-beta-v11.3-1.jpg"
-  },
-  {
-   "title": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
-   "date": "2026-12-04T00:41:14Z",
-   "snippet": "Elon Musk told shareholders at Tesla’s 2026 annual meeting today that the company is selling its first Cybercabs this month “partly to fulfill a personal bet.” That’s his…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/MKBHD-Tesla-Cybercan-Elon-Musk.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/",
-   "date": "2026-12-03T23:01:38Z",
-   "snippet": "Musk said Tesla hasn't yet finished the software required for a personally owned Cybercab not to get stuck yet.",
-   "image": "https://cdn.motor1.com/images/mgl/9mWZXv/s3/tesla-cybercab-robotaxi.jpg"
-  },
-  {
-   "title": "Musk Says No Plans for Tesla App Store, but Screen Mirroring Is Coming",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5127/elon-musk-talks-about-making-a-tesla-app-store",
-   "date": "2026-12-03T22:54:00Z",
-   "snippet": "Musk says there are no plans for a Tesla app store yet, but phone and laptop screen projection is coming. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/feature-request-tesla-app-store.webp/ccc6a1cf78a4bf3b4ac2d71fb62aae9e/feature-request-tesla-app-store.jpg"
   }
  ]
 }
