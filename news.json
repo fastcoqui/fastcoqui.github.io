@@ -1,20 +1,11 @@
 {
- "updated": "2026-12-05T16:43:59Z",
+ "updated": "2026-12-06T01:23:46Z",
  "sources": [
   "Electrek",
-  "Teslarati",
   "Not a Tesla App",
   "InsideEVs"
  ],
  "items": [
-  {
-   "title": "Tesla’s Robovan Diner is coming to Superchargers, with one big catch",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-robovan-diner-supercharger/",
-   "date": "2026-12-05T16:34:19Z",
-   "snippet": "Tesla built a Robovan style mobile diner. Elon Musk named it. It's headed to Superchargers. The post Tesla’s Robovan Diner is coming to Superchargers, with one big catch appeared…",
-   "image": null
-  },
   {
    "title": "Musk Reveals HW3 Bug That Crippled Performance: What’s Next for HW3 FSD Owners?",
    "source": "Not a Tesla App",
@@ -88,20 +79,28 @@
    "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-reference/amazing-abundance-roadster-event-1796411798.webp/ae95222a529f0c45eca4d09148bf84ad/amazing-abundance-roadster-event-1796411798.jpg"
   },
   {
-   "title": "Elon Musk confirms Tesla Cybertruck v2, but it isn’t what you think",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
-   "date": "2026-12-04T19:21:40Z",
-   "snippet": "Tesla CEO Elon Musk just confirmed that the company will have a Cybertruck v2, but the entire idea of it will surprise you. Musk stated on X today that Tesla would one day have…",
-   "image": null
+   "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/",
+   "date": "2026-12-04T17:01:33Z",
+   "snippet": "Elon Musk admitted at Tesla’s annual shareholder meeting that the self-driving computer in roughly 4 million Tesla vehicles, Hardware 3 (HW3), has a hardware bug. He said a flaw…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2019/07/Tesla-computer-hardware-3-e1564566732949.jpeg?quality=82&#038;strip=all&#038;w=1200"
   },
   {
-   "title": "Tesla Assisted Driving gets partial approval in China, but it’s still hands-on",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
-   "date": "2026-12-04T17:13:34Z",
-   "snippet": "Tesla Assisted Driving, which is known as Full Self-Driving in the United States, received partial approval for operation in China, but there are some distinct differences between…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1e8-1f1f3.png"
+   "title": "Tesla’s ‘partial’ China approval: $9,600 for hands-on, older FSD v14",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/",
+   "date": "2026-12-04T15:04:42Z",
+   "snippet": "Tesla started pushing its “Full Self-Driving” software to owners in China today, selling it as “Tesla Assisted Driving” for ¥64,000 ($9,600). Only 10 vehicle configurations…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/02/Tesla-FSd-China.png?w=1600"
+  },
+  {
+   "title": "Optimus Will Be 80% of Tesla’s Future Revenue, Consumer Vehicles Less Than 5%, Says Musk",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5129/musk-optimus-will-be-80-of-teslas-future-revenue",
+   "date": "2026-12-04T01:59:00Z",
+   "snippet": "Musk says Optimus will be 80% of Tesla’s revenue, Robotaxi 15%, and everything else 5%, with scaled robot production by late 2027. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/optimus/optimus-human-hands-2.webp/33dcaf6b89878453a59f0426bc1c60b0/optimus-human-hands-2.jpg"
   }
  ]
 }
