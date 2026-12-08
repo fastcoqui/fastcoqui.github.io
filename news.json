@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:15:55Z",
+ "updated": "2026-12-08T09:20:44Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Cybercab’s hidden Starlink feature is coming to riders",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders/",
+   "date": "2026-12-08T06:34:52Z",
+   "snippet": "Elon Musk says Cybercab riders will get Starlink WiFi on their devices, everywhere they ride. The post Tesla Cybercab’s hidden Starlink feature is coming to riders appeared first…",
+   "image": null
+  },
   {
    "title": "Tesla to Launch Robotaxi in Las Vegas and Arizona Soon",
    "source": "Not a Tesla App",
@@ -94,14 +102,6 @@
    "date": "2026-12-07T08:29:14Z",
    "snippet": "The company’s Shanghai Gigafactory has built no fewer than five million cars since opening in 2019.",
    "image": "https://cdn.motor1.com/images/mgl/Znlxoz/s3/tesla-china-s-five-millionth-vehicle.jpg"
-  },
-  {
-   "title": "FSD 14.3.13 Europe Release Notes (Update 2026.45.3.1)",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/software-updates/version/2026.45.3.1/release-notes",
-   "date": "2026-12-06T18:40:00Z",
-   "snippet": "We take a look at the release notes and what's new in Tesla update 2026.45.3.1. Read More",
-   "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.45/tesla-assisted-driving.png/6ee578a3c76bfc957408c1bfbddfc0e7/tesla-assisted-driving.jpg"
   }
  ]
 }
