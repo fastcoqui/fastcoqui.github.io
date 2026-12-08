@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:20:44Z",
+ "updated": "2026-12-08T22:55:09Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -8,100 +8,100 @@
  ],
  "items": [
   {
-   "title": "Tesla Cybercab’s hidden Starlink feature is coming to riders",
+   "title": "Tesla Announces 2026 Holiday Update: FSD V15, Grok on Intel, Car Decals & More",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more",
+   "date": "2026-12-08T21:30:00Z",
+   "snippet": "Tesla’s 2026 Holiday Update adds FSD v15, Grok on Intel, Grok texting, decals, XL font, HBO Max, and more. Here’s which cars get what. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/2026-holiday-update-hero.webp/f20c98aabc81d54857714bb9848e8838/2026-holiday-update-hero.jpg"
+  },
+  {
+   "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+   "date": "2026-12-08T21:07:06Z",
+   "snippet": "Tesla has unveiled its 2026 Holiday Update, and “Full Self-Driving” v15 sits at the top of the list. Older Model 3 and Model Y vehicles with Intel chips also finally get Grok. The…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-holiday-update-2026-featured.jpg?quality=82&#038;strip=all&#038;w=1600"
+  },
+  {
+   "title": "Tesla Diner Is Getting a 15-Foot Neon Sign",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5155/tesla-diner-is-getting-a-15-foot-neon-sign",
+   "date": "2026-12-08T20:29:00Z",
+   "snippet": "Tesla filed permits for a 15-foot neon lightning bolt sign at the Hollywood Diner. Here’s what it looks like and where it’ll go. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-diner-sign.webp/47ad97ebae228ba4d0e314739be8148b/tesla-diner-sign.jpg"
+  },
+  {
+   "title": "Tesla’s latest FSD release will ride-hail you ‘with superhuman safety’: Elon Musk",
    "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders/",
-   "date": "2026-12-08T06:34:52Z",
-   "snippet": "Elon Musk says Cybercab riders will get Starlink WiFi on their devices, everywhere they ride. The post Tesla Cybercab’s hidden Starlink feature is coming to riders appeared first…",
+   "link": "https://www.teslarati.com/teslas-latest-fsd-release-will-ride-hail-you-superhuman-safety-elon-musk/",
+   "date": "2026-12-08T20:18:53Z",
+   "snippet": "Tesla’s latest Full Self-Driving release will be able to drop you off at a destination, drive itself back home, and park in your garage “with superhuman safety,” CEO Elon Musk…",
    "image": null
   },
   {
-   "title": "Tesla to Launch Robotaxi in Las Vegas and Arizona Soon",
+   "title": "Tesla Weighs Intel as a Backup for AI Chip Production if TERAFAB Runs Late",
    "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5149/tesla-to-launch-robotaxi-in-las-vegas-and-arizona-soon",
-   "date": "2026-12-07T19:56:00Z",
-   "snippet": "Musk says Robotaxi is coming to Las Vegas and Arizona soon. Here’s what Tesla has done to prepare for both launches. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab_72.webp/936aa5dc86d5dc6f91c9c21b913ae785/cybercab_72.jpg"
+   "link": "https://www.notateslaapp.com/news/5154/tesla-weighs-intel-as-a-backup-for-ai-chip-production-if-terafab-runs-late",
+   "date": "2026-12-08T20:01:00Z",
+   "snippet": "Tesla has reportedly discussed making AI chips in Intel’s factories if its Texas TERAFAB project falls behind. No backup production deal has been announced. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/intel-hero-image-3.webp/b8f2855dae61d5134360c7cb7c528e87/intel-hero-image-3.jpg"
   },
   {
-   "title": "Tesla Doubles Miami Robotaxi Area, Now Covers Miami Beach",
+   "title": "Tesla Debuts First FSD Simulator and Grok Booth at Store",
    "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5148/tesla-doubles-miami-robotaxi-area-now-covers-miami-beach",
-   "date": "2026-12-07T19:25:00Z",
-   "snippet": "Tesla expanded Miami Robotaxi coverage by 110% to 125 square miles, adding Miami Beach ahead of Thursday’s Cybercab launch in the city. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-robotaxi-miami-geofence-expansion-december-7-2026.webp/e645e6da5934ccddd85a62b7cd6d1d34/tesla-robotaxi-miami-geofence-expansion-december-7-2026.jpg"
+   "link": "https://www.notateslaapp.com/news/5153/tesla-debuts-first-fsd-simulator-at-store",
+   "date": "2026-12-08T19:12:00Z",
+   "snippet": "Tesla’s new FSD simulator puts visitors in a roofless Model Y with Reality View and a wraparound screen showing real FSD drives. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-simulator-santana-row-hero.png/568134e2c4f713c0896b29a6299cbd83/fsd-simulator-santana-row-hero.jpg"
   },
   {
-   "title": "Tesla And SpaceX Aren't Merging After All",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/817998/tesla-spacex-merger-dead-sec/",
-   "date": "2026-12-07T18:56:33Z",
-   "snippet": "Tesla and SpaceX have officially called off what would have been the largest corporate merger in history.",
-   "image": "https://cdn.motor1.com/images/mgl/QemKY9/s3/tesla-cybertruck-towing-spacex-rocket-engine-source-starship-gazer-youtube.jpg"
-  },
-  {
-   "title": "Tesla Starts Rolling Out FSD v14.3.13 in Europe",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5147/tesla-starts-rolling-out-fsd-v14313-in-europe",
-   "date": "2026-12-07T17:46:00Z",
-   "snippet": "FSD v14.3.13 is rolling out in Europe with 20% faster reactions, but several NA features are missing. EU-wide approval could come this month. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-approved-in-czechia.webp/cae200bdf240fd47d64b5de0f742f46c/tesla-fsd-approved-in-czechia.jpg"
-  },
-  {
-   "title": "Tesla May Build Autonomous Airstream: Franz Says 'Let's Talk'",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5146/tesla-may-build-autonomous-airstream-franz-says-lets-talk",
-   "date": "2026-12-07T16:15:00Z",
-   "snippet": "Musk called an autonomous Airstream “pretty cool.” After Airstream reached out, Tesla designer Franz von Holzhausen replied, “Let’s talk!” Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robovan/robovan-airstream-concept.webp/6c21b57fdf6950e8be6f109fc03d63a9/robovan-airstream-concept.jpg"
-  },
-  {
-   "title": "Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/07/tesla-fsd-china-debut-pillars-red-lights-lawyers/",
-   "date": "2026-12-07T16:07:35Z",
-   "snippet": "It took Tesla’s “Full Self-Driving” less than three days in China to rack up a guardrail strike, a pillar crash, a string of red lights and a detour onto a pedestrian street, all…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Tesla-FSD-China-hit-pillar.jpeg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla and SpaceX call off merger talks officially",
+   "title": "Elon Musk hilariously breaks silence on Tesla-SpaceX merger termination",
    "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
-   "date": "2026-12-07T14:53:18Z",
-   "snippet": "Tesla and SpaceX announced this morning that the two companies are no longer in talks to merge, ending perhaps the largest potential conglomeration between two companies in modern…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
+   "link": "https://www.teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination/",
+   "date": "2026-12-08T18:38:37Z",
+   "snippet": "Elon Musk broke his silence more than 14 hours after Tesla and SpaceX ended months of merger talks, offering a brief, characteristically irreverent response on X that highlighted…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png"
   },
   {
-   "title": "Tesla and SpaceX Call Off Merger Talks Over Valuation",
+   "title": "Screen Mirroring Is Coming to Teslas: A Look at the Possibilities",
    "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5141/tesla-spacex-scrap-merger-talks-after-failing-to-reach-agreement-on-valuation",
-   "date": "2026-12-07T14:48:00Z",
-   "snippet": "Tesla and SpaceX ended merger talks after failing to agree on valuation, but they remain partners on TERAFAB and other projects. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/spacex-tesla-merger-hero.jpg/a3c1b8920237237c8048d7726a0173ff/spacex-tesla-merger-hero.jpg"
+   "link": "https://www.notateslaapp.com/news/5151/screen-mirroring-is-coming-to-teslas-a-look-at-the-possibilities",
+   "date": "2026-12-08T17:40:00Z",
+   "snippet": "Musk confirms screen mirroring is coming to Tesla. Here’s how AirPlay, Google Cast, and Miracast could work, and why it may arrive with CarPlay. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-airplay-implementation-render.webp/31c5abc761ed7ca68935a859110387ca/tesla-airplay-implementation-render.jpg"
   },
   {
-   "title": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
-   "date": "2026-12-07T14:27:36Z",
-   "snippet": "Tesla (TSLA) stock is down roughly 10% in premarket trading after the automaker disclosed that its SpaceX merger talks are dead. The two companies’ special committees couldn’t…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/01/Elon-Musk-self-dealing-Tesla-Spa.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "FSD 15.0.3 Release Notes (Update 2026.38.6.131)",
+   "title": "Tesla Teases 2026 Holiday Update and New Santa Mode",
    "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes",
-   "date": "2026-12-07T11:50:51Z",
-   "snippet": "We take a look at the release notes and what's new in Tesla update 2026.38.6.13. Read More",
-   "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.38/fsd-supervised-v1501.png/9a3077f1f06b19defc512d2d85b0d373/fsd-supervised-v1501.jpg"
+   "link": "https://www.notateslaapp.com/news/5150/tesla-teases-its-2026-holiday-update-and-we-could-see-the-feature-list-this-week",
+   "date": "2026-12-08T17:39:00Z",
+   "snippet": "Tesla is teasing its 2026 Holiday Update. Last year’s rollout points to a possible reveal this week, with phone mirroring, Automations and Grok on Intel in play. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/fsd-reality-view-santa-mode-concept.webp/6cf70ea479bbb231cbb519ef89723a17/fsd-reality-view-santa-mode-concept.jpg"
   },
   {
-   "title": "Half Of All Tesla EVs On The Road Were Made In China",
+   "title": "Tesla Loses Another Senior Executive As Battery Production Chief Departs: Report",
    "source": "InsideEVs",
-   "link": "https://insideevs.com/news/817944/tesla-china-5-million-evs/",
-   "date": "2026-12-07T08:29:14Z",
-   "snippet": "The company’s Shanghai Gigafactory has built no fewer than five million cars since opening in 2019.",
-   "image": "https://cdn.motor1.com/images/mgl/Znlxoz/s3/tesla-china-s-five-millionth-vehicle.jpg"
+   "link": "https://insideevs.com/news/818076/tesla-battery-production-chief-exits/",
+   "date": "2026-12-08T14:25:15Z",
+   "snippet": "Bonne Eggleston oversaw the development and production of Tesla's homegrown cells, which are now used in several of its EVs.",
+   "image": "https://cdn.motor1.com/images/mgl/40eB9M/s3/tesla-4680-type-battery-cells-at-the-tesla-giga-texas.jpg"
+  },
+  {
+   "title": "Tesla flirts with Airstream on an electric RV, but don’t hold your breath",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/08/tesla-airstream-electric-rv-robovan-musk/",
+   "date": "2026-12-08T13:56:00Z",
+   "snippet": "Airstream wants to talk electric RVs with Tesla, and Tesla’s top designer is game. Franz von Holzhausen answered the trailer maker’s public invitation on X with “Let’s talk!”…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2024/10/Robovan_96.jpg?quality=82&#038;strip=all&#038;w=1600"
+  },
+  {
+   "title": "This Tesla Tuner Wants To Give The Cybertruck Portal Axles",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/818035/tesla-cybertruck-portal-axles-unplugged-performance/",
+   "date": "2026-12-08T07:30:28Z",
+   "snippet": "Unplugged Performance’s portal axle upgrade is coming to the soon-to-be-discontinued electric pickup next year.",
+   "image": "https://cdn.motor1.com/images/mgl/g42Xkg/s3/tesla-cybertruck-portal-axles-by-unplugged-performance.jpg"
   }
  ]
 }
