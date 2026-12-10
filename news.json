@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:05:22Z",
+ "updated": "2026-12-10T19:07:33Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,30 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla expands driverless Cybercab Robotaxi rides to Miami",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/",
+   "date": "2026-12-10T17:34:48Z",
+   "snippet": "Tesla has expanded its Cybercab vehicle to Miami, Florida, marking the second state after Texas that the company has launched its driverless, steering wheel-less and pedal-less…",
+   "image": null
+  },
+  {
+   "title": "Tesla loses California robotaxi secrecy fight, but the rules don’t even apply to it yet",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/",
+   "date": "2026-12-10T17:24:38Z",
+   "snippet": "California’s utility regulator now requires more robotaxi operators to publish where and when their vehicles can drive themselves, brushing aside Tesla’s argument that this…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-Robotaxi-hero.webp?w=1498"
+  },
+  {
+   "title": "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
+   "date": "2026-12-10T14:43:33Z",
+   "snippet": "Tesla (TSLA) stock closed at $364.70 on Tuesday, just 2.6% higher than on the same day five years ago. Over those five years, the S&P 500 gained 54%. And the one buyer with every…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/05/Elon-Musk-Tesla-Money-hero.png?w=1600"
+  },
   {
    "title": "Tesla’s 2026 Holiday Update Adds Live Scores & New Layout to SiriusXM",
    "source": "Not a Tesla App",
@@ -16,7 +40,7 @@
    "image": "https://www.notateslaapp.com/img/containers/article_images/2024/siriusxm-tesla-for-you.jpg/95f9ec58ea347727a4ecd2a5c5d696c1/siriusxm-tesla-for-you.jpg"
   },
   {
-   "title": "Tesla Starts Rolling Out FSD V15.1 to Employees, Adds Support Model 3 and Cybertruck [VIDEO]",
+   "title": "Tesla Starts Rolling Out FSD V15.1 to Employees, Supporting Model 3 and Cybertruck [VIDEO]",
    "source": "Not a Tesla App",
    "link": "https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models",
    "date": "2026-12-09T21:33:00Z",
@@ -78,30 +102,6 @@
    "date": "2026-12-09T12:28:06Z",
    "snippet": "Tesla has finally unveiled its 2026 Holiday Update, with the software update expected to begin rolling out shortly. Headlined by the addition of Full Self-Driving (Supervised)…",
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-grok-bot-status.jpeg"
-  },
-  {
-   "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
-   "date": "2026-12-09T00:34:13Z",
-   "snippet": "Tesla has lost the executive in charge of its in-house 4680 battery cells, the same cells the company says it needs more of to build more cars. Bloomberg reported Monday that…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla Announces 2026 Holiday Update: FSD V15, Grok on Intel, Car Decals & More",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more",
-   "date": "2026-12-08T21:30:00Z",
-   "snippet": "Tesla’s 2026 Holiday Update adds FSD v15, Grok on Intel, Grok texting, decals, XL font, HBO Max, and more. Here’s which cars get what. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/2026-holiday-update-hero.webp/f20c98aabc81d54857714bb9848e8838/2026-holiday-update-hero.jpg"
-  },
-  {
-   "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
-   "date": "2026-12-08T21:07:06Z",
-   "snippet": "Tesla has unveiled its 2026 Holiday Update, and “Full Self-Driving” v15 sits at the top of the list. Older Model 3 and Model Y vehicles with Intel chips also finally get Grok. The…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-holiday-update-2026-featured.jpg?quality=82&#038;strip=all&#038;w=1600"
   }
  ]
 }
