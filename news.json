@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:07:33Z",
+ "updated": "2026-12-11T09:57:09Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,62 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "The Most Expensive Tesla Model Y Just Got Even More Expensive",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/818478/tesla-model-y-l-price-increase/",
+   "date": "2026-12-11T09:38:05Z",
+   "snippet": "Apparently, an MSRP of over $60,000 isn’t stopping people from ordering, as the first delivery slots are four months from now.",
+   "image": "https://cdn.motor1.com/images/mgl/G3Q6NA/s3/2027-tesla-model-y-l.jpg"
+  },
+  {
+   "title": "Tesla’s Best Argument For FSD Is How Everybody Else Drives",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/818469/tesla-fsd-compilation-video-europe/",
+   "date": "2026-12-11T09:26:42Z",
+   "snippet": "Tesla has compiled nearly four minutes of unpredictable behavior on European roads, with a not-so-subtle message for regulators.",
+   "image": "https://cdn.motor1.com/images/mgl/pb8A3V/s3/tesla-fsd-fog.jpg"
+  },
+  {
+   "title": "Tesla Updates App: Adds New Interactive Unreal Visualizations",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5172/tesla-adds-unreal-engine-visuals-to-tesla-app",
+   "date": "2026-12-10T23:18:00Z",
+   "snippet": "Tesla app 4.63.5 adds Unreal Engine visuals with realistic lighting, rotation, and charger renders, ahead of the Holiday Update. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-unreal-vis-3.webp/d5e1299aef7f0f62bb2713ee6c6c4c4a/tesla-app-unreal-vis-3.jpg"
+  },
+  {
+   "title": "Tesla Quietly Rolls Out New Feature to Prevent Vehicle Theft",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5171/tesla-quietly-rolls-out-new-feature-to-prevent-vehicle-theft",
+   "date": "2026-12-10T22:43:00Z",
+   "snippet": "Tesla now blocks your car from starting if your phone key is stationary, helping stop relay attacks and other theft tactics. Here’s how it works. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-phone-key-new-security-feature-1796942041.webp/cdef15f7d242e3600001b9492df0b1ec/tesla-phone-key-new-security-feature-1796942041.jpg"
+  },
+  {
+   "title": "Tesla Engineer: New Battery Preconditioning Feature Can Be Used As a Range Extender",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5170/tesla-engineer-new-battery-preconditioning-feature-can-be-used-as-a-range-extender",
+   "date": "2026-12-10T21:38:00Z",
+   "snippet": "Tesla’s Wes Morrill says manual battery preconditioning can add a little range in the cold, thanks to the heat pump. Here’s how it works. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-battery-preconditioning-on-1796937092.webp/60b02e7f7d8150a286cc325d0beeba7b/tesla-battery-preconditioning-on-1796937092.jpg"
+  },
+  {
+   "title": "Tesla’s 2026 Holiday Update: Additional Features Tesla Didn’t Mention",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5169/teslas-2026-holiday-update-additional-features-tesla-didnt-mention",
+   "date": "2026-12-10T20:57:00Z",
+   "snippet": "Tesla’s Holiday Update has more than Tesla announced, including emoji reactions to texts, game saves, SiriusXM live scores, and a new TIDAL app. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/2026-holiday-update-santa-mode.webp/40c857fe85b369fe99dd85f7f9ac1ae1/2026-holiday-update-santa-mode.jpg"
+  },
+  {
+   "title": "Legacy Model S and X to Finally Get Blind Spot Camera in Tesla's Holiday Update",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5168/legacy-model-s-and-x-to-finally-get-blind-spot-camera-in-teslas-holiday-update",
+   "date": "2026-12-10T19:10:00Z",
+   "snippet": "Tesla’s 2026 Holiday Update brings the blind spot camera to legacy Model S and Model X vehicles. Could more camera features follow? Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2025/model_s_x_blindspot.jpg/2d56ed26026bbe94762695c378b0097a/model_s_x_blindspot.jpg"
+  },
   {
    "title": "Tesla expands driverless Cybercab Robotaxi rides to Miami",
    "source": "Teslarati",
@@ -46,62 +102,6 @@
    "date": "2026-12-09T21:33:00Z",
    "snippet": "FSD v15.1 is rolling out to Tesla employees with software update 2026.44.25.5, with Reality View now running on vehicles other than the Model Y. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/cybertruck-fsd-v151.webp/f9a846094fe9698ef2d3a039af3d2d16/cybertruck-fsd-v151.jpg"
-  },
-  {
-   "title": "Rivian Autonomy & AI Day 2026 Recap: Point to Point Self-Driving, D2 Robotaxis, Claude & More",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more",
-   "date": "2026-12-09T20:34:00Z",
-   "snippet": "Rivian’s Autonomy & AI Day brought a Point to Point timeline, the D2 Uber robotaxi, Claude in the car, and more. Here’s everything that was announced. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/rivian-autonomy-&-ai-day-2026-_-livestream-15-2-screenshot.webp/2e7e1f457bf5fac8dd1388874528fd13/rivian-autonomy-&-ai-day-2026-_-livestream-15-2-screenshot.jpg"
-  },
-  {
-   "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
-   "date": "2026-12-09T18:52:59Z",
-   "snippet": "Tesla has started expanding Full Self-Driving (Supervised) v15 across the United States after an initial Early Access wave that began on November 21. CEO Elon Musk previously…",
-   "image": null
-  },
-  {
-   "title": "Tesla just got its biggest hint that Full Self-Driving will get its elusive EU approval",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval/",
-   "date": "2026-12-09T17:57:33Z",
-   "snippet": "Tesla just got its biggest hint from German Transport Minister Steffen Bilger that the company will receive its elusive bloc-wide approval for Full Self-Driving operation in the…",
-   "image": null
-  },
-  {
-   "title": "Rivian Introduces Its Tesla Cybercab Competitor: The R2 D2",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5163/rivian-introduces-its-tesla-cybercab-competitor-the-r2-d2",
-   "date": "2026-12-09T17:28:00Z",
-   "snippet": "Rivian unveiled its D2 robotaxi, an R2 adapted for Uber with window displays, self-closing doors and driverless rides planned for 2028. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/rivian-r2-d2-7.webp/acc773027d2997bacfd381a30227ca8c/rivian-r2-d2-7.jpg"
-  },
-  {
-   "title": "Tesla is installing 372 Megapacks in a 1.4 GWh Dutch grid battery",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/09/tesla-megapack-netherlands-mufasa-1-4-gwh-battery/",
-   "date": "2026-12-09T15:35:20Z",
-   "snippet": "The Netherlands’ biggest grid battery is taking shape in the port of Vlissingen, and it runs on 372 Tesla Megapacks. Project Mufasa is rated at 350 MW / 1.4 GWh and should come…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-megapack-mufasa-vlissingen.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla Revamps TIDAL App With 2026 Holiday Update: Unlimited Downloads, Gapless Playback and More",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more",
-   "date": "2026-12-09T14:44:00Z",
-   "snippet": "Tesla’s 2026 Holiday Update gives TIDAL a new look, lossless FLAC downloads on USB, gapless playback and shuffle that reaches beyond the first 100 songs. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-tidal-app-1.webp/664053084bd41d8ba3a6d852f4671a25/tesla-tidal-app-1.jpg"
-  },
-  {
-   "title": "Tesla 2026 Holiday Update adds many new requested features and functions",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-2026-holiday-update-adds-many-new-requested-features-functions/",
-   "date": "2026-12-09T12:28:06Z",
-   "snippet": "Tesla has finally unveiled its 2026 Holiday Update, with the software update expected to begin rolling out shortly. Headlined by the addition of Full Self-Driving (Supervised)…",
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-grok-bot-status.jpeg"
   }
  ]
 }
