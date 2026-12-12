@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:57:09Z",
+ "updated": "2026-12-12T04:56:01Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,78 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Watch Tesla FSD V15 Stop for a Red Light Runner & Prevent an Accident [VIDEO]",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5178/watch-tesla-fsd-v15-stop-for-a-red-light-runner-prevent-an-accident-video",
+   "date": "2026-12-11T22:17:00Z",
+   "snippet": "FSD v15 stopped a Tesla on a green arrow as an SUV ran a red light in Dallas, preventing a T-bone crash the driver never saw coming. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-v15-prevents-crash-at-green-light.webp/7dba46f4e6c34c99eb52714178a49a5b/tesla-fsd-v15-prevents-crash-at-green-light.jpg"
+  },
+  {
+   "title": "Tesla Launches Cybercab Rides in Miami for Just $5",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5",
+   "date": "2026-12-11T21:41:00Z",
+   "snippet": "Cybercab rides are now live in Miami for $5, with more than 200 Cybercabs in the fleet and a 125 sq mi service area that even covers Miami Beach. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-robotaxi-cybercab-miami-launch-1797024869.webp/75e139cebd853d957ecd627271d93ee7/tesla-robotaxi-cybercab-miami-launch-1797024869.jpg"
+  },
+  {
+   "title": "Tesla’s 2026 Passport Is Like Spotify Wrapped for Your Car [VIDEO]",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5175/teslas-2026-passport-is-like-spotify-wrapped-for-your-car-video",
+   "date": "2026-12-11T20:45:00Z",
+   "snippet": "Tesla’s Spotify Wrapped-style year in review is here, with FSD rankings, charging stats, badges, and a new Recharged recap for Powerwall owners. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-2026-recap-passport.webp/93477b1a5fe19bf093f60db4b85b9703/tesla-app-2026-recap-passport.jpg"
+  },
+  {
+   "title": "Tesla Cybercab deliveries are nearing, here’s what the fine print says",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says/",
+   "date": "2026-12-11T19:57:15Z",
+   "snippet": "Tesla is gearing up for the first deliveries of the Cybercab, and now that some owners are getting VINs and receiving paperwork, some of the fine print is revealing some of the…",
+   "image": null
+  },
+  {
+   "title": "Tesla Drastically Improves Performance on Intel Vehicles With Update 2026.44.3.2",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5174/tesla-intel-cars-gain-drastically-improved-performance",
+   "date": "2026-12-11T19:29:00Z",
+   "snippet": "Tesla update 2026.44.3.2 makes Intel cars much faster, with cameras opening up to 3x quicker. Here are the numbers. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-update-2026-44-intel-performance-improvements.png/3df461fc227846a885008a10cd038793/tesla-update-2026-44-intel-performance-improvements.jpg"
+  },
+  {
+   "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
+   "date": "2026-12-11T18:49:05Z",
+   "snippet": "A video shot in Arizona shows a man getting out of a Tesla Cybercab and propping a doll on a plastic milk crate at the edge of a public road. It’s the kind of setup you’d expect…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Tesla-janky-Cybercab-test.jpeg?quality=82&#038;strip=all&#038;w=1600"
+  },
+  {
+   "title": "Watch Tesla FSD v15 dodge a T-bone crash from a red light runner",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/",
+   "date": "2026-12-11T15:51:45Z",
+   "snippet": "Tesla highlights FSD v15 braking to a stop as an SUV ran a red light. The post Watch Tesla FSD v15 dodge a T-bone crash from a red light runner appeared first on TESLARATI .",
+   "image": null
+  },
+  {
+   "title": "Tesla Explains Why the Legacy Model S and Model X Receive Fewer Features",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5173/tesla-explains-why-the-legacy-model-s-and-model-x-receive-fewer-features",
+   "date": "2026-12-11T15:43:00Z",
+   "snippet": "A Tesla engineer explains why the legacy Model S and Model X receive fewer features than the Intel Model 3 and Model Y. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/model-s-model-x-driver-display-intrument-cluster.webp/54398c8faa66d155920381b653a5e297/model-s-model-x-driver-display-intrument-cluster.jpg"
+  },
+  {
+   "title": "Tesla Launches Driverless Cybercab Rides In Miami",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/818487/tesla-cybercab-robotaxi-miami-launch/",
+   "date": "2026-12-11T10:25:46Z",
+   "snippet": "Over 200 steering-wheel-less taxis are now available in Vice City, marking the autonomous taxi service’s entry into its second state.",
+   "image": "https://cdn.motor1.com/images/mgl/ojE2Gl/s3/tesla-cybercab-in-miami-florida.jpg"
+  },
   {
    "title": "The Most Expensive Tesla Model Y Just Got Even More Expensive",
    "source": "InsideEVs",
@@ -30,78 +102,6 @@
    "date": "2026-12-10T23:18:00Z",
    "snippet": "Tesla app 4.63.5 adds Unreal Engine visuals with realistic lighting, rotation, and charger renders, ahead of the Holiday Update. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-unreal-vis-3.webp/d5e1299aef7f0f62bb2713ee6c6c4c4a/tesla-app-unreal-vis-3.jpg"
-  },
-  {
-   "title": "Tesla Quietly Rolls Out New Feature to Prevent Vehicle Theft",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5171/tesla-quietly-rolls-out-new-feature-to-prevent-vehicle-theft",
-   "date": "2026-12-10T22:43:00Z",
-   "snippet": "Tesla now blocks your car from starting if your phone key is stationary, helping stop relay attacks and other theft tactics. Here’s how it works. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-phone-key-new-security-feature-1796942041.webp/cdef15f7d242e3600001b9492df0b1ec/tesla-phone-key-new-security-feature-1796942041.jpg"
-  },
-  {
-   "title": "Tesla Engineer: New Battery Preconditioning Feature Can Be Used As a Range Extender",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5170/tesla-engineer-new-battery-preconditioning-feature-can-be-used-as-a-range-extender",
-   "date": "2026-12-10T21:38:00Z",
-   "snippet": "Tesla’s Wes Morrill says manual battery preconditioning can add a little range in the cold, thanks to the heat pump. Here’s how it works. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-battery-preconditioning-on-1796937092.webp/60b02e7f7d8150a286cc325d0beeba7b/tesla-battery-preconditioning-on-1796937092.jpg"
-  },
-  {
-   "title": "Tesla’s 2026 Holiday Update: Additional Features Tesla Didn’t Mention",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5169/teslas-2026-holiday-update-additional-features-tesla-didnt-mention",
-   "date": "2026-12-10T20:57:00Z",
-   "snippet": "Tesla’s Holiday Update has more than Tesla announced, including emoji reactions to texts, game saves, SiriusXM live scores, and a new TIDAL app. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/2026-holiday-update-santa-mode.webp/40c857fe85b369fe99dd85f7f9ac1ae1/2026-holiday-update-santa-mode.jpg"
-  },
-  {
-   "title": "Legacy Model S and X to Finally Get Blind Spot Camera in Tesla's Holiday Update",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5168/legacy-model-s-and-x-to-finally-get-blind-spot-camera-in-teslas-holiday-update",
-   "date": "2026-12-10T19:10:00Z",
-   "snippet": "Tesla’s 2026 Holiday Update brings the blind spot camera to legacy Model S and Model X vehicles. Could more camera features follow? Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2025/model_s_x_blindspot.jpg/2d56ed26026bbe94762695c378b0097a/model_s_x_blindspot.jpg"
-  },
-  {
-   "title": "Tesla expands driverless Cybercab Robotaxi rides to Miami",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/",
-   "date": "2026-12-10T17:34:48Z",
-   "snippet": "Tesla has expanded its Cybercab vehicle to Miami, Florida, marking the second state after Texas that the company has launched its driverless, steering wheel-less and pedal-less…",
-   "image": null
-  },
-  {
-   "title": "Tesla loses California robotaxi secrecy fight, but the rules don’t even apply to it yet",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/",
-   "date": "2026-12-10T17:24:38Z",
-   "snippet": "California’s utility regulator now requires more robotaxi operators to publish where and when their vehicles can drive themselves, brushing aside Tesla’s argument that this…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-Robotaxi-hero.webp?w=1498"
-  },
-  {
-   "title": "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
-   "date": "2026-12-10T14:43:33Z",
-   "snippet": "Tesla (TSLA) stock closed at $364.70 on Tuesday, just 2.6% higher than on the same day five years ago. Over those five years, the S&P 500 gained 54%. And the one buyer with every…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/05/Elon-Musk-Tesla-Money-hero.png?w=1600"
-  },
-  {
-   "title": "Tesla’s 2026 Holiday Update Adds Live Scores & New Layout to SiriusXM",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5167/teslas-2026-holiday-update-adds-live-scores-to-siriusxm",
-   "date": "2026-12-09T22:22:00Z",
-   "snippet": "Tesla’s 2026 Holiday Update gives SiriusXM Sports a new layout and live scores during games. Here’s what to expect on Intel and AMD vehicles. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2024/siriusxm-tesla-for-you.jpg/95f9ec58ea347727a4ecd2a5c5d696c1/siriusxm-tesla-for-you.jpg"
-  },
-  {
-   "title": "Tesla Starts Rolling Out FSD V15.1 to Employees, Supporting Model 3 and Cybertruck [VIDEO]",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models",
-   "date": "2026-12-09T21:33:00Z",
-   "snippet": "FSD v15.1 is rolling out to Tesla employees with software update 2026.44.25.5, with Reality View now running on vehicles other than the Model Y. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/cybertruck-fsd-v151.webp/f9a846094fe9698ef2d3a039af3d2d16/cybertruck-fsd-v151.jpg"
   }
  ]
 }
