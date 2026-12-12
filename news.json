@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:56:01Z",
+ "updated": "2026-12-12T23:35:40Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,62 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "First Look at Grok Text Messaging in Tesla's 2026 Holiday Update [VIDEO]",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video",
+   "date": "2026-12-12T23:06:00Z",
+   "snippet": "Grok can now read and send text messages in your Tesla with the Holiday Update. Here’s how it works, from drafts to emoji support. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-text-messages-first-look.webp/1ef606add4a88fd4ae42d0360126c753/tesla-grok-text-messages-first-look.jpg"
+  },
+  {
+   "title": "First Look: Holiday Update Lets You Search and Play Music From the Tesla App",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5183/first-look-holiday-update-lets-you-search-and-play-music-from-the-tesla-app",
+   "date": "2026-12-12T22:32:00Z",
+   "snippet": "With the Holiday Update, the Tesla app can now search and play music in your car, with a new full-screen player and queue. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-music-search-and-playback-holiday-update.png/079559a18ad33d0f50caec6874bda0cb/tesla-app-music-search-and-playback-holiday-update.jpg"
+  },
+  {
+   "title": "First Look at New Santa Mode in Tesla's 2026 Holiday Update [VIDEO]",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5182/first-look-at-new-santa-mode-in-teslas-2026-holiday-update-video",
+   "date": "2026-12-12T21:35:00Z",
+   "snippet": "Tesla’s new Santa Mode adds a Christmas village intro, an interactive parked scene, and carols for passersby. Here’s how it works with FSD v15. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/2026-holiday-sant-mode-intro.webp/4c7598cf4409587effe2e355c595e584/2026-holiday-sant-mode-intro.jpg"
+  },
+  {
+   "title": "Tesla Update 2026.44.25 Release Notes (Holiday Update)",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25/release-notes",
+   "date": "2026-12-12T17:30:35Z",
+   "snippet": "We take a look at the release notes and what's new in Tesla update 2026.44.25. Read More",
+   "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/holiday-update.png/c9143e2b68680bdcdd36ef2c2793a556/holiday-update.jpg"
+  },
+  {
+   "title": "Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+   "date": "2026-12-12T15:50:15Z",
+   "snippet": "Elon Musk took to X to debunk rumors regarding the now-terminated Tesla-SpaceX merger. The CEO spelled out simply that the report, which claimed Musk was more explicitly involved…",
+   "image": null
+  },
+  {
+   "title": "Tesla Announces Its Launching FSD in Four South American Countries",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5179/tesla-announces-its-launching-fsd-in-four-south-american-countries",
+   "date": "2026-12-12T14:59:00Z",
+   "snippet": "Tesla now lists Argentina, Chile, Colombia and Uruguay among its FSD markets. See what that means for owners and where FSD is available worldwide. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-beta-vis.jpg/5728beaa6064ac1bdd4dde3366beba4a/fsd-beta-vis.jpg"
+  },
+  {
+   "title": "Nobody Can Agree On What A Robotaxi Should Look Like",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/818619/what-should-a-robotaxi-look-like/",
+   "date": "2026-12-12T13:30:00Z",
+   "snippet": "Tesla, Zoox, Waymo, and now Rivian all have different ideas of what the driverless future should look like.",
+   "image": "https://cdn.motor1.com/images/mgl/JO6MQn/s3/rivian-s-r2-d2-autonomous-car-for-uber.jpg"
+  },
   {
    "title": "Watch Tesla FSD V15 Stop for a Red Light Runner & Prevent an Accident [VIDEO]",
    "source": "Not a Tesla App",
@@ -46,62 +102,6 @@
    "date": "2026-12-11T19:29:00Z",
    "snippet": "Tesla update 2026.44.3.2 makes Intel cars much faster, with cameras opening up to 3x quicker. Here are the numbers. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-update-2026-44-intel-performance-improvements.png/3df461fc227846a885008a10cd038793/tesla-update-2026-44-intel-performance-improvements.jpg"
-  },
-  {
-   "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
-   "date": "2026-12-11T18:49:05Z",
-   "snippet": "A video shot in Arizona shows a man getting out of a Tesla Cybercab and propping a doll on a plastic milk crate at the edge of a public road. It’s the kind of setup you’d expect…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Tesla-janky-Cybercab-test.jpeg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Watch Tesla FSD v15 dodge a T-bone crash from a red light runner",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/",
-   "date": "2026-12-11T15:51:45Z",
-   "snippet": "Tesla highlights FSD v15 braking to a stop as an SUV ran a red light. The post Watch Tesla FSD v15 dodge a T-bone crash from a red light runner appeared first on TESLARATI .",
-   "image": null
-  },
-  {
-   "title": "Tesla Explains Why the Legacy Model S and Model X Receive Fewer Features",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5173/tesla-explains-why-the-legacy-model-s-and-model-x-receive-fewer-features",
-   "date": "2026-12-11T15:43:00Z",
-   "snippet": "A Tesla engineer explains why the legacy Model S and Model X receive fewer features than the Intel Model 3 and Model Y. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/model-s-model-x-driver-display-intrument-cluster.webp/54398c8faa66d155920381b653a5e297/model-s-model-x-driver-display-intrument-cluster.jpg"
-  },
-  {
-   "title": "Tesla Launches Driverless Cybercab Rides In Miami",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/818487/tesla-cybercab-robotaxi-miami-launch/",
-   "date": "2026-12-11T10:25:46Z",
-   "snippet": "Over 200 steering-wheel-less taxis are now available in Vice City, marking the autonomous taxi service’s entry into its second state.",
-   "image": "https://cdn.motor1.com/images/mgl/ojE2Gl/s3/tesla-cybercab-in-miami-florida.jpg"
-  },
-  {
-   "title": "The Most Expensive Tesla Model Y Just Got Even More Expensive",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/818478/tesla-model-y-l-price-increase/",
-   "date": "2026-12-11T09:38:05Z",
-   "snippet": "Apparently, an MSRP of over $60,000 isn’t stopping people from ordering, as the first delivery slots are four months from now.",
-   "image": "https://cdn.motor1.com/images/mgl/G3Q6NA/s3/2027-tesla-model-y-l.jpg"
-  },
-  {
-   "title": "Tesla’s Best Argument For FSD Is How Everybody Else Drives",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/818469/tesla-fsd-compilation-video-europe/",
-   "date": "2026-12-11T09:26:42Z",
-   "snippet": "Tesla has compiled nearly four minutes of unpredictable behavior on European roads, with a not-so-subtle message for regulators.",
-   "image": "https://cdn.motor1.com/images/mgl/pb8A3V/s3/tesla-fsd-fog.jpg"
-  },
-  {
-   "title": "Tesla Updates App: Adds New Interactive Unreal Visualizations",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5172/tesla-adds-unreal-engine-visuals-to-tesla-app",
-   "date": "2026-12-10T23:18:00Z",
-   "snippet": "Tesla app 4.63.5 adds Unreal Engine visuals with realistic lighting, rotation, and charger renders, ahead of the Holiday Update. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-unreal-vis-3.webp/d5e1299aef7f0f62bb2713ee6c6c4c4a/tesla-app-unreal-vis-3.jpg"
   }
  ]
 }
