@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:35:40Z",
+ "updated": "2026-12-13T11:08:16Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,22 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
+   "date": "2026-12-13T05:15:40Z",
+   "snippet": "Elon Musk responds after a cat refuses to move from a Tesla Cybercab in Miami. The post Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing appeared first on…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f923.png"
+  },
+  {
+   "title": "First Look at the Tesla App’s New Game Controller Feature and How It Works [VIDEO]",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video",
+   "date": "2026-12-13T02:27:00Z",
+   "snippet": "Tesla’s Holiday Update turns your phone into a game controller for Arcade games. Here’s how Mobile Controller works and who gets it. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-app-game-controller-first-look-1.webp/8cf7a3ff6a84f73f2fc4aaec33087eaa/tesla-app-game-controller-first-look-1.jpg"
+  },
   {
    "title": "First Look at Grok Text Messaging in Tesla's 2026 Holiday Update [VIDEO]",
    "source": "Not a Tesla App",
@@ -86,22 +102,6 @@
    "date": "2026-12-11T20:45:00Z",
    "snippet": "Tesla’s Spotify Wrapped-style year in review is here, with FSD rankings, charging stats, badges, and a new Recharged recap for Powerwall owners. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-2026-recap-passport.webp/93477b1a5fe19bf093f60db4b85b9703/tesla-app-2026-recap-passport.jpg"
-  },
-  {
-   "title": "Tesla Cybercab deliveries are nearing, here’s what the fine print says",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says/",
-   "date": "2026-12-11T19:57:15Z",
-   "snippet": "Tesla is gearing up for the first deliveries of the Cybercab, and now that some owners are getting VINs and receiving paperwork, some of the fine print is revealing some of the…",
-   "image": null
-  },
-  {
-   "title": "Tesla Drastically Improves Performance on Intel Vehicles With Update 2026.44.3.2",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5174/tesla-intel-cars-gain-drastically-improved-performance",
-   "date": "2026-12-11T19:29:00Z",
-   "snippet": "Tesla update 2026.44.3.2 makes Intel cars much faster, with cameras opening up to 3x quicker. Here are the numbers. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-update-2026-44-intel-performance-improvements.png/3df461fc227846a885008a10cd038793/tesla-update-2026-44-intel-performance-improvements.jpg"
   }
  ]
 }
