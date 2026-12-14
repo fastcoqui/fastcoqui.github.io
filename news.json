@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:08:16Z",
+ "updated": "2026-12-14T03:02:04Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,22 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "FSD V15’s Undocumented Features Tesla Didn’t Tell You About",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5181/tesla-fsd-v15-undocumented-features-you-didn",
+   "date": "2026-12-13T15:00:00Z",
+   "snippet": "FSD v15 has hidden changes Tesla didn’t mention, including quieter turn signals, a “Reality” button, a swipe gesture for Calm Mode, and no Dumb Summon. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-17.webp/169a9b539ce9b4d3515ec8594fc64beb/tesla-reality-view-17.jpg"
+  },
+  {
+   "title": "Tesla FSD V15.1.1 With Holiday Update Release Notes (2026.44.25.6)",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25.6/release-notes",
+   "date": "2026-12-13T13:15:05Z",
+   "snippet": "We take a look at the release notes and what's new in Tesla update 2026.44.25.6. Read More",
+   "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.38/fsd-supervised-v1501.png/9a3077f1f06b19defc512d2d85b0d373/fsd-supervised-v1501.jpg"
+  },
   {
    "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
    "source": "Teslarati",
@@ -86,22 +102,6 @@
    "date": "2026-12-11T22:17:00Z",
    "snippet": "FSD v15 stopped a Tesla on a green arrow as an SUV ran a red light in Dallas, preventing a T-bone crash the driver never saw coming. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-v15-prevents-crash-at-green-light.webp/7dba46f4e6c34c99eb52714178a49a5b/tesla-fsd-v15-prevents-crash-at-green-light.jpg"
-  },
-  {
-   "title": "Tesla Launches Cybercab Rides in Miami for Just $5",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5",
-   "date": "2026-12-11T21:41:00Z",
-   "snippet": "Cybercab rides are now live in Miami for $5, with more than 200 Cybercabs in the fleet and a 125 sq mi service area that even covers Miami Beach. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-robotaxi-cybercab-miami-launch-1797024869.webp/75e139cebd853d957ecd627271d93ee7/tesla-robotaxi-cybercab-miami-launch-1797024869.jpg"
-  },
-  {
-   "title": "Tesla’s 2026 Passport Is Like Spotify Wrapped for Your Car [VIDEO]",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5175/teslas-2026-passport-is-like-spotify-wrapped-for-your-car-video",
-   "date": "2026-12-11T20:45:00Z",
-   "snippet": "Tesla’s Spotify Wrapped-style year in review is here, with FSD rankings, charging stats, badges, and a new Recharged recap for Powerwall owners. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-2026-recap-passport.webp/93477b1a5fe19bf093f60db4b85b9703/tesla-app-2026-recap-passport.jpg"
   }
  ]
 }
