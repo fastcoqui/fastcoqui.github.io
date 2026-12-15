@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:09:48Z",
+ "updated": "2026-12-15T17:53:51Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,30 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Elon Musk says Tesla ownership is optional, and the board already planned for it",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-vehicle-ownership-optional-elon-musk/",
+   "date": "2026-12-15T16:43:40Z",
+   "snippet": "Elon Musk says owning a car will be optional as Tesla's Robotaxi fleet gets cheaper. The post Elon Musk says Tesla ownership is optional, and the board already planned for it…",
+   "image": null
+  },
+  {
+   "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
+   "date": "2026-12-15T15:10:36Z",
+   "snippet": "A Tesla Model Y crossed into the path of an oncoming pickup on a Florida highway on Halloween, killing a 12-year-old boy riding inside. Tesla’s own report to federal regulators…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/09/Tesla-Self-Driving-FSD-Hero.png?w=1600"
+  },
+  {
+   "title": "Tesla Assisted Driving wins EU-wide approval, signaling massive expansion",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-assisted-driving-wins-eu-epproval-expansion/",
+   "date": "2026-12-15T15:07:33Z",
+   "snippet": "Tesla has won European Union-wide approval of Tesla Assisted Driving (TAD) suite. The vote took place this morning and passed, signaling a massive expansion is on the way within…",
+   "image": null
+  },
   {
    "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
    "source": "Electrek",
@@ -22,14 +46,6 @@
    "date": "2026-12-15T12:36:36Z",
    "snippet": "Tesla is facing a proposed Canada-wide class action over its claim that cars with Hardware 2, 2.5, and 3 had everything they needed for “Full Self-Driving.” The application, filed…",
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/01/Tesla-kills-Autopilot.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla’s First Private Supercharger Stations Are For Robotaxis Only",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/818838/tesla-supercharger-private-robotaxi/",
-   "date": "2026-12-15T07:55:34Z",
-   "snippet": "Two private Supercharger stations went online yesterday in Austin, Texas, with enough stalls for 120 Robotaxis.",
-   "image": "https://cdn.motor1.com/images/mgl/rK6XBE/s3/tesla-supercharger-site-for-robotaxis.jpg"
   },
   {
    "title": "Tesla Cybertruck just beat every gas truck in a ranking nobody expected",
@@ -86,22 +102,6 @@
    "date": "2026-12-14T18:29:00Z",
    "snippet": "FSD v15.1.1 adds Santa Mode to Reality View, a pop-up mini map, Home Garage parking, and new camera settings. Here’s what’s new. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v15-1-1-mini-map-santa-mode-hero.webp/a64ddf3453d586b0e9e46c4f35010dac/fsd-v15-1-1-mini-map-santa-mode-hero.jpg"
-  },
-  {
-   "title": "Tesla Model Y L now costs $64,000, and you’ll wait until spring for one",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/14/tesla-model-y-l-price-64000-wait-spring-2027/",
-   "date": "2026-12-14T16:20:05Z",
-   "snippet": "Tesla’s six-seat Model Y L now lists at $63,990 in the US, $2,000 more than when orders opened in July. If you order one today, Tesla’s configurator says it will show up sometime…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-model-y-l-configurator-63990.jpg?quality=82&#038;strip=all&#038;w=1440"
-  },
-  {
-   "title": "Tesla App 4.63.5: Play Music Through App, Upload Decals, Game Controller, Unreal Visuals and More",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/tesla-app-updates/version/4.63.5/release-notes",
-   "date": "2026-12-14T16:14:51Z",
-   "snippet": "We take a look at the release notes and what's new in Tesla app update 4.63.5. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-music-search-and-playback-holiday-update.png/079559a18ad33d0f50caec6874bda0cb/tesla-app-music-search-and-playback-holiday-update.jpg"
   }
  ]
 }
