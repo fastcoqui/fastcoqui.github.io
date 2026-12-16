@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:03:20Z",
+ "updated": "2026-12-16T20:40:03Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,54 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Made It Even Easier To Talk To Grok In The Car",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/819087/tesla-intel-grok-holiday-update/",
+   "date": "2026-12-16T19:58:29Z",
+   "snippet": "Grok is coming to more older Teslas, and it doesn't require a premium connectivity plan anymore.",
+   "image": "https://cdn.motor1.com/images/mgl/rK6bYP/s3/tesla-model-y---grok-hero.jpg"
+  },
+  {
+   "title": "Tesla Full Self-Driving v15.1.2 proves unsupervised is within reach",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-full-self-driving-v15-1-2-unsupervised-within-reach/",
+   "date": "2026-12-16T19:39:04Z",
+   "snippet": "Tesla released its latest Full Self-Driving (Supervised) update earlier this week, and now it is making its way to a wider batch of vehicles mid-week. This is, without a doubt…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
+  },
+  {
+   "title": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit/",
+   "date": "2026-12-16T18:58:31Z",
+   "snippet": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
+   "image": "https://cdn.motor1.com/images/mgl/ojE2Gl/s3/tesla-cybercab-in-miami-florida.jpg"
+  },
+  {
+   "title": "Tesla looks to transition its ride-hailing service into a Robotaxi in California",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-looks-transition-ride-hailing-service-into-robotaxi-california/",
+   "date": "2026-12-16T17:49:08Z",
+   "snippet": "Tesla is looking to transition its California ride-hailing service into a Robotaxi platform, leading to an expansion of the driverless platform as the automaker aims to gain a…",
+   "image": null
+  },
+  {
+   "title": "Tesla’s 2026 Holiday Update: Requirements for Each Feature",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5203/teslas-2026-holiday-update-feature-by-feature-and-model-by-model",
+   "date": "2026-12-16T17:19:00Z",
+   "snippet": "See every Tesla 2026 Holiday Update feature in version 2026.44.25.7, with model and hardware availability for each change. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/rear-and-side-camera-view.webp/b0c63dbacff4a720cfaa6f4b70edef1c/rear-and-side-camera-view.jpg"
+  },
+  {
+   "title": "Tesla finally has the guts to seek a California driverless testing permit",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
+   "date": "2026-12-16T15:59:07Z",
+   "snippet": "California’s DMV is reviewing a Tesla application to test cars with nobody behind the wheel, the agency confirmed to Bloomberg . Now this is getting very interesting. Tesla can’t…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-Robotaxi-hero.webp?w=1498"
+  },
   {
    "title": "Tesla Cybertruck shields businessman and daughter from rifle attack",
    "source": "Teslarati",
@@ -54,54 +102,6 @@
    "date": "2026-12-15T18:35:00Z",
    "snippet": "EU countries voted to approve Tesla Assisted Driving across the bloc. Rollout starts once the Commission publishes its decision in January. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd_supervised-europe.jpeg/492d66d27be5d6ded4a40cda719c8397/fsd_supervised-europe.jpg"
-  },
-  {
-   "title": "Tesla’s Full-Self Driving (Supervised) System Wins Approval In The European Union",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/818943/tesla-fsd-approved-in-eu/",
-   "date": "2026-12-15T17:13:30Z",
-   "snippet": "It's a major boost to Tesla's ambitions in Europe, where it has been facing pressure from burgeoning European and Chinese EV rivals.",
-   "image": "https://cdn.motor1.com/images/mgl/Rqbr9K/s3/fsd-bratislava.jpg"
-  },
-  {
-   "title": "Elon Musk says Tesla ownership is optional, and the board already planned for it",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-vehicle-ownership-optional-elon-musk/",
-   "date": "2026-12-15T16:43:40Z",
-   "snippet": "Elon Musk says owning a car will be optional as Tesla's Robotaxi fleet gets cheaper. The post Elon Musk says Tesla ownership is optional, and the board already planned for it…",
-   "image": null
-  },
-  {
-   "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
-   "date": "2026-12-15T15:10:36Z",
-   "snippet": "A Tesla Model Y crossed into the path of an oncoming pickup on a Florida highway on Halloween, killing a 12-year-old boy riding inside. Tesla’s own report to federal regulators…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2025/09/Tesla-Self-Driving-FSD-Hero.png?w=1600"
-  },
-  {
-   "title": "Tesla Assisted Driving wins EU-wide approval, signaling massive expansion",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-assisted-driving-wins-eu-epproval-expansion/",
-   "date": "2026-12-15T15:07:33Z",
-   "snippet": "Tesla has won European Union-wide approval of Tesla Assisted Driving (TAD) suite. The vote took place this morning and passed, signaling a massive expansion is on the way within…",
-   "image": null
-  },
-  {
-   "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
-   "date": "2026-12-15T12:42:18Z",
-   "snippet": "Tesla Assisted Driving, the system Tesla sells as “Full Self-Driving (Supervised)” in the US, can now come to all 27 EU countries after member states voted in favor of an EU-wide…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2021/08/Tesla-Full-Self-Driving-Beta-Hero.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/15/tesla-hw3-canada-class-action-fsd-quebec/",
-   "date": "2026-12-15T12:36:36Z",
-   "snippet": "Tesla is facing a proposed Canada-wide class action over its claim that cars with Hardware 2, 2.5, and 3 had everything they needed for “Full Self-Driving.” The application, filed…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/01/Tesla-kills-Autopilot.jpg?quality=82&#038;strip=all&#038;w=1600"
   }
  ]
 }
