@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:40:03Z",
+ "updated": "2026-12-17T04:12:28Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Musk: Tesla to Make FSD Trials Start on the Latest Version",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5209/musk-tesla-to-make-fsd-trials-start-on-the-latest-version",
+   "date": "2026-12-17T04:10:00Z",
+   "snippet": "Musk says Tesla will make sure FSD trials start on the latest version after a new user got FSD v12 when starting a trial. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-trial.jpg/985de9a9f9b71ff6292498334decebe2/fsd-trial.jpg"
+  },
   {
    "title": "Tesla Made It Even Easier To Talk To Grok In The Car",
    "source": "InsideEVs",
@@ -16,7 +24,7 @@
    "image": "https://cdn.motor1.com/images/mgl/rK6bYP/s3/tesla-model-y---grok-hero.jpg"
   },
   {
-   "title": "Tesla Full Self-Driving v15.1.2 proves unsupervised is within reach",
+   "title": "Tesla’s latest Full Self-Driving update is proof the company is nearing unsupervised",
    "source": "Teslarati",
    "link": "https://www.teslarati.com/tesla-full-self-driving-v15-1-2-unsupervised-within-reach/",
    "date": "2026-12-16T19:39:04Z",
@@ -94,14 +102,6 @@
    "date": "2026-12-15T20:35:00Z",
    "snippet": "Halloween Mode and Tron Mode now work with FSD v15’s Reality View, turning your car into a ghost or a Light Cycle. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-halloween-mode-fsd-v15-1-1.webp/51aaff34e4e1a6ef1855dc7cdd5a9e5b/tesla-reality-view-halloween-mode-fsd-v15-1-1.jpg"
-  },
-  {
-   "title": "Tesla FSD Approved Across the EU, Rollout Starts in January",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january",
-   "date": "2026-12-15T18:35:00Z",
-   "snippet": "EU countries voted to approve Tesla Assisted Driving across the bloc. Rollout starts once the Commission publishes its decision in January. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd_supervised-europe.jpeg/492d66d27be5d6ded4a40cda719c8397/fsd_supervised-europe.jpg"
   }
  ]
 }
