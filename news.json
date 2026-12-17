@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:47:46Z",
+ "updated": "2026-12-17T20:12:56Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,62 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+   "date": "2026-12-17T19:27:56Z",
+   "snippet": "Tesla says its driverless “Robotaxi” fleet has injured zero people. Count its crashes the way Waymo counts its own, and Tesla has two injury crashes. That puts the two companies…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-cybercab-waymo-ojai-robotaxi-safety.jpg?quality=82&#038;strip=all&#038;w=1600"
+  },
+  {
+   "title": "Tesla Robotaxi ‘Hub’ heads to Orlando, smack dab in the middle of tourism",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-robotaxi-hub-heads-orlando-smack-dab-middle-tourism/",
+   "date": "2026-12-17T19:21:32Z",
+   "snippet": "Tesla is looking to launch a Robotaxi ‘Hub’ in Orlando, strategically placed in the middle of many of the area’s tourism hotspots. The City of Orlando has approved permits for…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
+  },
+  {
+   "title": "Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027",
+   "date": "2026-12-17T17:59:00Z",
+   "snippet": "Musk agreed Optimus robots could be cleaning and charging Cybercabs at Tesla's fleet hubs by end of 2027, as Tesla still charges Robotaxis by hand. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/optimus-charging-cybercab-supercharger-render-watermarked.webp/effe3d3faea78b6ec25c80b4c2a32a19/optimus-charging-cybercab-supercharger-render-watermarked.jpg"
+  },
+  {
+   "title": "Tesla Pulls Robotaxis From 45+ MPH Roads After Cybercab Crash, Dividing Service Areas",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
+   "date": "2026-12-17T17:20:00Z",
+   "snippet": "Tesla Robotaxis stopped using 45+ mph roads after a Cybercab crash, splitting Austin’s service area. Tesla hasn’t said if it’s temporary. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-cybercab-round-rock-crash-hero.webp/c425e18c5fdc2879e7ab462e0eec3ea0/tesla-cybercab-round-rock-crash-hero.jpg"
+  },
+  {
+   "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/",
+   "date": "2026-12-17T16:46:38Z",
+   "snippet": "A driverless Tesla Cybercab left the road in Miami Beach on Wednesday and drove down the Beachwalk, a promenade reserved for pedestrians and cyclists. It only stopped when a…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-cybercab-miami-beach-beachwalk-featured.jpg?quality=82&#038;strip=all&#038;w=1200"
+  },
+  {
+   "title": "Tesla’s TIDAL App Now Downloads Lossless Music Without Wi-Fi",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5212/teslas-tidal-app-now-downloads-lossless-music-without-wi-fi",
+   "date": "2026-12-17T15:34:00Z",
+   "snippet": "TIDAL in your Tesla now downloads lossless music over LTE, adding to external USB storage, gapless playback, and more in the 2026 Holiday Update. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-tidal-app-downloads.webp/f0e7c740d6523131552b45f3184cabdf/tesla-tidal-app-downloads.jpg"
+  },
+  {
+   "title": "Tesla's Reality View Is Great for Parking, but It Doesn’t See Everything",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5211/teslas-reality-view-is-great-for-parking-but-it-doesnt-see-everything",
+   "date": "2026-12-17T15:06:00Z",
+   "snippet": "Tesla’s Reality View can miss objects in blind spots and even hallucinate cars. Here’s why you shouldn’t trust it fully when parking. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-28.webp/fa7639e4ba2166b5b622c8f90485fb0c/tesla-reality-view-28.jpg"
+  },
   {
    "title": "Tesla Applies for Driverless Robotaxi Testing Permit in California",
    "source": "Not a Tesla App",
@@ -46,62 +102,6 @@
    "date": "2026-12-16T18:58:31Z",
    "snippet": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
    "image": "https://cdn.motor1.com/images/mgl/ojE2Gl/s3/tesla-cybercab-in-miami-florida.jpg"
-  },
-  {
-   "title": "Tesla looks to transition its ride-hailing service into a Robotaxi in California",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-looks-transition-ride-hailing-service-into-robotaxi-california/",
-   "date": "2026-12-16T17:49:08Z",
-   "snippet": "Tesla is looking to transition its California ride-hailing service into a Robotaxi platform, leading to an expansion of the driverless platform as the automaker aims to gain a…",
-   "image": null
-  },
-  {
-   "title": "Tesla’s 2026 Holiday Update: Requirements for Each Feature",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5203/teslas-2026-holiday-update-feature-by-feature-and-model-by-model",
-   "date": "2026-12-16T17:19:00Z",
-   "snippet": "See every Tesla 2026 Holiday Update feature in version 2026.44.25.7, with model and hardware availability for each change. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/rear-and-side-camera-view.webp/b0c63dbacff4a720cfaa6f4b70edef1c/rear-and-side-camera-view.jpg"
-  },
-  {
-   "title": "Tesla finally has the guts to seek a California driverless testing permit",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
-   "date": "2026-12-16T15:59:07Z",
-   "snippet": "California’s DMV is reviewing a Tesla application to test cars with nobody behind the wheel, the agency confirmed to Bloomberg . Now this is getting very interesting. Tesla can’t…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-Robotaxi-hero.webp?w=1498"
-  },
-  {
-   "title": "Tesla Cybertruck shields businessman and daughter from rifle attack",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-cybertruck-shields-businessman-and-daughter-from-rifle-attack/",
-   "date": "2026-12-16T07:13:39Z",
-   "snippet": "Gunmen hit a Bolivian businessman's Tesla Cybertruck 13 times, but he and his daughter survived. The post Tesla Cybertruck shields businessman and daughter from rifle attack…",
-   "image": null
-  },
-  {
-   "title": "Everything New with Grok in Tesla's Holiday Update: New Voices, No Wake Word on Intel, Premium Connectivity Not Required",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5208/everything-new-with-grok-in-teslas-holiday-update-more-voices-works-without-premium-connectivity-more",
-   "date": "2026-12-15T23:57:00Z",
-   "snippet": "The Holiday Update drops Grok’s Premium Connectivity requirement and adds new voices, shorter answers, and more voice commands. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/grok-settings-voice.webp/213c0f8a74ae143f358bec95b84e4d0d/grok-settings-voice.jpg"
-  },
-  {
-   "title": "Tesla’s Santa Mode Now Greets People Who Walk Up to Your Car",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5207/teslas-santa-mode-now-greets-people-who-walk-up-to-your-car",
-   "date": "2026-12-15T22:44:00Z",
-   "snippet": "Santa Mode’s Spread Cheer plays a jingle when you leave and holiday sounds when people approach your parked Tesla. Here’s how it works. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/2026-holiday-update-santa-mode.webp/40c857fe85b369fe99dd85f7f9ac1ae1/2026-holiday-update-santa-mode.jpg"
-  },
-  {
-   "title": "Musk: Tesla FSD Approval in the U.K. ‘Probably’ Coming by March 2027",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5206/musk-tesla-fsd-approval-in-the-uk-probably-coming-by-march-2027",
-   "date": "2026-12-15T21:42:00Z",
-   "snippet": "Musk says FSD will “probably” be approved in the U.K. by early 2027. Here’s why the EU approval doesn’t automatically cover Britain. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-uk-approval-hero.webp/50e4f99b0fb73e682059a4422016eb09/tesla-fsd-uk-approval-hero.jpg"
   }
  ]
 }
