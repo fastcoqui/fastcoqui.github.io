@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:12:28Z",
+ "updated": "2026-12-17T14:47:46Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Applies for Driverless Robotaxi Testing Permit in California",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5210/tesla-applies-for-driverless-robotaxi-testing-permit-in-california",
+   "date": "2026-12-17T14:00:00Z",
+   "snippet": "Tesla has applied for a driverless testing permit in California. Here’s what the DMV requires and what’s left before a real Robotaxi launch. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab_73.webp/fc1fcfeff62bbd7db239b968fb045043/cybercab_73.jpg"
+  },
   {
    "title": "Musk: Tesla to Make FSD Trials Start on the Latest Version",
    "source": "Not a Tesla App",
@@ -94,14 +102,6 @@
    "date": "2026-12-15T21:42:00Z",
    "snippet": "Musk says FSD will “probably” be approved in the U.K. by early 2027. Here’s why the EU approval doesn’t automatically cover Britain. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-uk-approval-hero.webp/50e4f99b0fb73e682059a4422016eb09/tesla-fsd-uk-approval-hero.jpg"
-  },
-  {
-   "title": "Tesla Brings Halloween Mode and Tron Mode to FSD V15's Reality View",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5205/tesla-brings-halloween-mode-and-tron-mode-to-fsd-v15s-reality-view",
-   "date": "2026-12-15T20:35:00Z",
-   "snippet": "Halloween Mode and Tron Mode now work with FSD v15’s Reality View, turning your car into a ghost or a Light Cycle. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-halloween-mode-fsd-v15-1-1.webp/51aaff34e4e1a6ef1855dc7cdd5a9e5b/tesla-reality-view-halloween-mode-fsd-v15-1-1.jpg"
   }
  ]
 }
