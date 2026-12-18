@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:14:22Z",
+ "updated": "2026-12-18T17:14:22Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -8,12 +8,28 @@
  ],
  "items": [
   {
+   "title": "Tesla Releases FSD V14 Lite in Australia & New Zealand",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5216/tesla-releases-fsd-v14-lite-in-australia-new-zealand",
+   "date": "2026-12-18T16:56:00Z",
+   "snippet": "Tesla is rolling out FSD v14 Lite to HW3 Model 3 and Model Y owners in Australia and New Zealand after months of waiting. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v14-lite-rolling-out-in-australia-new-zealand.webp/5e55c4cfdc299089317eb61795b680a0/fsd-v14-lite-rolling-out-in-australia-new-zealand.jpg"
+  },
+  {
    "title": "Tesla Santa Mode gets a snowy makeover in FSD v15",
    "source": "Teslarati",
    "link": "https://www.teslarati.com/tesla-santa-mode-v15-1-3/",
    "date": "2026-12-18T07:00:21Z",
    "snippet": "Tesla Santa Mode gets a snowier look in FSD v15.1.3 as Reality View turns snowy. The post Tesla Santa Mode gets a snowy makeover in FSD v15 appeared first on TESLARATI .",
    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2744.png"
+  },
+  {
+   "title": "Tesla FSD V15.1.3 Release Notes (2026.44.25.8)",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25.8/release-notes",
+   "date": "2026-12-17T21:30:06Z",
+   "snippet": "We take a look at the release notes and what's new in Tesla update 2026.44.25.8. Read More",
+   "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/fsd-supervised-v1513.png/46eba2170f0d229861649f64e5bddf84/fsd-supervised-v1513.jpg"
   },
   {
    "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
@@ -86,22 +102,6 @@
    "date": "2026-12-17T04:10:00Z",
    "snippet": "Musk says Tesla will make sure FSD trials start on the latest version after a new user got FSD v12 when starting a trial. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-trial.jpg/985de9a9f9b71ff6292498334decebe2/fsd-trial.jpg"
-  },
-  {
-   "title": "Tesla Made It Even Easier To Talk To Grok In The Car",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/819087/tesla-intel-grok-holiday-update/",
-   "date": "2026-12-16T19:58:29Z",
-   "snippet": "Grok is coming to more older Teslas, and it doesn't require a premium connectivity plan anymore.",
-   "image": "https://cdn.motor1.com/images/mgl/rK6bYP/s3/tesla-model-y---grok-hero.jpg"
-  },
-  {
-   "title": "Tesla’s latest Full Self-Driving update is proof the company is nearing unsupervised",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-full-self-driving-v15-1-2-unsupervised-within-reach/",
-   "date": "2026-12-16T19:39:04Z",
-   "snippet": "Tesla released its latest Full Self-Driving (Supervised) update earlier this week, and now it is making its way to a wider batch of vehicles mid-week. This is, without a doubt…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
   }
  ]
 }
