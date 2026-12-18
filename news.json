@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:12:56Z",
+ "updated": "2026-12-18T10:14:22Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Santa Mode gets a snowy makeover in FSD v15",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-santa-mode-v15-1-3/",
+   "date": "2026-12-18T07:00:21Z",
+   "snippet": "Tesla Santa Mode gets a snowier look in FSD v15.1.3 as Reality View turns snowy. The post Tesla Santa Mode gets a snowy makeover in FSD v15 appeared first on TESLARATI .",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2744.png"
+  },
   {
    "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
    "source": "Electrek",
@@ -94,14 +102,6 @@
    "date": "2026-12-16T19:39:04Z",
    "snippet": "Tesla released its latest Full Self-Driving (Supervised) update earlier this week, and now it is making its way to a wider batch of vehicles mid-week. This is, without a doubt…",
    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
-  },
-  {
-   "title": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit/",
-   "date": "2026-12-16T18:58:31Z",
-   "snippet": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
-   "image": "https://cdn.motor1.com/images/mgl/ojE2Gl/s3/tesla-cybercab-in-miami-florida.jpg"
   }
  ]
 }
