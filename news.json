@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:16:28Z",
+ "updated": "2026-12-19T03:28:30Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla’s “Ecological paradise” gets green light from City of Austin",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-giga-texas-ecological-paradise-approved/",
+   "date": "2026-12-18T23:48:13Z",
+   "snippet": "Austin approved and released Tesla's site plan for its Giga Texas ecological paradise riverfront park. The post Tesla’s “Ecological paradise” gets green light from City of Austin…",
+   "image": "https://www.teslarati.com/wp-content/uploads/2025/04/download-1.webp"
+  },
   {
    "title": "Tesla Improves Santa Mode With Snow in Reality View [VIDEO]",
    "source": "Not a Tesla App",
@@ -94,14 +102,6 @@
    "date": "2026-12-17T16:46:38Z",
    "snippet": "A driverless Tesla Cybercab left the road in Miami Beach on Wednesday and drove down the Beachwalk, a promenade reserved for pedestrians and cyclists. It only stopped when a…",
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-cybercab-miami-beach-beachwalk-featured.jpg?quality=82&#038;strip=all&#038;w=1200"
-  },
-  {
-   "title": "Tesla’s TIDAL App Now Downloads Lossless Music Without Wi-Fi",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5212/teslas-tidal-app-now-downloads-lossless-music-without-wi-fi",
-   "date": "2026-12-17T15:34:00Z",
-   "snippet": "TIDAL in your Tesla now downloads lossless music over LTE, adding to external USB storage, gapless playback, and more in the 2026 Holiday Update. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-tidal-app-downloads.webp/f0e7c740d6523131552b45f3184cabdf/tesla-tidal-app-downloads.jpg"
   }
  ]
 }
