@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:22:53Z",
+ "updated": "2026-12-19T22:41:42Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,22 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Grok Engineer Promises Shorter Replies for Tesla Texting",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5222/grok-engineer-promises-shorter-replies-for-tesla-texting",
+   "date": "2026-12-19T18:45:00Z",
+   "snippet": "A Grok engineer says responses in Tesla vehicles will get shorter, give less chatty responses after owners complained Grok talks too much. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-text-messages-first-look.webp/1ef606add4a88fd4ae42d0360126c753/tesla-grok-text-messages-first-look.jpg"
+  },
+  {
+   "title": "Tesla improved texting in your car with Grok, but SpaceX just made it even better",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/text-messaging-tesla-grok-just-got-so-much-better/",
+   "date": "2026-12-19T17:06:15Z",
+   "snippet": "Text messaging in your Tesla with Grok just got a huge upgrade thanks to the team, who made some improvements based on our recommendations last night. Tesla rolled out a new…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
+  },
   {
    "title": "Tesla Engineer Hints FSD V15 for Model S/X Coming Before Christmas",
    "source": "Not a Tesla App",
@@ -86,22 +102,6 @@
    "date": "2026-12-17T21:30:06Z",
    "snippet": "We take a look at the release notes and what's new in Tesla update 2026.44.25.8. Read More",
    "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/fsd-supervised-v1513.png/46eba2170f0d229861649f64e5bddf84/fsd-supervised-v1513.jpg"
-  },
-  {
-   "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
-   "date": "2026-12-17T19:27:56Z",
-   "snippet": "Tesla says its driverless “Robotaxi” fleet has injured zero people. Count its crashes the way Waymo counts its own, and Tesla has two injury crashes. That puts the two companies…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-cybercab-waymo-ojai-robotaxi-safety.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla Robotaxi ‘Hub’ heads to Orlando, smack dab in the middle of tourism",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-robotaxi-hub-heads-orlando-smack-dab-middle-tourism/",
-   "date": "2026-12-17T19:21:32Z",
-   "snippet": "Tesla is looking to launch a Robotaxi ‘Hub’ in Orlando, strategically placed in the middle of many of the area’s tourism hotspots. The City of Orlando has approved permits for…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
   }
  ]
 }
