@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:28:30Z",
+ "updated": "2026-12-19T16:22:53Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,30 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Engineer Hints FSD V15 for Model S/X Coming Before Christmas",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5221/tesla-engineer-hints-fsd-v15-for-model-sx-coming-before-christmas",
+   "date": "2026-12-19T16:22:00Z",
+   "snippet": "A Tesla engineer hinted that FSD v15 and the Holiday Update are coming to Model S and Model X before Christmas. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-15.webp/8a09f880dfd406e70e9777e604454253/tesla-reality-view-15.jpg"
+  },
+  {
+   "title": "Tesla Is Replacing SiriusXM Satellite App With Streaming",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5219/tesla-is-replacing-siriusxm-satellite-app-with-streaming",
+   "date": "2026-12-19T15:49:00Z",
+   "snippet": "The Holiday Update appears to move satellite-enabled Model S/X to a streaming-only SiriusXM app, changing radio IDs and dropping satellite reception. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/siriusxm.webp/49c80bebef406f20928b9be64934fea7/siriusxm.jpg"
+  },
+  {
+   "title": "Tesla Engineer Says Full-Screen Map Improvements Are Coming",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5218/tesla-engineer-says-full-screen-map-improvements-are-coming",
+   "date": "2026-12-19T14:39:00Z",
+   "snippet": "A Tesla UI engineer confirmed improvements are planned for FSD v15's full-screen map, which currently forces Reality View back open for many things. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-full-screen-map-improvements.webp/9c5f1fa7c4d2a6d030b624db0a63e7ac/tesla-full-screen-map-improvements.jpg"
+  },
   {
    "title": "Tesla’s “Ecological paradise” gets green light from City of Austin",
    "source": "Teslarati",
@@ -78,30 +102,6 @@
    "date": "2026-12-17T19:21:32Z",
    "snippet": "Tesla is looking to launch a Robotaxi ‘Hub’ in Orlando, strategically placed in the middle of many of the area’s tourism hotspots. The City of Orlando has approved permits for…",
    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
-  },
-  {
-   "title": "Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027",
-   "date": "2026-12-17T17:59:00Z",
-   "snippet": "Musk agreed Optimus robots could be cleaning and charging Cybercabs at Tesla's fleet hubs by end of 2027, as Tesla still charges Robotaxis by hand. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/optimus-charging-cybercab-supercharger-render-watermarked.webp/effe3d3faea78b6ec25c80b4c2a32a19/optimus-charging-cybercab-supercharger-render-watermarked.jpg"
-  },
-  {
-   "title": "Tesla Pulls Robotaxis From 45+ MPH Roads After Cybercab Crash, Dividing Service Areas",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
-   "date": "2026-12-17T17:20:00Z",
-   "snippet": "Tesla Robotaxis stopped using 45+ mph roads after a Cybercab crash, splitting Austin’s service area. Tesla hasn’t said if it’s temporary. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-cybercab-round-rock-crash-hero.webp/c425e18c5fdc2879e7ab462e0eec3ea0/tesla-cybercab-round-rock-crash-hero.jpg"
-  },
-  {
-   "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/",
-   "date": "2026-12-17T16:46:38Z",
-   "snippet": "A driverless Tesla Cybercab left the road in Miami Beach on Wednesday and drove down the Beachwalk, a promenade reserved for pedestrians and cyclists. It only stopped when a…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-cybercab-miami-beach-beachwalk-featured.jpg?quality=82&#038;strip=all&#038;w=1200"
   }
  ]
 }
