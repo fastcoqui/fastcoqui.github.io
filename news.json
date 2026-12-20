@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:41:42Z",
+ "updated": "2026-12-20T09:51:40Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla app gives Cybercab owners a Banish style drop off",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
+   "date": "2026-12-20T04:29:07Z",
+   "snippet": "Tesla app version 4.64.0 adds Cybercab support and reveals a Banish style drop off flow. The post Tesla app gives Cybercab owners a Banish style drop off appeared first on…",
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-app-cybercab-banish-drop-off.jpg"
+  },
   {
    "title": "Grok Engineer Promises Shorter Replies for Tesla Texting",
    "source": "Not a Tesla App",
@@ -94,14 +102,6 @@
    "date": "2026-12-18T07:00:21Z",
    "snippet": "Tesla Santa Mode gets a snowier look in FSD v15.1.3 as Reality View turns snowy. The post Tesla Santa Mode gets a snowy makeover in FSD v15 appeared first on TESLARATI .",
    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2744.png"
-  },
-  {
-   "title": "Tesla FSD V15.1.3 Release Notes (2026.44.25.8)",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25.8/release-notes",
-   "date": "2026-12-17T21:30:06Z",
-   "snippet": "We take a look at the release notes and what's new in Tesla update 2026.44.25.8. Read More",
-   "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/fsd-supervised-v1513.png/46eba2170f0d229861649f64e5bddf84/fsd-supervised-v1513.jpg"
   }
  ]
 }
