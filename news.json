@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:51:40Z",
+ "updated": "2026-12-20T16:37:55Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla App Update Adds Cybercab Support Ahead of Deliveries",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries",
+   "date": "2026-12-20T16:30:00Z",
+   "snippet": "Tesla app 4.64.0 adds Cybercab support, including Banish-style self-parking and Hold mode, ahead of the first personal Cybercab deliveries. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-app-4-64-0-cybercab-assets-7-1797782213.webp/c37b919ee717d94dc3f51c1ef115fd18/tesla-app-4-64-0-cybercab-assets-7-1797782213.jpg"
+  },
   {
    "title": "Tesla app gives Cybercab owners a Banish style drop off",
    "source": "Teslarati",
@@ -94,14 +102,6 @@
    "date": "2026-12-18T16:56:00Z",
    "snippet": "Tesla is rolling out FSD v14 Lite to HW3 Model 3 and Model Y owners in Australia and New Zealand after months of waiting. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v14-lite-rolling-out-in-australia-new-zealand.webp/5e55c4cfdc299089317eb61795b680a0/fsd-v14-lite-rolling-out-in-australia-new-zealand.jpg"
-  },
-  {
-   "title": "Tesla Santa Mode gets a snowy makeover in FSD v15",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-santa-mode-v15-1-3/",
-   "date": "2026-12-18T07:00:21Z",
-   "snippet": "Tesla Santa Mode gets a snowier look in FSD v15.1.3 as Reality View turns snowy. The post Tesla Santa Mode gets a snowy makeover in FSD v15 appeared first on TESLARATI .",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2744.png"
   }
  ]
 }
