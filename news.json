@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:37:55Z",
+ "updated": "2026-12-20T22:59:32Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Cybercab riders recount police chase during their “robo-date”",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
+   "date": "2026-12-20T17:57:26Z",
+   "snippet": "Tesla Cybercab riders recount how their car handled a police chase by holding its position. The post Tesla Cybercab riders recount police chase during their “robo-date” appeared…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f633.png"
+  },
   {
    "title": "Tesla App Update Adds Cybercab Support Ahead of Deliveries",
    "source": "Not a Tesla App",
@@ -94,14 +102,6 @@
    "date": "2026-12-18T17:15:21Z",
    "snippet": "Tesla redesigned Model 3 and Model Y product pages with dedicated pages for every trim. The post Tesla redesigns Model Y and Model 3 product pages with new trim layouts appeared…",
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-model-3-redesigned-product-page-1024x572.jpg"
-  },
-  {
-   "title": "Tesla Releases FSD V14 Lite in Australia & New Zealand",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5216/tesla-releases-fsd-v14-lite-in-australia-new-zealand",
-   "date": "2026-12-18T16:56:00Z",
-   "snippet": "Tesla is rolling out FSD v14 Lite to HW3 Model 3 and Model Y owners in Australia and New Zealand after months of waiting. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v14-lite-rolling-out-in-australia-new-zealand.webp/5e55c4cfdc299089317eb61795b680a0/fsd-v14-lite-rolling-out-in-australia-new-zealand.jpg"
   }
  ]
 }
