@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:25:59Z",
+ "updated": "2026-12-21T20:40:19Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,54 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Expected to Deliver First Cybercab in Next 48 Hours",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours",
+   "date": "2026-12-21T19:12:00Z",
+   "snippet": "A Cybercab buyer says he got wiring instructions and expects delivery within 48 hours, just ahead of Christmas and Tesla’s year-end target. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab-employee-rides-giga-texas-1.webp/6afc3b1ef327d78c0470ea8bc8432abf/cybercab-employee-rides-giga-texas-1.jpg"
+  },
+  {
+   "title": "Tesla could have its first Cybercab police vehicle in Texas",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-could-have-first-cybercab-police-vehicle-texas/",
+   "date": "2026-12-21T18:18:02Z",
+   "snippet": "The Maverick County Sheriff’s Office will meet on Tuesday to finalize plans to implement a driverless, autonomous vehicle that would help identify and recover stolen vehicles in…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
+  },
+  {
+   "title": "Tesla Launches FSD in Switzerland Ahead of EU-Wide Rollout",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout",
+   "date": "2026-12-21T17:17:00Z",
+   "snippet": "Tesla is rolling out FSD (Supervised) in Switzerland, its 13th European country, ahead of the EU-wide rollout expected in January. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-launch-switzerland-hero-2.webp/84a6f836c1918eb58b347995c5fe9981/tesla-fsd-launch-switzerland-hero-2.jpg"
+  },
+  {
+   "title": "Tesla Assisted Driving gets its newest approval in Europe",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-assisted-driving-newest-approval-europe-switzerland/",
+   "date": "2026-12-21T16:00:55Z",
+   "snippet": "Tesla announced on Monday that it was expanding its Assisted Driving platform, known as TAD, to Switzerland, announcing the start of deployment as soon as today as the Holiday…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f384.png"
+  },
+  {
+   "title": "Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/",
+   "date": "2026-12-21T15:10:38Z",
+   "snippet": "Matt Holm, the Austin real-estate agent in line to be the first private owner of a Tesla Cybercab, wants the $29,990 two-seater to pick up prospective clients and bring them to…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/Tesla-Cybercab-hero.jpg?quality=82&#038;strip=all&#038;w=1600"
+  },
+  {
+   "title": "First Look at Tesla’s New Rear and Side Camera View [VIDEO]",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5225/first-look-at-teslas-new-rear-and-side-camera-view-video",
+   "date": "2026-12-21T14:30:00Z",
+   "snippet": "Tesla’s Holiday Update adds an on-screen rear and side camera view to the refreshed Model 3 and Model Y. Here’s how it works. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-2026-holiday-update-rear-and-side-camera-view-hero.webp/383aa8e14cb695de33bea5761857a065/tesla-2026-holiday-update-rear-and-side-camera-view-hero.jpg"
+  },
   {
    "title": "Tesla’s Cybercab Has A Clever Parking Trick With An Obvious Downside",
    "source": "InsideEVs",
@@ -54,54 +102,6 @@
    "date": "2026-12-19T17:06:15Z",
    "snippet": "Text messaging in your Tesla with Grok just got a huge upgrade thanks to the team, who made some improvements based on our recommendations last night. Tesla rolled out a new…",
    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
-  },
-  {
-   "title": "Tesla Engineer Hints FSD V15 for Model S/X Coming Before Christmas",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5221/tesla-engineer-hints-fsd-v15-for-model-sx-coming-before-christmas",
-   "date": "2026-12-19T16:22:00Z",
-   "snippet": "A Tesla engineer hinted that FSD v15 and the Holiday Update are coming to Model S and Model X before Christmas. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-15.webp/8a09f880dfd406e70e9777e604454253/tesla-reality-view-15.jpg"
-  },
-  {
-   "title": "Tesla Is Replacing SiriusXM Satellite App With Streaming",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5219/tesla-is-replacing-siriusxm-satellite-app-with-streaming",
-   "date": "2026-12-19T15:49:00Z",
-   "snippet": "The Holiday Update appears to move satellite-enabled Model S/X to a streaming-only SiriusXM app, changing radio IDs and dropping satellite reception. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/siriusxm.webp/49c80bebef406f20928b9be64934fea7/siriusxm.jpg"
-  },
-  {
-   "title": "Tesla Engineer Says Full-Screen Map Improvements Are Coming",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5218/tesla-engineer-says-full-screen-map-improvements-are-coming",
-   "date": "2026-12-19T14:39:00Z",
-   "snippet": "A Tesla UI engineer confirmed improvements are planned for FSD v15's full-screen map, which currently forces Reality View back open for many things. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-full-screen-map-improvements.webp/9c5f1fa7c4d2a6d030b624db0a63e7ac/tesla-full-screen-map-improvements.jpg"
-  },
-  {
-   "title": "Tesla’s “Ecological paradise” gets green light from City of Austin",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-giga-texas-ecological-paradise-approved/",
-   "date": "2026-12-18T23:48:13Z",
-   "snippet": "Austin approved and released Tesla's site plan for its Giga Texas ecological paradise riverfront park. The post Tesla’s “Ecological paradise” gets green light from City of Austin…",
-   "image": "https://www.teslarati.com/wp-content/uploads/2025/04/download-1.webp"
-  },
-  {
-   "title": "Tesla Improves Santa Mode With Snow in Reality View [VIDEO]",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5217/tesla-improves-santa-mode-with-snow-in-reality-view-video",
-   "date": "2026-12-18T18:11:00Z",
-   "snippet": "Tesla's FSD v15.1.3 adds snow to Santa Mode in Reality View, covering roads and trees in a winter scene. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v15-1-3-santa-mode-snow-on-roads.png/38ced2592191c0e2842917a567f986fd/fsd-v15-1-3-santa-mode-snow-on-roads.jpg"
-  },
-  {
-   "title": "Tesla looks to expand Robotaxi to Switzerland",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
-   "date": "2026-12-18T17:35:41Z",
-   "snippet": "Tesla is looking to expand Robotaxi all the way to Switzerland, new filings show, as the company prepares to take its autonomous ride-hailing service international, just like it…",
-   "image": null
   }
  ]
 }
