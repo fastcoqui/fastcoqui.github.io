@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:59:32Z",
+ "updated": "2026-12-21T11:25:59Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla’s Cybercab Has A Clever Parking Trick With An Obvious Downside",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/819533/tesla-cybercab-parking-circling-around/",
+   "date": "2026-12-21T10:27:02Z",
+   "snippet": "Why bother finding a parking spot when your car can simply drive around until you need it again?",
+   "image": "https://cdn.motor1.com/images/mgl/eo7ELE/s3/tesla-cybercab-fleet-austin-texas.jpg"
+  },
   {
    "title": "Tesla Cybercab riders recount police chase during their “robo-date”",
    "source": "Teslarati",
@@ -94,14 +102,6 @@
    "date": "2026-12-18T17:35:41Z",
    "snippet": "Tesla is looking to expand Robotaxi all the way to Switzerland, new filings show, as the company prepares to take its autonomous ride-hailing service international, just like it…",
    "image": null
-  },
-  {
-   "title": "Tesla redesigns Model Y and Model 3 product pages with new trim layouts",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-model-3-y-product-pages/",
-   "date": "2026-12-18T17:15:21Z",
-   "snippet": "Tesla redesigned Model 3 and Model Y product pages with dedicated pages for every trim. The post Tesla redesigns Model Y and Model 3 product pages with new trim layouts appeared…",
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-model-3-redesigned-product-page-1024x572.jpg"
   }
  ]
 }
