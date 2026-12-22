@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:40:19Z",
+ "updated": "2026-12-22T05:04:54Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
+   "date": "2026-12-21T23:02:44Z",
+   "snippet": "Tesla (TSLA) is facing a new wrongful-death lawsuit over a fatal “Autopilot” crash. The widow of Dr. Syed Imam, an Illinois physician, says his 2025 Model 3 didn’t stop for a semi…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Syed-Imam-fatal-Tesla-Autopilot-crash.jpeg?quality=82&#038;strip=all&#038;w=1600"
+  },
   {
    "title": "Tesla Expected to Deliver First Cybercab in Next 48 Hours",
    "source": "Not a Tesla App",
@@ -94,14 +102,6 @@
    "date": "2026-12-19T18:45:00Z",
    "snippet": "A Grok engineer says responses in Tesla vehicles will get shorter, give less chatty responses after owners complained Grok talks too much. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-text-messages-first-look.webp/1ef606add4a88fd4ae42d0360126c753/tesla-grok-text-messages-first-look.jpg"
-  },
-  {
-   "title": "Tesla improved texting in your car with Grok, but SpaceX just made it even better",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/text-messaging-tesla-grok-just-got-so-much-better/",
-   "date": "2026-12-19T17:06:15Z",
-   "snippet": "Text messaging in your Tesla with Grok just got a huge upgrade thanks to the team, who made some improvements based on our recommendations last night. Tesla rolled out a new…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
   }
  ]
 }
