@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:28:40Z",
+ "updated": "2026-12-22T21:12:40Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,54 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Launches Robotaxi Referrals: Here’s What You Get",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5242/tesla-launches-robotaxi-referrals-heres-what-you-get",
+   "date": "2026-12-22T20:26:00Z",
+   "snippet": "Tesla’s new Robotaxi referral program gives you $10 in ride credits per friend who rides, up to $150 a month. Here’s how it works. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab_69.webp/476b2cb31762b4610178e1f75011dd17/cybercab_69.jpg"
+  },
+  {
+   "title": "Tesla Launches Vehicle-to-Load in Europe for Model 3 and Y",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5241/tesla-launches-vehicle-to-load-in-europe-for-model-3-and-y",
+   "date": "2026-12-22T19:11:00Z",
+   "snippet": "Tesla is bringing V2L to newer Model 3 and Model Y vehicles in Europe with up to 3.7 kW of output. The Outlet Adapter arrives next month. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-vehicle-to-load-launch-in-europe.webp/e2edc35c1fd8071fa0b8d4cb8618a947/tesla-vehicle-to-load-launch-in-europe.jpg"
+  },
+  {
+   "title": "Tesla Model S/X Rumored to Get Reality View on Center Screen With FSD V15",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5240/tesla-model-sx-rumored-to-get-fsd-v15-with-reality-view-on-center-screen",
+   "date": "2026-12-22T18:32:00Z",
+   "snippet": "FSD v15 is reportedly rolling out to employee AI4 Model S/X cars, moving the new Reality View FSD visualization from the driver display to the center screen. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/model-s-reality-view-center-screen-hero.webp/ea915f945b6e3772d36ecf4bae49857b/model-s-reality-view-center-screen-hero.jpg"
+  },
+  {
+   "title": "Tesla App Update 4.64 Adds Zoom Support for Visualizations, Improves Swipe Gestures and Adds Cybercab Support",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/tesla-app-updates/version/4.64.0/release-notes",
+   "date": "2026-12-22T16:33:03Z",
+   "snippet": "We take a look at the release notes and what's new in Tesla app update 4.64.0. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-zoom-vis.webp/91fbae524cca05fd956c9719b6e2ad98/tesla-app-zoom-vis.jpg"
+  },
+  {
+   "title": "Tesla FSD Launches in Germany Ahead of EU-Wide Rollout",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5237/tesla-fsd-launches-in-germany-ahead-of-eu-wide-rollout",
+   "date": "2026-12-22T16:25:00Z",
+   "snippet": "Tesla is rolling out FSD (Supervised) in Germany after the country recognized the Dutch approval ahead of the planned EU-wide rollout in January. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-launch-in-germany-hero.webp/ab48dd740aa672ba344165bade45f326/tesla-fsd-launch-in-germany-hero.jpg"
+  },
+  {
+   "title": "Tesla Assisted Driving gets first EU approval following bloc-wide green light",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/",
+   "date": "2026-12-22T16:05:56Z",
+   "snippet": "Tesla Assisted Driving (TAD), the company’s driver assistance platform known as Full Self-Driving (FSD) in North America, received its first major approval today following its…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1e9-1f1ea.png"
+  },
   {
    "title": "This Tesla Model 3 Lost Just 4% Battery Health After 31,000 Miles In Canada's Frozen North",
    "source": "InsideEVs",
@@ -54,54 +102,6 @@
    "date": "2026-12-21T17:17:00Z",
    "snippet": "Tesla is rolling out FSD (Supervised) in Switzerland, its 13th European country, ahead of the EU-wide rollout expected in January. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-launch-switzerland-hero-2.webp/84a6f836c1918eb58b347995c5fe9981/tesla-fsd-launch-switzerland-hero-2.jpg"
-  },
-  {
-   "title": "Tesla Assisted Driving gets its newest approval in Europe",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-assisted-driving-newest-approval-europe-switzerland/",
-   "date": "2026-12-21T16:00:55Z",
-   "snippet": "Tesla announced on Monday that it was expanding its Assisted Driving platform, known as TAD, to Switzerland, announcing the start of deployment as soon as today as the Holiday…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f384.png"
-  },
-  {
-   "title": "Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/",
-   "date": "2026-12-21T15:10:38Z",
-   "snippet": "Matt Holm, the Austin real-estate agent in line to be the first private owner of a Tesla Cybercab, wants the $29,990 two-seater to pick up prospective clients and bring them to…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/Tesla-Cybercab-hero.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "First Look at Tesla’s New Rear and Side Camera View [VIDEO]",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5225/first-look-at-teslas-new-rear-and-side-camera-view-video",
-   "date": "2026-12-21T14:30:00Z",
-   "snippet": "Tesla’s Holiday Update adds an on-screen rear and side camera view to the refreshed Model 3 and Model Y. Here’s how it works. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-2026-holiday-update-rear-and-side-camera-view-hero.webp/383aa8e14cb695de33bea5761857a065/tesla-2026-holiday-update-rear-and-side-camera-view-hero.jpg"
-  },
-  {
-   "title": "Tesla’s Cybercab Has A Clever Parking Trick With An Obvious Downside",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/819533/tesla-cybercab-parking-circling-around/",
-   "date": "2026-12-21T10:27:02Z",
-   "snippet": "Why bother finding a parking spot when your car can simply drive around until you need it again?",
-   "image": "https://cdn.motor1.com/images/mgl/eo7ELE/s3/tesla-cybercab-fleet-austin-texas.jpg"
-  },
-  {
-   "title": "Tesla Cybercab riders recount police chase during their “robo-date”",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
-   "date": "2026-12-20T17:57:26Z",
-   "snippet": "Tesla Cybercab riders recount how their car handled a police chase by holding its position. The post Tesla Cybercab riders recount police chase during their “robo-date” appeared…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f633.png"
-  },
-  {
-   "title": "Tesla App Update Adds Cybercab Support Ahead of Deliveries",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries",
-   "date": "2026-12-20T16:30:00Z",
-   "snippet": "Tesla app 4.64.0 adds Cybercab support, including Banish-style self-parking and Hold mode, ahead of the first personal Cybercab deliveries. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-app-4-64-0-cybercab-assets-7-1797782213.webp/c37b919ee717d94dc3f51c1ef115fd18/tesla-app-4-64-0-cybercab-assets-7-1797782213.jpg"
   }
  ]
 }
