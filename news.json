@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:04:54Z",
+ "updated": "2026-12-22T15:28:40Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,22 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "This Tesla Model 3 Lost Just 4% Battery Health After 31,000 Miles In Canada's Frozen North",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/819689/tesla-model-3-freezing-winter-battery-degradation/",
+   "date": "2026-12-22T09:10:01Z",
+   "snippet": "Temperatures as low as -40°F didn’t affect this Model Y’s battery health as much as the owner expected.",
+   "image": "https://cdn.motor1.com/images/mgl/ojyqP7/s3/a-tesla-model-3-owner-left-his-ev-on-through-the-freezing-night.jpg"
+  },
+  {
+   "title": "Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-robotaxi-hub-tampa-permit/",
+   "date": "2026-12-22T07:45:48Z",
+   "snippet": "Tesla plans a 48 stall private Robotaxi charging hub in Tampa, according to permit filings. The post Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
+  },
   {
    "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
    "source": "Electrek",
@@ -86,22 +102,6 @@
    "date": "2026-12-20T16:30:00Z",
    "snippet": "Tesla app 4.64.0 adds Cybercab support, including Banish-style self-parking and Hold mode, ahead of the first personal Cybercab deliveries. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-app-4-64-0-cybercab-assets-7-1797782213.webp/c37b919ee717d94dc3f51c1ef115fd18/tesla-app-4-64-0-cybercab-assets-7-1797782213.jpg"
-  },
-  {
-   "title": "Tesla app gives Cybercab owners a Banish style drop off",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
-   "date": "2026-12-20T04:29:07Z",
-   "snippet": "Tesla app version 4.64.0 adds Cybercab support and reveals a Banish style drop off flow. The post Tesla app gives Cybercab owners a Banish style drop off appeared first on…",
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-app-cybercab-banish-drop-off.jpg"
-  },
-  {
-   "title": "Grok Engineer Promises Shorter Replies for Tesla Texting",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5222/grok-engineer-promises-shorter-replies-for-tesla-texting",
-   "date": "2026-12-19T18:45:00Z",
-   "snippet": "A Grok engineer says responses in Tesla vehicles will get shorter, give less chatty responses after owners complained Grok talks too much. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-text-messages-first-look.webp/1ef606add4a88fd4ae42d0360126c753/tesla-grok-text-messages-first-look.jpg"
   }
  ]
 }
