@@ -1,11 +1,68 @@
 {
- "updated": "2026-12-23T15:25:33Z",
+ "updated": "2026-12-23T20:59:37Z",
  "sources": [
   "Electrek",
   "Teslarati",
-  "Not a Tesla App"
+  "Not a Tesla App",
+  "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Makes History With First Personal Cybercab Delivery",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery",
+   "date": "2026-12-23T19:25:00Z",
+   "snippet": "Tesla has delivered its first personal Cybercab, which drove itself from the factory to the owner’s home. Here are the specs, pricing, and what’s included. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/first-personal-cybercab-delivery-hero.webp/9181082fc39c3a2ee451a0e7554a9e31/first-personal-cybercab-delivery-hero.jpg"
+  },
+  {
+   "title": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+   "date": "2026-12-23T18:42:03Z",
+   "snippet": "Tesla delivered its first Cybercab to a private customer in Austin today, and the company says the $29,990 two-seater drove itself to the buyer’s home. If that sounds familiar…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-Cybercab-orders.jpeg?quality=82&#038;strip=all&#038;w=1600"
+  },
+  {
+   "title": "Tesla Cybercab drives itself to owner’s house, completing first delivery autonomously",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
+   "date": "2026-12-23T17:41:19Z",
+   "snippet": "A Tesla Cybercab drove itself to its owner’s house today, completing the first delivery of the vehicle, and of course, it happened fully autonomously. The car arrived this morning…",
+   "image": null
+  },
+  {
+   "title": "Tesla Redesigns Model S/X UI: Adds Full-Screen Reality View & Parked Visuals, Updates Instrument Cluster",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5244/tesla-redesigns-model-sx-ui-adds-full-screen-reality-view-parked-visuals-updates-instrument-cluster",
+   "date": "2026-12-23T17:41:00Z",
+   "snippet": "FSD v15.1.6 gives the Model S/X a Model 3/Y-style UI with Reality View on the center screen, a new parked view, a reworked instrument cluster, and more. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/model-s/model-s-x-center-screen-layout.webp/d3f79fc3907177ab463015c458fa3629/model-s-x-center-screen-layout.jpg"
+  },
+  {
+   "title": "Tesla Just Delivered Its First Self-Driving Cybercab To A Customer",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
+   "date": "2026-12-23T17:21:56Z",
+   "snippet": "A buyer in Texas took delivery of the steering wheel-free two-seater on Wednesday.",
+   "image": "https://cdn.motor1.com/images/mgl/NG6bYG/s3/tesla-cybercabs-in-austin.jpg"
+  },
+  {
+   "title": "Tesla’s Model Y And Model 3 Can Now Power Appliances In Europe",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/819849/tesla-model-3-model-y-vehicle-to-load-europe/",
+   "date": "2026-12-23T08:18:10Z",
+   "snippet": "The only EVs sold by Tesla in Europe finally gain vehicle-to-load functionality.",
+   "image": "https://cdn.motor1.com/images/mgl/ko80qx/s3/tesla-powershare-vehicle-to-load-v2l-for-european-model-3-and-model-y.jpg"
+  },
+  {
+   "title": "Tesla FSD V15.1.6 Release Notes (Update 2026.44.25.12)",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25.12/release-notes",
+   "date": "2026-12-23T07:30:06Z",
+   "snippet": "We take a look at the release notes and what's new in Tesla update 2026.44.25.12. Read More",
+   "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/driving-visualization.png/db8c9cebec31f3e84430bb4dfef58bac/driving-visualization.jpg"
+  },
   {
    "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
    "source": "Teslarati",
@@ -31,14 +88,6 @@
    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab_69.webp/476b2cb31762b4610178e1f75011dd17/cybercab_69.jpg"
   },
   {
-   "title": "Tesla FSD V15.1.4 Release Notes (2026.44.25.11)",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25.11/release-notes",
-   "date": "2026-12-22T19:30:06Z",
-   "snippet": "We take a look at the release notes and what's new in Tesla update 2026.44.25.11. Read More",
-   "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/fsd-supervised-v1513.png/46eba2170f0d229861649f64e5bddf84/fsd-supervised-v1513.jpg"
-  },
-  {
    "title": "Tesla Launches Vehicle-to-Load in Europe for Model 3 and Y",
    "source": "Not a Tesla App",
    "link": "https://www.notateslaapp.com/news/5241/tesla-launches-vehicle-to-load-in-europe-for-model-3-and-y",
@@ -53,54 +102,6 @@
    "date": "2026-12-22T18:32:00Z",
    "snippet": "FSD v15 is reportedly rolling out to employee AI4 Model S/X cars, moving the new Reality View FSD visualization from the driver display to the center screen. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/model-s-reality-view-center-screen-hero.webp/ea915f945b6e3772d36ecf4bae49857b/model-s-reality-view-center-screen-hero.jpg"
-  },
-  {
-   "title": "Tesla App Update 4.64 Adds Zoom Support for Visualizations, Improves Swipe Gestures and Adds Cybercab Support",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/tesla-app-updates/version/4.64.0/release-notes",
-   "date": "2026-12-22T16:33:03Z",
-   "snippet": "We take a look at the release notes and what's new in Tesla app update 4.64.0. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-zoom-vis.webp/91fbae524cca05fd956c9719b6e2ad98/tesla-app-zoom-vis.jpg"
-  },
-  {
-   "title": "Tesla FSD Launches in Germany Ahead of EU-Wide Rollout",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5237/tesla-fsd-launches-in-germany-ahead-of-eu-wide-rollout",
-   "date": "2026-12-22T16:25:00Z",
-   "snippet": "Tesla is rolling out FSD (Supervised) in Germany after the country recognized the Dutch approval ahead of the planned EU-wide rollout in January. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-launch-in-germany-hero.webp/ab48dd740aa672ba344165bade45f326/tesla-fsd-launch-in-germany-hero.jpg"
-  },
-  {
-   "title": "Tesla Assisted Driving gets first EU approval following bloc-wide green light",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/",
-   "date": "2026-12-22T16:05:56Z",
-   "snippet": "Tesla Assisted Driving (TAD), the company’s driver assistance platform known as Full Self-Driving (FSD) in North America, received its first major approval today following its…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1e9-1f1ea.png"
-  },
-  {
-   "title": "Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-robotaxi-hub-tampa-permit/",
-   "date": "2026-12-22T07:45:48Z",
-   "snippet": "Tesla plans a 48 stall private Robotaxi charging hub in Tampa, according to permit filings. The post Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
-  },
-  {
-   "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
-   "date": "2026-12-21T23:02:44Z",
-   "snippet": "Tesla (TSLA) is facing a new wrongful-death lawsuit over a fatal “Autopilot” crash. The widow of Dr. Syed Imam, an Illinois physician, says his 2025 Model 3 didn’t stop for a semi…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Syed-Imam-fatal-Tesla-Autopilot-crash.jpeg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla Expected to Deliver First Cybercab in Next 48 Hours",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours",
-   "date": "2026-12-21T19:12:00Z",
-   "snippet": "A Cybercab buyer says he got wiring instructions and expects delivery within 48 hours, just ahead of Christmas and Tesla’s year-end target. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab-employee-rides-giga-texas-1.webp/6afc3b1ef327d78c0470ea8bc8432abf/cybercab-employee-rides-giga-texas-1.jpg"
   }
  ]
 }
