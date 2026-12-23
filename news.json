@@ -1,11 +1,19 @@
 {
- "updated": "2026-12-23T04:21:23Z",
+ "updated": "2026-12-23T15:25:33Z",
  "sources": [
   "Electrek",
   "Teslarati",
   "Not a Tesla App"
  ],
  "items": [
+  {
+   "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
+   "date": "2026-12-23T04:28:05Z",
+   "snippet": "Tesla is planning to complete the first delivery of a Cybercab to a customer tomorrow, according to Matt Holm, President of the Tesla Owners Club of Austin, who revealed he…",
+   "image": null
+  },
   {
    "title": "Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests",
    "source": "Teslarati",
@@ -93,14 +101,6 @@
    "date": "2026-12-21T19:12:00Z",
    "snippet": "A Cybercab buyer says he got wiring instructions and expects delivery within 48 hours, just ahead of Christmas and Tesla’s year-end target. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab-employee-rides-giga-texas-1.webp/6afc3b1ef327d78c0470ea8bc8432abf/cybercab-employee-rides-giga-texas-1.jpg"
-  },
-  {
-   "title": "Tesla could have its first Cybercab police vehicle in Texas",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-could-have-first-cybercab-police-vehicle-texas/",
-   "date": "2026-12-21T18:18:02Z",
-   "snippet": "The Maverick County Sheriff’s Office will meet on Tuesday to finalize plans to implement a driverless, autonomous vehicle that would help identify and recover stolen vehicles in…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
   }
  ]
 }
