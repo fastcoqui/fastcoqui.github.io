@@ -1,12 +1,19 @@
 {
- "updated": "2026-12-22T21:12:40Z",
+ "updated": "2026-12-23T04:21:23Z",
  "sources": [
   "Electrek",
   "Teslarati",
-  "Not a Tesla App",
-  "InsideEVs"
+  "Not a Tesla App"
  ],
  "items": [
+  {
+   "title": "Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/south-korea-tesla-fsd-china-hyundai/",
+   "date": "2026-12-23T00:09:18Z",
+   "snippet": "South Korean official says government is holding out on Tesla FSD to wait for Hyundai. The post Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests…",
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-model-y-south-korea-delivery-storage-lot.jpg"
+  },
   {
    "title": "Tesla Launches Robotaxi Referrals: Here’s What You Get",
    "source": "Not a Tesla App",
@@ -14,6 +21,14 @@
    "date": "2026-12-22T20:26:00Z",
    "snippet": "Tesla’s new Robotaxi referral program gives you $10 in ride credits per friend who rides, up to $150 a month. Here’s how it works. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab_69.webp/476b2cb31762b4610178e1f75011dd17/cybercab_69.jpg"
+  },
+  {
+   "title": "Tesla FSD V15.1.4 Release Notes (2026.44.25.11)",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25.11/release-notes",
+   "date": "2026-12-22T19:30:06Z",
+   "snippet": "We take a look at the release notes and what's new in Tesla update 2026.44.25.11. Read More",
+   "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/fsd-supervised-v1513.png/46eba2170f0d229861649f64e5bddf84/fsd-supervised-v1513.jpg"
   },
   {
    "title": "Tesla Launches Vehicle-to-Load in Europe for Model 3 and Y",
@@ -56,14 +71,6 @@
    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1e9-1f1ea.png"
   },
   {
-   "title": "This Tesla Model 3 Lost Just 4% Battery Health After 31,000 Miles In Canada's Frozen North",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/819689/tesla-model-3-freezing-winter-battery-degradation/",
-   "date": "2026-12-22T09:10:01Z",
-   "snippet": "Temperatures as low as -40°F didn’t affect this Model Y’s battery health as much as the owner expected.",
-   "image": "https://cdn.motor1.com/images/mgl/ojyqP7/s3/a-tesla-model-3-owner-left-his-ev-on-through-the-freezing-night.jpg"
-  },
-  {
    "title": "Why Tesla’s upcoming 48-stall V4 charging hub in Tampa is off limits to the public",
    "source": "Teslarati",
    "link": "https://www.teslarati.com/tesla-robotaxi-hub-tampa-permit/",
@@ -94,14 +101,6 @@
    "date": "2026-12-21T18:18:02Z",
    "snippet": "The Maverick County Sheriff’s Office will meet on Tuesday to finalize plans to implement a driverless, autonomous vehicle that would help identify and recover stolen vehicles in…",
    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
-  },
-  {
-   "title": "Tesla Launches FSD in Switzerland Ahead of EU-Wide Rollout",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout",
-   "date": "2026-12-21T17:17:00Z",
-   "snippet": "Tesla is rolling out FSD (Supervised) in Switzerland, its 13th European country, ahead of the EU-wide rollout expected in January. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-launch-switzerland-hero-2.webp/84a6f836c1918eb58b347995c5fe9981/tesla-fsd-launch-switzerland-hero-2.jpg"
   }
  ]
 }
