@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:29:02Z",
+ "updated": "2026-12-24T15:18:37Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Cybercab army spotted in downtown Dallas right after a massive Texas registration surge",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-cybercab-downtown-dallas-staging-lot/",
+   "date": "2026-12-24T07:40:05Z",
+   "snippet": "A downtown Dallas Cybercab lot with an estimated 60 to 80 Tesla vehicles surfaced Wednesday. The post Tesla Cybercab army spotted in downtown Dallas right after a massive Texas…",
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-downtown-dallas-row.jpg"
+  },
   {
    "title": "Tesla Engineer: New Model S/X UI Will Speed Up New Features",
    "source": "Not a Tesla App",
@@ -94,14 +102,6 @@
    "date": "2026-12-23T07:30:06Z",
    "snippet": "We take a look at the release notes and what's new in Tesla update 2026.44.25.12. Read More",
    "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/driving-visualization.png/db8c9cebec31f3e84430bb4dfef58bac/driving-visualization.jpg"
-  },
-  {
-   "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
-   "date": "2026-12-23T04:28:05Z",
-   "snippet": "Tesla is planning to complete the first delivery of a Cybercab to a customer tomorrow, according to Matt Holm, President of the Tesla Owners Club of Austin, who revealed he…",
-   "image": null
   }
  ]
 }
