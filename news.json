@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:59:37Z",
+ "updated": "2026-12-24T04:29:02Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,38 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Engineer: New Model S/X UI Will Speed Up New Features",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5248/tesla-engineer-new-model-sx-ui-will-speed-up-new-features",
+   "date": "2026-12-23T23:15:00Z",
+   "snippet": "A Tesla UI engineer says the redesigned Model S/X interface will make it easier to bring new features to the cars going forward. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/model-s-x-full-screen-parked-visualization.webp/1c1064621e186de34325b00a92e10186/model-s-x-full-screen-parked-visualization.jpg"
+  },
+  {
+   "title": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/",
+   "date": "2026-12-23T23:04:06Z",
+   "snippet": "The Tesla Cybercab's first buyer said the automaker offered to charge it for him at Superchargers.",
+   "image": "https://cdn.motor1.com/images/mgl/y21LrG/s3/tesla-cybercab-first-delivery.jpg"
+  },
+  {
+   "title": "Tesla FSD Engineer Confirms Tap-to-Drive Is Coming Soon",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5247/tesla-fsd-engineer-confirms-tap-to-drive-is-coming-soon",
+   "date": "2026-12-23T22:40:00Z",
+   "snippet": "Tesla’s Phil Duan says an upcoming release will let you tap anywhere in Reality View to have the car drive or park there. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-25.webp/8446eee40355db581e371fc40a5de679/tesla-reality-view-25.jpg"
+  },
+  {
+   "title": "First Look at Owning a Cybercab in the Tesla App [VIDEO]",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5246/first-look-at-owning-a-cybercab-in-the-tesla-app-video",
+   "date": "2026-12-23T21:55:00Z",
+   "snippet": "A new video shows the Tesla app’s Cybercab setup, Banish parking, Pick Me Up, attendant charging and the new Hold Vehicle option. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-cybercab-support-tesla-app.webp/716c948e7b3bbb4344b1da33c4803ea1/tesla-cybercab-support-tesla-app.jpg"
+  },
   {
    "title": "Tesla Makes History With First Personal Cybercab Delivery",
    "source": "Not a Tesla App",
@@ -40,12 +72,12 @@
    "image": "https://www.notateslaapp.com/img/containers/article_images/model-s/model-s-x-center-screen-layout.webp/d3f79fc3907177ab463015c458fa3629/model-s-x-center-screen-layout.jpg"
   },
   {
-   "title": "Tesla Just Delivered Its First Self-Driving Cybercab To A Customer",
+   "title": "Tesla Just Sold Someone A Car With No Steering Wheel",
    "source": "InsideEVs",
    "link": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
    "date": "2026-12-23T17:21:56Z",
-   "snippet": "A buyer in Texas took delivery of the steering wheel-free two-seater on Wednesday.",
-   "image": "https://cdn.motor1.com/images/mgl/NG6bYG/s3/tesla-cybercabs-in-austin.jpg"
+   "snippet": "A buyer in Texas took delivery of the two-seat Cybercab on Wednesday, a first for the company.",
+   "image": "https://cdn.motor1.com/images/mgl/3WBb3A/s3/tesla-customer-takes-delivery-of-cybercab.jpg"
   },
   {
    "title": "Tesla’s Model Y And Model 3 Can Now Power Appliances In Europe",
@@ -70,38 +102,6 @@
    "date": "2026-12-23T04:28:05Z",
    "snippet": "Tesla is planning to complete the first delivery of a Cybercab to a customer tomorrow, according to Matt Holm, President of the Tesla Owners Club of Austin, who revealed he…",
    "image": null
-  },
-  {
-   "title": "Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/south-korea-tesla-fsd-china-hyundai/",
-   "date": "2026-12-23T00:09:18Z",
-   "snippet": "South Korean official says government is holding out on Tesla FSD to wait for Hyundai. The post Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests…",
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-model-y-south-korea-delivery-storage-lot.jpg"
-  },
-  {
-   "title": "Tesla Launches Robotaxi Referrals: Here’s What You Get",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5242/tesla-launches-robotaxi-referrals-heres-what-you-get",
-   "date": "2026-12-22T20:26:00Z",
-   "snippet": "Tesla’s new Robotaxi referral program gives you $10 in ride credits per friend who rides, up to $150 a month. Here’s how it works. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/cybercab_69.webp/476b2cb31762b4610178e1f75011dd17/cybercab_69.jpg"
-  },
-  {
-   "title": "Tesla Launches Vehicle-to-Load in Europe for Model 3 and Y",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5241/tesla-launches-vehicle-to-load-in-europe-for-model-3-and-y",
-   "date": "2026-12-22T19:11:00Z",
-   "snippet": "Tesla is bringing V2L to newer Model 3 and Model Y vehicles in Europe with up to 3.7 kW of output. The Outlet Adapter arrives next month. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-vehicle-to-load-launch-in-europe.webp/e2edc35c1fd8071fa0b8d4cb8618a947/tesla-vehicle-to-load-launch-in-europe.jpg"
-  },
-  {
-   "title": "Tesla Model S/X Rumored to Get Reality View on Center Screen With FSD V15",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5240/tesla-model-sx-rumored-to-get-fsd-v15-with-reality-view-on-center-screen",
-   "date": "2026-12-22T18:32:00Z",
-   "snippet": "FSD v15 is reportedly rolling out to employee AI4 Model S/X cars, moving the new Reality View FSD visualization from the driver display to the center screen. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/model-s-reality-view-center-screen-hero.webp/ea915f945b6e3772d36ecf4bae49857b/model-s-reality-view-center-screen-hero.jpg"
   }
  ]
 }
