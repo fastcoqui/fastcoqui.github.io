@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:18:37Z",
+ "updated": "2026-12-24T20:58:10Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,38 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
+   "date": "2026-12-24T20:41:08Z",
+   "snippet": "Tesla has released a new video showcasing the premier feature of Full Self-Driving (Supervised) version 15.2, which is Manual Parking Spot and Parking Orientation selection…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f923.png"
+  },
+  {
+   "title": "Tesla FSD V15.2 Adds Tap-to-Park in Reality View, Lets You Choose to Back In or Pull In",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5251/tesla-fsd-v152-adds-tap-to-park-in-reality-view-lets-you-choose-to-back-in-or-pull-in",
+   "date": "2026-12-24T20:19:00Z",
+   "snippet": "FSD v15.2 adds tap-to-drive in Reality View, letting you pick an exact parking spot and choose whether to pull in or back in by just tapping the screen. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-tap-to-drive-promo-video-hero-2.jpg/bb70a0493977da334aa24659d9f1ad1c/tesla-tap-to-drive-promo-video-hero-2.jpg"
+  },
+  {
+   "title": "Tesla Launches New Aero Cargo Box for Model Y, Model Y L",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5250/tesla-launches-new-aero-cargo-box-for-model-y-model-y-l",
+   "date": "2026-12-24T19:34:00Z",
+   "snippet": "Tesla’s new $1,250 Aero Cargo Box adds 13 cubic feet of waterproof roof storage to the Model Y and Model Y L. A roof rack is required. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/model-y-aero-cargo-box-1.webp/dc570a81afd45a31403376abe926906e/model-y-aero-cargo-box-1.jpg"
+  },
+  {
+   "title": "Tesla Drops Dumb Summon in FSD V15, Leaving Only ASS",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5249/tesla-drops-dumb-summon-in-fsd-v15-leaving-only-ass",
+   "date": "2026-12-24T19:15:00Z",
+   "snippet": "Tesla has removed Dumb Summon from the app for FSD v15 cars, leaving Actually Smart Summon as the only Summon option. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2022/smart-summon.jpg/138a58903b1dc7e1759ac22d500a557c/smart-summon.jpg"
+  },
   {
    "title": "Tesla Cybercab army spotted in downtown Dallas right after a massive Texas registration surge",
    "source": "Teslarati",
@@ -70,38 +102,6 @@
    "date": "2026-12-23T17:41:19Z",
    "snippet": "A Tesla Cybercab drove itself to its owner’s house today, completing the first delivery of the vehicle, and of course, it happened fully autonomously. The car arrived this morning…",
    "image": null
-  },
-  {
-   "title": "Tesla Redesigns Model S/X UI: Adds Full-Screen Reality View & Parked Visuals, Updates Instrument Cluster",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5244/tesla-redesigns-model-sx-ui-adds-full-screen-reality-view-parked-visuals-updates-instrument-cluster",
-   "date": "2026-12-23T17:41:00Z",
-   "snippet": "FSD v15.1.6 gives the Model S/X a Model 3/Y-style UI with Reality View on the center screen, a new parked view, a reworked instrument cluster, and more. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/model-s/model-s-x-center-screen-layout.webp/d3f79fc3907177ab463015c458fa3629/model-s-x-center-screen-layout.jpg"
-  },
-  {
-   "title": "Tesla Just Sold Someone A Car With No Steering Wheel",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
-   "date": "2026-12-23T17:21:56Z",
-   "snippet": "A buyer in Texas took delivery of the two-seat Cybercab on Wednesday, a first for the company.",
-   "image": "https://cdn.motor1.com/images/mgl/3WBb3A/s3/tesla-customer-takes-delivery-of-cybercab.jpg"
-  },
-  {
-   "title": "Tesla’s Model Y And Model 3 Can Now Power Appliances In Europe",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/819849/tesla-model-3-model-y-vehicle-to-load-europe/",
-   "date": "2026-12-23T08:18:10Z",
-   "snippet": "The only EVs sold by Tesla in Europe finally gain vehicle-to-load functionality.",
-   "image": "https://cdn.motor1.com/images/mgl/ko80qx/s3/tesla-powershare-vehicle-to-load-v2l-for-european-model-3-and-model-y.jpg"
-  },
-  {
-   "title": "Tesla FSD V15.1.6 Release Notes (Update 2026.44.25.12)",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25.12/release-notes",
-   "date": "2026-12-23T07:30:06Z",
-   "snippet": "We take a look at the release notes and what's new in Tesla update 2026.44.25.12. Read More",
-   "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/driving-visualization.png/db8c9cebec31f3e84430bb4dfef58bac/driving-visualization.jpg"
   }
  ]
 }
