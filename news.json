@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:58:10Z",
+ "updated": "2026-12-25T04:07:57Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,22 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Engineer Explains How the New Mobile Game Controller Was Made",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5253/tesla-engineer-explains-how-the-new-mobile-game-controller-was-made",
+   "date": "2026-12-24T22:14:00Z",
+   "snippet": "A Tesla UI engineer explains how the Holiday Update’s Mobile Controller, which turns your phone into a Tesla Arcade gamepad, came to life. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-mobile-controller-1.webp/0de46c233bafb9305a4a15421d6ddc46/tesla-app-mobile-controller-1.jpg"
+  },
+  {
+   "title": "How Tesla’s Manual Cybercab Controls Look and Work",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5252/how-teslas-manual-cybercab-controls-look-and-work",
+   "date": "2026-12-24T21:28:00Z",
+   "snippet": "New videos from owners show how the Cybercab’s on-screen joystick works, from shifting gears and steering to the horn. Tesla built it with first responders. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-cybercab-manual-controls-up-close.webp/176c5ed2e1b74620298d9813a06dad4f/tesla-cybercab-manual-controls-up-close.jpg"
+  },
   {
    "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
    "source": "Teslarati",
@@ -86,22 +102,6 @@
    "date": "2026-12-23T19:25:00Z",
    "snippet": "Tesla has delivered its first personal Cybercab, which drove itself from the factory to the owner’s home. Here are the specs, pricing, and what’s included. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/first-personal-cybercab-delivery-hero.webp/9181082fc39c3a2ee451a0e7554a9e31/first-personal-cybercab-delivery-hero.jpg"
-  },
-  {
-   "title": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
-   "date": "2026-12-23T18:42:03Z",
-   "snippet": "Tesla delivered its first Cybercab to a private customer in Austin today, and the company says the $29,990 two-seater drove itself to the buyer’s home. If that sounds familiar…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-Cybercab-orders.jpeg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla Cybercab drives itself to owner’s house, completing first delivery autonomously",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
-   "date": "2026-12-23T17:41:19Z",
-   "snippet": "A Tesla Cybercab drove itself to its owner’s house today, completing the first delivery of the vehicle, and of course, it happened fully autonomously. The car arrived this morning…",
-   "image": null
   }
  ]
 }
