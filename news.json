@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:07:57Z",
+ "updated": "2026-12-25T21:01:34Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,22 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Model S/X Get Improved Rear Camera With Holiday Update",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5260/tesla-model-sx-get-improved-rear-camera-with-holiday-update",
+   "date": "2026-12-25T20:15:00Z",
+   "snippet": "Tesla’s Holiday Update gives the Model S/X the Model 3/Y Camera app, with clear labels and a layout that clearly shows which camera you’re viewing. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-camera-app-rear-left-right-hero.webp/caeff877c3accaca9ec3a12263fbb214/tesla-camera-app-rear-left-right-hero.jpg"
+  },
+  {
+   "title": "Tesla's Holiday Update Leaves an Extra Gift Under the Tree for Model S/X Owners",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5254/teslas-holiday-update-leaves-an-extra-gift-under-the-tree-for-model-sx-owners",
+   "date": "2026-12-25T16:18:00Z",
+   "snippet": "Tesla’s Holiday Update brings Paint Shop decals to the Model S and Model X, even though the release notes don’t list them. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-decals-1798212809.webp/652de9c94c1bdcf1114a080ba7d26de2/tesla-app-decals-1798212809.jpg"
+  },
   {
    "title": "Tesla Engineer Explains How the New Mobile Game Controller Was Made",
    "source": "Not a Tesla App",
@@ -86,22 +102,6 @@
    "date": "2026-12-23T22:40:00Z",
    "snippet": "Tesla’s Phil Duan says an upcoming release will let you tap anywhere in Reality View to have the car drive or park there. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-25.webp/8446eee40355db581e371fc40a5de679/tesla-reality-view-25.jpg"
-  },
-  {
-   "title": "First Look at Owning a Cybercab in the Tesla App [VIDEO]",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5246/first-look-at-owning-a-cybercab-in-the-tesla-app-video",
-   "date": "2026-12-23T21:55:00Z",
-   "snippet": "A new video shows the Tesla app’s Cybercab setup, Banish parking, Pick Me Up, attendant charging and the new Hold Vehicle option. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-cybercab-support-tesla-app.webp/716c948e7b3bbb4344b1da33c4803ea1/tesla-cybercab-support-tesla-app.jpg"
-  },
-  {
-   "title": "Tesla Makes History With First Personal Cybercab Delivery",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery",
-   "date": "2026-12-23T19:25:00Z",
-   "snippet": "Tesla has delivered its first personal Cybercab, which drove itself from the factory to the owner’s home. Here are the specs, pricing, and what’s included. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/first-personal-cybercab-delivery-hero.webp/9181082fc39c3a2ee451a0e7554a9e31/first-personal-cybercab-delivery-hero.jpg"
   }
  ]
 }
