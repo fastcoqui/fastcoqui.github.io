@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:51:35Z",
+ "updated": "2026-12-26T23:17:11Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,22 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
+   "date": "2026-12-26T22:50:01Z",
+   "snippet": "Teslarati video gives a first look at Tesla Tap to Go picking a Supercharger stall. The post Tesla Tap to Go first look shows drivers picking a Supercharger stall appeared first…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
+  },
+  {
+   "title": "First Look: New Parking Options and Parking Direction in Reality View With FSD V15.2",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5264/first-look-at-new-parking-options-and-parking-direction-in-reality-view-with-fsd-v152-videos",
+   "date": "2026-12-26T21:32:00Z",
+   "snippet": "See Tesla’s new Tap to Go in action. FSD v15.2 lets you pick any parking spot in Reality View and choose to back in or pull in. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v15-2-tap-to-go-hero-parking-lot.webp/406ec6a9cfdb87a93db72eecf9967993/fsd-v15-2-tap-to-go-hero-parking-lot.jpg"
+  },
   {
    "title": "Tesla Releases FSD V15.2 With Tap-to-Drive and Grok FSD Controls",
    "source": "Not a Tesla App",
@@ -86,22 +102,6 @@
    "date": "2026-12-24T21:28:00Z",
    "snippet": "New videos from owners show how the Cybercab’s on-screen joystick works, from shifting gears and steering to the horn. Tesla built it with first responders. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-cybercab-manual-controls-up-close.webp/176c5ed2e1b74620298d9813a06dad4f/tesla-cybercab-manual-controls-up-close.jpg"
-  },
-  {
-   "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
-   "date": "2026-12-24T20:41:08Z",
-   "snippet": "Tesla has released a new video showcasing the premier feature of Full Self-Driving (Supervised) version 15.2, which is Manual Parking Spot and Parking Orientation selection…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f923.png"
-  },
-  {
-   "title": "Tesla FSD V15.2 Adds Tap-to-Park in Reality View, Lets You Choose to Back In or Pull In",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5251/tesla-fsd-v152-adds-tap-to-park-in-reality-view-lets-you-choose-to-back-in-or-pull-in",
-   "date": "2026-12-24T20:19:00Z",
-   "snippet": "FSD v15.2 adds tap-to-drive in Reality View, letting you pick an exact parking spot and choose whether to pull in or back in by just tapping the screen. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-tap-to-drive-promo-video-hero-2.jpg/bb70a0493977da334aa24659d9f1ad1c/tesla-tap-to-drive-promo-video-hero-2.jpg"
   }
  ]
 }
