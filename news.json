@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:01:34Z",
+ "updated": "2026-12-26T04:06:09Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Updates Semi Software With Update 2026.44.25.9",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5261/tesla-updates-tesla-semi-software-with-update-202644259",
+   "date": "2026-12-25T21:11:00Z",
+   "snippet": "Tesla Semi update 2026.44.25.9 adds scheduled cabin and battery preconditioning, set from Tesla for Business or the mobile app. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/semi/semi_84-1795014295.webp/2ec715780e2f7d77873f4dfd872fdfae/semi_84-1795014295.jpg"
+  },
   {
    "title": "Tesla Model S/X Get Improved Rear Camera With Holiday Update",
    "source": "Not a Tesla App",
@@ -94,14 +102,6 @@
    "date": "2026-12-23T23:04:06Z",
    "snippet": "The Tesla Cybercab's first buyer said the automaker offered to charge it for him at Superchargers.",
    "image": "https://cdn.motor1.com/images/mgl/y21LrG/s3/tesla-cybercab-first-delivery.jpg"
-  },
-  {
-   "title": "Tesla FSD Engineer Confirms Tap-to-Drive Is Coming Soon",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5247/tesla-fsd-engineer-confirms-tap-to-drive-is-coming-soon",
-   "date": "2026-12-23T22:40:00Z",
-   "snippet": "Tesla’s Phil Duan says an upcoming release will let you tap anywhere in Reality View to have the car drive or park there. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-25.webp/8446eee40355db581e371fc40a5de679/tesla-reality-view-25.jpg"
   }
  ]
 }
