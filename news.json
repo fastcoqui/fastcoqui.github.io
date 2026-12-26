@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:06:09Z",
+ "updated": "2026-12-26T14:36:54Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
+   "date": "2026-12-26T07:12:59Z",
+   "snippet": "Japan drops steering wheel and pedal rules on December 27, opening doors for Tesla Cybercab. The post Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel…",
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-autonomous-vehicle-japan-standards.jpg"
+  },
   {
    "title": "Tesla Updates Semi Software With Update 2026.44.25.9",
    "source": "Not a Tesla App",
@@ -94,14 +102,6 @@
    "date": "2026-12-23T23:15:00Z",
    "snippet": "A Tesla UI engineer says the redesigned Model S/X interface will make it easier to bring new features to the cars going forward. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/model-s-x-full-screen-parked-visualization.webp/1c1064621e186de34325b00a92e10186/model-s-x-full-screen-parked-visualization.jpg"
-  },
-  {
-   "title": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/",
-   "date": "2026-12-23T23:04:06Z",
-   "snippet": "The Tesla Cybercab's first buyer said the automaker offered to charge it for him at Superchargers.",
-   "image": "https://cdn.motor1.com/images/mgl/y21LrG/s3/tesla-cybercab-first-delivery.jpg"
   }
  ]
 }
