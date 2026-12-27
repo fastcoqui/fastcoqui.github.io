@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:41:07Z",
+ "updated": "2026-12-27T23:25:07Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
+   "date": "2026-12-27T18:39:05Z",
+   "snippet": "A Cybercab owner shows his car driving off to charge while he walks his dog. The post Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch…",
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-gold-robotaxi-shared-fleet-earnings.jpg"
+  },
   {
    "title": "Tesla FSD V15.2 Cuts Reality View Lag and Improves Graphics",
    "source": "Not a Tesla App",
@@ -94,14 +102,6 @@
    "date": "2026-12-25T20:15:00Z",
    "snippet": "Tesla’s Holiday Update gives the Model S/X the Model 3/Y Camera app, with clear labels and a layout that clearly shows which camera you’re viewing. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-camera-app-rear-left-right-hero.webp/caeff877c3accaca9ec3a12263fbb214/tesla-camera-app-rear-left-right-hero.jpg"
-  },
-  {
-   "title": "Tesla's Holiday Update Leaves an Extra Gift Under the Tree for Model S/X Owners",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5254/teslas-holiday-update-leaves-an-extra-gift-under-the-tree-for-model-sx-owners",
-   "date": "2026-12-25T16:18:00Z",
-   "snippet": "Tesla’s Holiday Update brings Paint Shop decals to the Model S and Model X, even though the release notes don’t list them. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-decals-1798212809.webp/652de9c94c1bdcf1114a080ba7d26de2/tesla-app-decals-1798212809.jpg"
   }
  ]
 }
