@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:17:11Z",
+ "updated": "2026-12-27T03:48:18Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "First Look at Grok FSD Voice Controls in V15.2 [VIDEOS]",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos",
+   "date": "2026-12-26T23:47:00Z",
+   "snippet": "FSD v15.2 lets you start Self-Driving, change routes and adjust speed profiles by talking to Grok. See it in action. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v15-2-grok-controls-hero-parking-lot.webp/11b4c233d81f0bdcb57668189875e9b9/fsd-v15-2-grok-controls-hero-parking-lot.jpg"
+  },
   {
    "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
    "source": "Teslarati",
@@ -94,14 +102,6 @@
    "date": "2026-12-24T22:14:00Z",
    "snippet": "A Tesla UI engineer explains how the Holiday Update’s Mobile Controller, which turns your phone into a Tesla Arcade gamepad, came to life. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-mobile-controller-1.webp/0de46c233bafb9305a4a15421d6ddc46/tesla-app-mobile-controller-1.jpg"
-  },
-  {
-   "title": "How Tesla’s Manual Cybercab Controls Look and Work",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5252/how-teslas-manual-cybercab-controls-look-and-work",
-   "date": "2026-12-24T21:28:00Z",
-   "snippet": "New videos from owners show how the Cybercab’s on-screen joystick works, from shifting gears and steering to the horn. Tesla built it with first responders. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-cybercab-manual-controls-up-close.webp/176c5ed2e1b74620298d9813a06dad4f/tesla-cybercab-manual-controls-up-close.jpg"
   }
  ]
 }
