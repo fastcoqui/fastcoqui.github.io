@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:48:18Z",
+ "updated": "2026-12-27T17:41:07Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,14 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla FSD V15.2 Cuts Reality View Lag and Improves Graphics",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5266/tesla-fsd-v152-cuts-reality-view-lag-and-improves-graphics",
+   "date": "2026-12-27T16:00:00Z",
+   "snippet": "Tests show FSD v15.2 cuts Reality View lag by about 18%, while road signs, lane markings, and buildings look sharper. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-v15-2-reality-view-graphics-15-0-1-vs-15-2-hero.jpg/0349a4d481f4a9c0e86e14e79b339fbd/tesla-fsd-v15-2-reality-view-graphics-15-0-1-vs-15-2-hero.jpg"
+  },
   {
    "title": "First Look at Grok FSD Voice Controls in V15.2 [VIDEOS]",
    "source": "Not a Tesla App",
@@ -94,14 +102,6 @@
    "date": "2026-12-25T16:18:00Z",
    "snippet": "Tesla’s Holiday Update brings Paint Shop decals to the Model S and Model X, even though the release notes don’t list them. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-decals-1798212809.webp/652de9c94c1bdcf1114a080ba7d26de2/tesla-app-decals-1798212809.jpg"
-  },
-  {
-   "title": "Tesla Engineer Explains How the New Mobile Game Controller Was Made",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5253/tesla-engineer-explains-how-the-new-mobile-game-controller-was-made",
-   "date": "2026-12-24T22:14:00Z",
-   "snippet": "A Tesla UI engineer explains how the Holiday Update’s Mobile Controller, which turns your phone into a Tesla Arcade gamepad, came to life. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-mobile-controller-1.webp/0de46c233bafb9305a4a15421d6ddc46/tesla-app-mobile-controller-1.jpg"
   }
  ]
 }
