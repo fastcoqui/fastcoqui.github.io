@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:25:07Z",
+ "updated": "2026-12-28T18:23:56Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,38 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla still doesn’t know how much compute self-driving needs",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
+   "date": "2026-12-28T16:51:36Z",
+   "snippet": "Tesla has applied for two patents on a self-driving computer that can lose a chip and still bring the car to a safe stop. Tesla says AI4, the computer in the cars it sells today…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2019/04/Screen-Shot-2019-04-22-at-2.48.22-PM-1-e1555961353311.jpg?quality=82&#038;strip=all&#038;w=1587"
+  },
+  {
+   "title": "Tesla Cybercab flips a decade-long bear who said the stock was overvalued",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-cybercab-flips-decade-long-bear-stock-overvalued/",
+   "date": "2026-12-28T15:46:53Z",
+   "snippet": "Tesla Cybercab is perhaps Tesla’s most revolutionary project to date. But judging on the company’s past accomplishments, it is safe to see why many Tesla bulls are skeptical that…",
+   "image": null
+  },
+  {
+   "title": "Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions/",
+   "date": "2026-12-28T15:00:05Z",
+   "snippet": "Elon Musk is ending 2026 with a 25% hit rate on his Tesla predictions. We scored 28 claims he made over the last two years with a deadline of December 31, 2026, or earlier. Seven…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/elon-musk-tesla-meeting-1.jpg?quality=82&#038;strip=all&#038;w=1600"
+  },
+  {
+   "title": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+   "date": "2026-12-28T14:14:48Z",
+   "snippet": "Tesla (TSLA) has to deliver 483,900 vehicles in the fourth quarter just to match its annual delivery record. That record is from 2023. Wall Street’s consensus for Tesla’s Q4 2026…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&#038;strip=all&#038;w=1600"
+  },
   {
    "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
    "source": "Teslarati",
@@ -70,38 +102,6 @@
    "date": "2026-12-26T15:00:00Z",
    "snippet": "Roadster Stunt Arena started as a fan’s browser game. Tesla reached out to bring it to Arcade, and it even hides a secret race track. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/roadster-stunt-arena-backflip-hero.webp/a7fc1df61592cf5515ef18e3e3a5a887/roadster-stunt-arena-backflip-hero.jpg"
-  },
-  {
-   "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
-   "date": "2026-12-26T07:12:59Z",
-   "snippet": "Japan drops steering wheel and pedal rules on December 27, opening doors for Tesla Cybercab. The post Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel…",
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-autonomous-vehicle-japan-standards.jpg"
-  },
-  {
-   "title": "Tesla FSD V15.2 Release Notes (Update 2026.44.25.15)",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes",
-   "date": "2026-12-26T01:50:29Z",
-   "snippet": "We take a look at the release notes and what's new in Tesla update 2026.44.25.15. Read More",
-   "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/tap-to-go.png/f7bf21c4a531c5aea057233608d41cfb/tap-to-go.jpg"
-  },
-  {
-   "title": "Tesla Updates Semi Software With Update 2026.44.25.9",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5261/tesla-updates-tesla-semi-software-with-update-202644259",
-   "date": "2026-12-25T21:11:00Z",
-   "snippet": "Tesla Semi update 2026.44.25.9 adds scheduled cabin and battery preconditioning, set from Tesla for Business or the mobile app. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/semi/semi_84-1795014295.webp/2ec715780e2f7d77873f4dfd872fdfae/semi_84-1795014295.jpg"
-  },
-  {
-   "title": "Tesla Model S/X Get Improved Rear Camera With Holiday Update",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5260/tesla-model-sx-get-improved-rear-camera-with-holiday-update",
-   "date": "2026-12-25T20:15:00Z",
-   "snippet": "Tesla’s Holiday Update gives the Model S/X the Model 3/Y Camera app, with clear labels and a layout that clearly shows which camera you’re viewing. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-camera-app-rear-left-right-hero.webp/caeff877c3accaca9ec3a12263fbb214/tesla-camera-app-rear-left-right-hero.jpg"
   }
  ]
 }
