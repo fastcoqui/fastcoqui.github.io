@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:23:56Z",
+ "updated": "2026-12-29T02:43:27Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,54 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "What the Round Rock Cybercab police report reveals about the barrier crash",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/round-rock-cybercab-police-report-barrier-crash/",
+   "date": "2026-12-29T01:50:03Z",
+   "snippet": "The Round Rock Cybercab police report lists an unsafe lane change before the barrier crash. The post What the Round Rock Cybercab police report reveals about the barrier crash…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png"
+  },
+  {
+   "title": "Tesla Engineer: Better FSD Parking Orientation & Other Improvements Are Coming",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5270/tesla-engineer-better-fsd-parking-orientation-other-improvements-are-coming",
+   "date": "2026-12-28T22:50:00Z",
+   "snippet": "Tesla is working to predict parking orientation from farther away in FSD, after v15.2 testers reported last-minute flips. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-tap-to-drive-promo-video-hero-2.jpg/bb70a0493977da334aa24659d9f1ad1c/tesla-tap-to-drive-promo-video-hero-2.jpg"
+  },
+  {
+   "title": "Tesla FSD V15.2 Uses Cabin Camera to Detect Seat Occupancy",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5269/tesla-fsd-v152-uses-cabin-camera-to-detect-seat-occupancy",
+   "date": "2026-12-28T22:16:00Z",
+   "snippet": "FSD v15.2 appears to use the cabin camera to detect seat occupancy. A phone held over an empty seat set off a seatbelt warning. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/cabin-preview.webp/5b38b428e0db56cd1f265d6c37f9f239/cabin-preview.jpg"
+  },
+  {
+   "title": "Tesla Cybercab to Get Grab Bars for Easier Entry and Exit",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5268/tesla-cybercab-to-get-grab-bars-for-easier-entry-and-exit",
+   "date": "2026-12-28T21:29:00Z",
+   "snippet": "Tesla is finishing work on Cybercab grab bars, which build on wheelchair-height seats, butterfly doors, Braille door handles, and other accessibility features. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-cybercab-accessibility-grab-bars-1.webp/f108fc3c22ee08bf468beba91673df19/tesla-cybercab-accessibility-grab-bars-1.jpg"
+  },
+  {
+   "title": "Tesla FSD Launches in Sweden, Coming Soon to the Middle East",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5267/tesla-fsd-launches-in-sweden-coming-soon-to-the-middle-east",
+   "date": "2026-12-28T19:57:00Z",
+   "snippet": "FSD is rolling out in Sweden, Europe’s 15th market, and is coming soon to Saudi Arabia, its first in the Middle East. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-saudi-arabia-hero-riyadh-night.webp/7e43256e4841b93689238e8fcf930527/tesla-fsd-saudi-arabia-hero-riyadh-night.jpg"
+  },
+  {
+   "title": "MotorTrend slaps Tesla FSD with addiction warning",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/motortrend-ed-loh-tesla-fsd-model-y/",
+   "date": "2026-12-28T18:32:38Z",
+   "snippet": "MotorTrend's Ed Loh says he is addicted to Tesla FSD after 8,000 Model Y miles. The post MotorTrend slaps Tesla FSD with addiction warning appeared first on TESLARATI .",
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-model-y-fsd-supervised-visualization-hands-off-wheel.jpg"
+  },
   {
    "title": "Tesla still doesn’t know how much compute self-driving needs",
    "source": "Electrek",
@@ -54,54 +102,6 @@
    "date": "2026-12-27T16:00:00Z",
    "snippet": "Tests show FSD v15.2 cuts Reality View lag by about 18%, while road signs, lane markings, and buildings look sharper. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-v15-2-reality-view-graphics-15-0-1-vs-15-2-hero.jpg/0349a4d481f4a9c0e86e14e79b339fbd/tesla-fsd-v15-2-reality-view-graphics-15-0-1-vs-15-2-hero.jpg"
-  },
-  {
-   "title": "First Look at Grok FSD Voice Controls in V15.2 [VIDEOS]",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos",
-   "date": "2026-12-26T23:47:00Z",
-   "snippet": "FSD v15.2 lets you start Self-Driving, change routes and adjust speed profiles by talking to Grok. See it in action. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v15-2-grok-controls-hero-parking-lot.webp/11b4c233d81f0bdcb57668189875e9b9/fsd-v15-2-grok-controls-hero-parking-lot.jpg"
-  },
-  {
-   "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
-   "date": "2026-12-26T22:50:01Z",
-   "snippet": "Teslarati video gives a first look at Tesla Tap to Go picking a Supercharger stall. The post Tesla Tap to Go first look shows drivers picking a Supercharger stall appeared first…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
-  },
-  {
-   "title": "First Look: New Parking Options and Parking Direction in Reality View With FSD V15.2",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5264/first-look-at-new-parking-options-and-parking-direction-in-reality-view-with-fsd-v152-videos",
-   "date": "2026-12-26T21:32:00Z",
-   "snippet": "See Tesla’s new Tap to Go in action. FSD v15.2 lets you pick any parking spot in Reality View and choose to back in or pull in. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-v15-2-tap-to-go-hero-parking-lot.webp/406ec6a9cfdb87a93db72eecf9967993/fsd-v15-2-tap-to-go-hero-parking-lot.jpg"
-  },
-  {
-   "title": "Tesla Releases FSD V15.2 With Tap-to-Drive and Grok FSD Controls",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls",
-   "date": "2026-12-26T19:50:00Z",
-   "snippet": "FSD v15.2 adds Tap to Go in Reality View and lets Grok start Self-Driving, change speed profiles, and adjust your route. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-tap-to-drive-promo-video-hero-2.jpg/bb70a0493977da334aa24659d9f1ad1c/tesla-tap-to-drive-promo-video-hero-2.jpg"
-  },
-  {
-   "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/",
-   "date": "2026-12-26T16:56:27Z",
-   "snippet": "Tesla FSD turns Grok into a professional chauffeur while adding garage parking orientation for owners. The post Tesla FSD turns Grok into a professional chauffeur and adds garage…",
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-fsd-v15-2-start-self-driving-grok-release-notes.jpg"
-  },
-  {
-   "title": "How a Fan’s Roadster Game Ended Up in Every Tesla",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5262/how-a-fans-roadster-game-ended-up-in-every-tesla",
-   "date": "2026-12-26T15:00:00Z",
-   "snippet": "Roadster Stunt Arena started as a fan’s browser game. Tesla reached out to bring it to Arcade, and it even hides a secret race track. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/roadster-stunt-arena-backflip-hero.webp/a7fc1df61592cf5515ef18e3e3a5a887/roadster-stunt-arena-backflip-hero.jpg"
   }
  ]
 }
