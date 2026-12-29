@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:43:27Z",
+ "updated": "2026-12-29T19:29:38Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,54 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla FSD V15.2.1 Coming Before New Year With Speed & Parking Improvements",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5271/tesla-fsd-v1521-coming-before-new-year-with-speed-parking-improvements",
+   "date": "2026-12-29T19:06:00Z",
+   "snippet": "Tesla has finalized FSD v15.2.1, with speed and parking improvements arriving for early access testers before the new year. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-v15-2-1-coming-soon-hero-watermarked.webp/ad8e93181b5620457a12b0c7bc03da44/tesla-fsd-v15-2-1-coming-soon-hero-watermarked.jpg"
+  },
+  {
+   "title": "The Investigation Into Tesla's Door Handles Now Covers Nearly Every Tesla Sold In America",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/820354/tesla-door-handle-probe-expanded/",
+   "date": "2026-12-29T18:41:00Z",
+   "snippet": "The NHTSA is looking into whether Tesla's electronic door handles pose a safety risk.",
+   "image": "https://cdn.motor1.com/images/mgl/AkOYZN/s3/tesla-family-group-photo-charging-hero.jpg"
+  },
+  {
+   "title": "The Tesla Cybercab Won Me Over. But It Still Makes Me Uneasy",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/819953/tesla-cybercabs-take-over-austin/",
+   "date": "2026-12-29T17:09:06Z",
+   "snippet": "The Cybercabs are already part of everyday life in Austin, but plenty of questions remain unanswered.",
+   "image": "https://cdn.motor1.com/images/mgl/ojEA6q/s3/tesla-cybercabs-in-austin.jpg"
+  },
+  {
+   "title": "Tesla is already improving its Tap to Park feature among other complaints",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
+   "date": "2026-12-29T16:16:25Z",
+   "snippet": "Tesla is already improving its Tap to Park feature, which rolled out with Full Self-Driving version 15.2 on Christmas night, Director of Engineering for FSD and Robotaxi, Phil…",
+   "image": null
+  },
+  {
+   "title": "Tesla bans Cybercab resale without its OK, but can buy it back anytime",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/",
+   "date": "2026-12-29T15:00:15Z",
+   "snippet": "You can buy a Tesla Cybercab for $29,990, but you can’t sell it without Tesla’s written permission. Break that rule and Tesla can shut the car down remotely and charge you at…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-Cybercab-orders.jpeg?quality=82&#038;strip=all&#038;w=1600"
+  },
+  {
+   "title": "NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/",
+   "date": "2026-12-29T14:14:55Z",
+   "snippet": "NHTSA has expanded its investigation into Tesla’s electronic door handles from 174,290 cars to an estimated 3.7 million. That’s nearly every Tesla on US roads. The agency has 34…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-Model-SX-Last-Run-Signature-matching-door-handles.jpg?quality=82&#038;strip=all&#038;w=1588"
+  },
   {
    "title": "What the Round Rock Cybercab police report reveals about the barrier crash",
    "source": "Teslarati",
@@ -54,54 +102,6 @@
    "date": "2026-12-28T18:32:38Z",
    "snippet": "MotorTrend's Ed Loh says he is addicted to Tesla FSD after 8,000 Model Y miles. The post MotorTrend slaps Tesla FSD with addiction warning appeared first on TESLARATI .",
    "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-model-y-fsd-supervised-visualization-hands-off-wheel.jpg"
-  },
-  {
-   "title": "Tesla still doesn’t know how much compute self-driving needs",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
-   "date": "2026-12-28T16:51:36Z",
-   "snippet": "Tesla has applied for two patents on a self-driving computer that can lose a chip and still bring the car to a safe stop. Tesla says AI4, the computer in the cars it sells today…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2019/04/Screen-Shot-2019-04-22-at-2.48.22-PM-1-e1555961353311.jpg?quality=82&#038;strip=all&#038;w=1587"
-  },
-  {
-   "title": "Tesla Cybercab flips a decade-long bear who said the stock was overvalued",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-cybercab-flips-decade-long-bear-stock-overvalued/",
-   "date": "2026-12-28T15:46:53Z",
-   "snippet": "Tesla Cybercab is perhaps Tesla’s most revolutionary project to date. But judging on the company’s past accomplishments, it is safe to see why many Tesla bulls are skeptical that…",
-   "image": null
-  },
-  {
-   "title": "Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions/",
-   "date": "2026-12-28T15:00:05Z",
-   "snippet": "Elon Musk is ending 2026 with a 25% hit rate on his Tesla predictions. We scored 28 claims he made over the last two years with a deadline of December 31, 2026, or earlier. Seven…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/elon-musk-tesla-meeting-1.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
-   "date": "2026-12-28T14:14:48Z",
-   "snippet": "Tesla (TSLA) has to deliver 483,900 vehicles in the fourth quarter just to match its annual delivery record. That record is from 2023. Wall Street’s consensus for Tesla’s Q4 2026…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2016/03/img_1665-e1457955946161.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
-   "date": "2026-12-27T18:39:05Z",
-   "snippet": "A Cybercab owner shows his car driving off to charge while he walks his dog. The post Tesla Cybercab owner shows the car driving off solo, hinting at Musk’s car sharing pitch…",
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-cybercab-gold-robotaxi-shared-fleet-earnings.jpg"
-  },
-  {
-   "title": "Tesla FSD V15.2 Cuts Reality View Lag and Improves Graphics",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5266/tesla-fsd-v152-cuts-reality-view-lag-and-improves-graphics",
-   "date": "2026-12-27T16:00:00Z",
-   "snippet": "Tests show FSD v15.2 cuts Reality View lag by about 18%, while road signs, lane markings, and buildings look sharper. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-v15-2-reality-view-graphics-15-0-1-vs-15-2-hero.jpg/0349a4d481f4a9c0e86e14e79b339fbd/tesla-fsd-v15-2-reality-view-graphics-15-0-1-vs-15-2-hero.jpg"
   }
  ]
 }
