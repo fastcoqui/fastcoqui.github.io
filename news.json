@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:29:38Z",
+ "updated": "2026-12-30T01:04:47Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,22 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Musk Says MKBHD Has His Tesla Cybercab: Time to Shave?",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5273/musk-says-mkbhd-has-his-tesla-cybercab-time-to-shave",
+   "date": "2026-12-29T20:35:00Z",
+   "snippet": "Musk says MKBHD has his Cybercab before 2027, meaning Tesla met the bet’s terms. Will Marques shave his head on camera? Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/mkbhd-spotted-cybercab-delivery-1798582695.webp/d57f24518e4e6948dbdcb62205862d0d/mkbhd-spotted-cybercab-delivery-1798582695.jpg"
+  },
+  {
+   "title": "NHTSA's Door Handle Probe Now Covers Nearly Every Tesla",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5272/nhtsas-door-handle-probe-now-covers-nearly-every-tesla",
+   "date": "2026-12-29T20:15:00Z",
+   "snippet": "NHTSA now covers about 3.7 million Teslas in its probe into door handles that fail when the 12V battery dies, citing 29 alleged entrapments. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/model-3/0x0-model-3_17.jpg/33091429550ee4d20456c9dfc11ce3a5/0x0-model-3_17.jpg"
+  },
   {
    "title": "Tesla FSD V15.2.1 Coming Before New Year With Speed & Parking Improvements",
    "source": "Not a Tesla App",
@@ -86,22 +102,6 @@
    "date": "2026-12-28T21:29:00Z",
    "snippet": "Tesla is finishing work on Cybercab grab bars, which build on wheelchair-height seats, butterfly doors, Braille door handles, and other accessibility features. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-cybercab-accessibility-grab-bars-1.webp/f108fc3c22ee08bf468beba91673df19/tesla-cybercab-accessibility-grab-bars-1.jpg"
-  },
-  {
-   "title": "Tesla FSD Launches in Sweden, Coming Soon to the Middle East",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5267/tesla-fsd-launches-in-sweden-coming-soon-to-the-middle-east",
-   "date": "2026-12-28T19:57:00Z",
-   "snippet": "FSD is rolling out in Sweden, Europe’s 15th market, and is coming soon to Saudi Arabia, its first in the Middle East. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-saudi-arabia-hero-riyadh-night.webp/7e43256e4841b93689238e8fcf930527/tesla-fsd-saudi-arabia-hero-riyadh-night.jpg"
-  },
-  {
-   "title": "MotorTrend slaps Tesla FSD with addiction warning",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/motortrend-ed-loh-tesla-fsd-model-y/",
-   "date": "2026-12-28T18:32:38Z",
-   "snippet": "MotorTrend's Ed Loh says he is addicted to Tesla FSD after 8,000 Model Y miles. The post MotorTrend slaps Tesla FSD with addiction warning appeared first on TESLARATI .",
-   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-model-y-fsd-supervised-visualization-hands-off-wheel.jpg"
   }
  ]
 }
