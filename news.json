@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:04:47Z",
+ "updated": "2026-12-30T11:28:35Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -8,7 +8,23 @@
  ],
  "items": [
   {
-   "title": "Musk Says MKBHD Has His Tesla Cybercab: Time to Shave?",
+   "title": "Tesla FSD is getting a home charger destination option",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-fsd-home-charger-option/",
+   "date": "2026-12-30T09:13:52Z",
+   "snippet": "Phil Duan says Tesla FSD will get a home charger option, with no timing given. The post Tesla FSD is getting a home charger destination option appeared first on TESLARATI .",
+   "image": null
+  },
+  {
+   "title": "The Tesla Cybercab Tops Out At 50 MPH, New Owner Claims",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/820414/tesla-cybercab-top-speed-limited-weather/",
+   "date": "2026-12-30T08:41:51Z",
+   "snippet": "YouTuber Marques Brownlee is the third private Tesla Cybercab owner, and he has some interesting insights.",
+   "image": "https://cdn.motor1.com/images/mgl/OoZvLB/s3/tesla-cybercab-robotaxi.jpg"
+  },
+  {
+   "title": "Marques Brownlee (MKBHD) Shares Details of His New Tesla Cybercab [VIDEO]",
    "source": "Not a Tesla App",
    "link": "https://www.notateslaapp.com/news/5273/musk-says-mkbhd-has-his-tesla-cybercab-time-to-shave",
    "date": "2026-12-29T20:35:00Z",
@@ -86,22 +102,6 @@
    "date": "2026-12-28T22:50:00Z",
    "snippet": "Tesla is working to predict parking orientation from farther away in FSD, after v15.2 testers reported last-minute flips. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-tap-to-drive-promo-video-hero-2.jpg/bb70a0493977da334aa24659d9f1ad1c/tesla-tap-to-drive-promo-video-hero-2.jpg"
-  },
-  {
-   "title": "Tesla FSD V15.2 Uses Cabin Camera to Detect Seat Occupancy",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5269/tesla-fsd-v152-uses-cabin-camera-to-detect-seat-occupancy",
-   "date": "2026-12-28T22:16:00Z",
-   "snippet": "FSD v15.2 appears to use the cabin camera to detect seat occupancy. A phone held over an empty seat set off a seatbelt warning. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/cabin-preview.webp/5b38b428e0db56cd1f265d6c37f9f239/cabin-preview.jpg"
-  },
-  {
-   "title": "Tesla Cybercab to Get Grab Bars for Easier Entry and Exit",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5268/tesla-cybercab-to-get-grab-bars-for-easier-entry-and-exit",
-   "date": "2026-12-28T21:29:00Z",
-   "snippet": "Tesla is finishing work on Cybercab grab bars, which build on wheelchair-height seats, butterfly doors, Braille door handles, and other accessibility features. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-cybercab-accessibility-grab-bars-1.webp/f108fc3c22ee08bf468beba91673df19/tesla-cybercab-accessibility-grab-bars-1.jpg"
   }
  ]
 }
