@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:28:35Z",
+ "updated": "2026-12-30T18:55:41Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,30 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Cybercab will open up to pets, not just service animals, Musk says",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
+   "date": "2026-12-30T17:23:53Z",
+   "snippet": "Elon Musk says Tesla will adjust its terms so riders can bring pets in Cybercabs. The post Tesla Cybercab will open up to pets, not just service animals, Musk says appeared first…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2764.png"
+  },
+  {
+   "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+   "date": "2026-12-30T16:08:42Z",
+   "snippet": "Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX engineers had been…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/01/Elon-Musk-self-dealing-Tesla-Spa.jpg?quality=82&#038;strip=all&#038;w=1600"
+  },
+  {
+   "title": "Tesla Cybercab won’t drive on highways or below 28°F, MKBHD says",
+   "source": "Electrek",
+   "link": "https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/",
+   "date": "2026-12-30T15:18:28Z",
+   "snippet": "Marques Brownlee (MKBHD) now owns a Tesla Cybercab, and he says Tesla told him the $29,990 two-seater won’t take highways, go over 50 mph, or drive in heavy rain or below 28°F…",
+   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/Tesla-Cybercab-hero.jpg?quality=82&#038;strip=all&#038;w=1600"
+  },
   {
    "title": "Tesla FSD is getting a home charger destination option",
    "source": "Teslarati",
@@ -78,30 +102,6 @@
    "date": "2026-12-29T15:00:15Z",
    "snippet": "You can buy a Tesla Cybercab for $29,990, but you can’t sell it without Tesla’s written permission. Break that rule and Tesla can shut the car down remotely and charge you at…",
    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-Cybercab-orders.jpeg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/",
-   "date": "2026-12-29T14:14:55Z",
-   "snippet": "NHTSA has expanded its investigation into Tesla’s electronic door handles from 174,290 cars to an estimated 3.7 million. That’s nearly every Tesla on US roads. The agency has 34…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/04/Tesla-Model-SX-Last-Run-Signature-matching-door-handles.jpg?quality=82&#038;strip=all&#038;w=1588"
-  },
-  {
-   "title": "What the Round Rock Cybercab police report reveals about the barrier crash",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/round-rock-cybercab-police-report-barrier-crash/",
-   "date": "2026-12-29T01:50:03Z",
-   "snippet": "The Round Rock Cybercab police report lists an unsafe lane change before the barrier crash. The post What the Round Rock Cybercab police report reveals about the barrier crash…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f440.png"
-  },
-  {
-   "title": "Tesla Engineer: Better FSD Parking Orientation & Other Improvements Are Coming",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5270/tesla-engineer-better-fsd-parking-orientation-other-improvements-are-coming",
-   "date": "2026-12-28T22:50:00Z",
-   "snippet": "Tesla is working to predict parking orientation from farther away in FSD, after v15.2 testers reported last-minute flips. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-tap-to-drive-promo-video-hero-2.jpg/bb70a0493977da334aa24659d9f1ad1c/tesla-tap-to-drive-promo-video-hero-2.jpg"
   }
  ]
 }
