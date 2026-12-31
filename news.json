@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:48:04Z",
+ "updated": "2026-12-31T11:49:27Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,22 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Is Now Selling A Track-Optimized Wheel Option For The Refreshed Model 3 Performance",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/820548/tesla-model-3-highland-track-wheel-pack/",
+   "date": "2026-12-31T07:20:39Z",
+   "snippet": "The tires are custom-ordered from Pirelli, and every delivery takes between two to three months.",
+   "image": "https://cdn.motor1.com/images/mgl/y2GQAe/s3/2024-tesla-model-3-performance.jpg"
+  },
+  {
+   "title": "Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-consumer-reports-owner-satisfaction/",
+   "date": "2026-12-31T00:56:58Z",
+   "snippet": "Tesla topped the Consumer Reports owner satisfaction ranking with 86% saying they would buy again. The post Tesla tops Consumer Reports owner satisfaction ranking as Musk says…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2764.png"
+  },
   {
    "title": "Tesla FSD Hits Speed Bump in Austria Despite EU Approval",
    "source": "Not a Tesla App",
@@ -86,22 +102,6 @@
    "date": "2026-12-30T09:13:52Z",
    "snippet": "Phil Duan says Tesla FSD will get a home charger option, with no timing given. The post Tesla FSD is getting a home charger destination option appeared first on TESLARATI .",
    "image": null
-  },
-  {
-   "title": "The Tesla Cybercab Tops Out At 50 MPH, New Owner Claims",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/820414/tesla-cybercab-top-speed-limited-weather/",
-   "date": "2026-12-30T08:41:51Z",
-   "snippet": "YouTuber Marques Brownlee is the third private Tesla Cybercab owner, and he has some interesting insights.",
-   "image": "https://cdn.motor1.com/images/mgl/OoZvLB/s3/tesla-cybercab-robotaxi.jpg"
-  },
-  {
-   "title": "Marques Brownlee (MKBHD) Shares Details of His New Tesla Cybercab [VIDEO]",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5273/musk-says-mkbhd-has-his-tesla-cybercab-time-to-shave",
-   "date": "2026-12-29T20:35:00Z",
-   "snippet": "Musk says MKBHD has his Cybercab before 2027, meaning Tesla met the bet’s terms. Will Marques shave his head on camera? Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/mkbhd-spotted-cybercab-delivery-1798582695.webp/d57f24518e4e6948dbdcb62205862d0d/mkbhd-spotted-cybercab-delivery-1798582695.jpg"
   }
  ]
 }
