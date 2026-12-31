@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:49:27Z",
+ "updated": "2026-12-31T19:22:01Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,30 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+   "date": "2026-12-31T16:52:33Z",
+   "snippet": "Tesla unveiled Optimus Gen 3 running autonomously on onboard cameras and compute without any teleoperation. The post Tesla flexes Optimus Gen 3 autonomy with soccer demo as…",
+   "image": "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-optimus-gen-3-carrying-couch.jpg"
+  },
+  {
+   "title": "Tesla Is Now Building Over A Million Cars Per Year In China",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/820541/tesla-china-one-million-cars/",
+   "date": "2026-12-31T15:46:38Z",
+   "snippet": "Gigafactory Shanghai is pumping out a car every 31 seconds, propped up by surging made-in-China EV exports.",
+   "image": "https://cdn.motor1.com/images/mgl/AkOYL9/s3/tesla-china-evs-hero.jpg"
+  },
+  {
+   "title": "Tesla Q4 2026 Deliveries: What to Expect on Jan. 2",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2",
+   "date": "2026-12-31T14:00:00Z",
+   "snippet": "Tesla reports Q4 2026 deliveries Jan. 2. Analysts expect 481,871 vehicles and 16.8 GWh of storage, just short of the annual record. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/multiple-models/group_66.jpg/7620b55782eff45301d6a20b7e036258/group_66.jpg"
+  },
   {
    "title": "Tesla Is Now Selling A Track-Optimized Wheel Option For The Refreshed Model 3 Performance",
    "source": "InsideEVs",
@@ -22,6 +46,14 @@
    "date": "2026-12-31T00:56:58Z",
    "snippet": "Tesla topped the Consumer Reports owner satisfaction ranking with 86% saying they would buy again. The post Tesla tops Consumer Reports owner satisfaction ranking as Musk says…",
    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2764.png"
+  },
+  {
+   "title": "Tesla FSD v15.2.1 Release Notes (Update 2026.44.25.16)",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/software-updates/version/2026.44.25.16/release-notes",
+   "date": "2026-12-30T23:59:07Z",
+   "snippet": "We take a look at the release notes and what's new in Tesla update 2026.44.25.16. Read More",
+   "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/fsd-supervised-v1513.png/46eba2170f0d229861649f64e5bddf84/fsd-supervised-v1513.jpg"
   },
   {
    "title": "Tesla FSD Hits Speed Bump in Austria Despite EU Approval",
@@ -70,38 +102,6 @@
    "date": "2026-12-30T19:44:00Z",
    "snippet": "Tesla says FSD v14 is coming soon to Malaysia and Thailand, and Saudi Arabia is on the horizon as well. Here's every country with FSD access. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-malaysia-thailand-approval-hero.jpg/f26a98836cd9b1fc960c9f5f7b9642f8/tesla-fsd-malaysia-thailand-approval-hero.jpg"
-  },
-  {
-   "title": "Tesla Cybercab will open up to pets, not just service animals, Musk says",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
-   "date": "2026-12-30T17:23:53Z",
-   "snippet": "Elon Musk says Tesla will adjust its terms so riders can bring pets in Cybercabs. The post Tesla Cybercab will open up to pets, not just service animals, Musk says appeared first…",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2764.png"
-  },
-  {
-   "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
-   "date": "2026-12-30T16:08:42Z",
-   "snippet": "Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX engineers had been…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/01/Elon-Musk-self-dealing-Tesla-Spa.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla Cybercab won’t drive on highways or below 28°F, MKBHD says",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/",
-   "date": "2026-12-30T15:18:28Z",
-   "snippet": "Marques Brownlee (MKBHD) now owns a Tesla Cybercab, and he says Tesla told him the $29,990 two-seater won’t take highways, go over 50 mph, or drive in heavy rain or below 28°F…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/02/Tesla-Cybercab-hero.jpg?quality=82&#038;strip=all&#038;w=1600"
-  },
-  {
-   "title": "Tesla FSD is getting a home charger destination option",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-fsd-home-charger-option/",
-   "date": "2026-12-30T09:13:52Z",
-   "snippet": "Phil Duan says Tesla FSD will get a home charger option, with no timing given. The post Tesla FSD is getting a home charger destination option appeared first on TESLARATI .",
-   "image": null
   }
  ]
 }
