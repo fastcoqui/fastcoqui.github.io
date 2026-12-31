@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:55:41Z",
+ "updated": "2026-12-31T00:48:04Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,54 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla FSD Hits Speed Bump in Austria Despite EU Approval",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5279/tesla-fsd-hits-speed-bump-in-austria-despite-eu-approval",
+   "date": "2026-12-30T22:33:00Z",
+   "snippet": "Austria says EU approval won’t be enough for Tesla FSD on its roads, and national rules must change first. Here’s where it works in Europe. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-austria-hero.webp/e119e908c9d25b3b9a730ee2b321bbb3/tesla-fsd-austria-hero.jpg"
+  },
+  {
+   "title": "Tesla's Giga Shanghai Builds 1M Cars in a Year for the First Time",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5278/teslas-giga-shanghai-builds-1m-cars-in-a-year-for-the-first-time",
+   "date": "2026-12-30T22:14:00Z",
+   "snippet": "Giga Shanghai built 1 million cars in 364 days, as exports more than doubled and passed half its output. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/giga-shanghai-1-million-vehicles-produced.webp/deef4a93b214f3c5b38769a08b120b4b/giga-shanghai-1-million-vehicles-produced.jpg"
+  },
+  {
+   "title": "Tesla FSD V15.2.1 to Add Home Charger Parking Option That Will Back Your Vehicle In",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5277/tesla-fsd-v1521-will-include-a-new-home-charger-option-that-will-back-your-vehicle-in",
+   "date": "2026-12-30T21:23:00Z",
+   "snippet": "A Tesla engineer confirms FSD will get a home charger parking option in v15.2.1, building on v15.2’s Home Garage and back-in parking. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-4.webp/168662ea4b64a169ee2bcc8c8c8b7447/tesla-reality-view-4.jpg"
+  },
+  {
+   "title": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
+   "source": "InsideEVs",
+   "link": "https://insideevs.com/news/820517/tesla-cybercab-first-owner-impressions/",
+   "date": "2026-12-30T20:52:10Z",
+   "snippet": "The first private Tesla Cybercab owners have had some time to live with their cars. Here's how robotaxi ownership is going.",
+   "image": "https://cdn.motor1.com/images/mgl/3WBb3A/s3/tesla-customer-takes-delivery-of-cybercab.jpg"
+  },
+  {
+   "title": "Tesla Robotaxi to Become First to Allow Pets on Autonomous Rides",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5276/tesla-robotaxi-to-become-first-to-allow-pets-on-autonomous-rides",
+   "date": "2026-12-30T20:48:00Z",
+   "snippet": "Musk says Tesla's Robotaxi service will allow pets soon, which rivals Waymo and Zoox don't do. Cleaning fees still apply. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-robotaxi-cybercab-pets-hero.webp/bac156357fdb66640215473f6429fc3a/tesla-robotaxi-cybercab-pets-hero.jpg"
+  },
+  {
+   "title": "Tesla FSD Approved in 3 New Countries in Asia & Middle East",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5275/tesla-fsd-approved-in-3-new-countries-in-asia-middle-east",
+   "date": "2026-12-30T19:44:00Z",
+   "snippet": "Tesla says FSD v14 is coming soon to Malaysia and Thailand, and Saudi Arabia is on the horizon as well. Here's every country with FSD access. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-malaysia-thailand-approval-hero.jpg/f26a98836cd9b1fc960c9f5f7b9642f8/tesla-fsd-malaysia-thailand-approval-hero.jpg"
+  },
   {
    "title": "Tesla Cybercab will open up to pets, not just service animals, Musk says",
    "source": "Teslarati",
@@ -54,54 +102,6 @@
    "date": "2026-12-29T20:35:00Z",
    "snippet": "Musk says MKBHD has his Cybercab before 2027, meaning Tesla met the bet’s terms. Will Marques shave his head on camera? Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/mkbhd-spotted-cybercab-delivery-1798582695.webp/d57f24518e4e6948dbdcb62205862d0d/mkbhd-spotted-cybercab-delivery-1798582695.jpg"
-  },
-  {
-   "title": "NHTSA's Door Handle Probe Now Covers Nearly Every Tesla",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5272/nhtsas-door-handle-probe-now-covers-nearly-every-tesla",
-   "date": "2026-12-29T20:15:00Z",
-   "snippet": "NHTSA now covers about 3.7 million Teslas in its probe into door handles that fail when the 12V battery dies, citing 29 alleged entrapments. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/model-3/0x0-model-3_17.jpg/33091429550ee4d20456c9dfc11ce3a5/0x0-model-3_17.jpg"
-  },
-  {
-   "title": "Tesla FSD V15.2.1 Coming Before New Year With Speed & Parking Improvements",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5271/tesla-fsd-v1521-coming-before-new-year-with-speed-parking-improvements",
-   "date": "2026-12-29T19:06:00Z",
-   "snippet": "Tesla has finalized FSD v15.2.1, with speed and parking improvements arriving for early access testers before the new year. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-v15-2-1-coming-soon-hero-watermarked.webp/ad8e93181b5620457a12b0c7bc03da44/tesla-fsd-v15-2-1-coming-soon-hero-watermarked.jpg"
-  },
-  {
-   "title": "The Investigation Into Tesla's Door Handles Now Covers Nearly Every Tesla Sold In America",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/820354/tesla-door-handle-probe-expanded/",
-   "date": "2026-12-29T18:41:00Z",
-   "snippet": "The NHTSA is looking into whether Tesla's electronic door handles pose a safety risk.",
-   "image": "https://cdn.motor1.com/images/mgl/AkOYZN/s3/tesla-family-group-photo-charging-hero.jpg"
-  },
-  {
-   "title": "The Tesla Cybercab Won Me Over. But It Still Makes Me Uneasy",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/819953/tesla-cybercabs-take-over-austin/",
-   "date": "2026-12-29T17:09:06Z",
-   "snippet": "The Cybercabs are already part of everyday life in Austin, but plenty of questions remain unanswered.",
-   "image": "https://cdn.motor1.com/images/mgl/ojEA6q/s3/tesla-cybercabs-in-austin.jpg"
-  },
-  {
-   "title": "Tesla is already improving its Tap to Park feature among other complaints",
-   "source": "Teslarati",
-   "link": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
-   "date": "2026-12-29T16:16:25Z",
-   "snippet": "Tesla is already improving its Tap to Park feature, which rolled out with Full Self-Driving version 15.2 on Christmas night, Director of Engineering for FSD and Robotaxi, Phil…",
-   "image": null
-  },
-  {
-   "title": "Tesla bans Cybercab resale without its OK, but can buy it back anytime",
-   "source": "Electrek",
-   "link": "https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/",
-   "date": "2026-12-29T15:00:15Z",
-   "snippet": "You can buy a Tesla Cybercab for $29,990, but you can’t sell it without Tesla’s written permission. Break that rule and Tesla can shut the car down remotely and charge you at…",
-   "image": "https://electrek.co/wp-content/uploads/sites/3/2026/11/Tesla-Cybercab-orders.jpeg?quality=82&#038;strip=all&#038;w=1600"
   }
  ]
 }
