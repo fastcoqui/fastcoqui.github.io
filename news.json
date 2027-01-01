@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:05:13Z",
+ "updated": "2027-01-01T21:54:48Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,22 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla Patents Hybrid Wireless Charging System",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5285/tesla-patents-hybrid-wireless-charging-system",
+   "date": "2027-01-01T21:31:00Z",
+   "snippet": "A new Tesla patent describes a wireless charger that switches modes when a car parks off-center, a fix that could help Robotaxis charge on their own. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-wireless-charging-patent-hero.webp/e131533a954755f76c8aff801c71cebc/tesla-wireless-charging-patent-hero.jpg"
+  },
+  {
+   "title": "Tesla seat patent reveals a quieter way to build cars faster",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-seat-patent-wiring-assembly/",
+   "date": "2027-01-01T20:05:05Z",
+   "snippet": "Tesla seat patent shows wiring built into the frame to save manufacturing time and cost The post Tesla seat patent reveals a quieter way to build cars faster appeared first on…",
+   "image": "https://www.teslarati.com/wp-content/uploads/2027/01/tesla-seat-patent-integrated-electrical-distribution-conductors.jpg"
+  },
   {
    "title": "Tesla FSD Will Soon Honk at Other Drivers and Pedestrians",
    "source": "Not a Tesla App",
@@ -86,22 +102,6 @@
    "date": "2026-12-30T23:59:07Z",
    "snippet": "We take a look at the release notes and what's new in Tesla update 2026.44.25.16. Read More",
    "image": "https://www.notateslaapp.com/img/paths/images/tesla-car-updates/2026.44/fsd-supervised-v1513.png/46eba2170f0d229861649f64e5bddf84/fsd-supervised-v1513.jpg"
-  },
-  {
-   "title": "Tesla FSD Hits Speed Bump in Austria Despite EU Approval",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5279/tesla-fsd-hits-speed-bump-in-austria-despite-eu-approval",
-   "date": "2026-12-30T22:33:00Z",
-   "snippet": "Austria says EU approval won’t be enough for Tesla FSD on its roads, and national rules must change first. Here’s where it works in Europe. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-austria-hero.webp/e119e908c9d25b3b9a730ee2b321bbb3/tesla-fsd-austria-hero.jpg"
-  },
-  {
-   "title": "Tesla's Giga Shanghai Builds 1M Cars in a Year for the First Time",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5278/teslas-giga-shanghai-builds-1m-cars-in-a-year-for-the-first-time",
-   "date": "2026-12-30T22:14:00Z",
-   "snippet": "Giga Shanghai built 1 million cars in 364 days, as exports more than doubled and passed half its output. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/2026/giga-shanghai-1-million-vehicles-produced.webp/deef4a93b214f3c5b38769a08b120b4b/giga-shanghai-1-million-vehicles-produced.jpg"
   }
  ]
 }
