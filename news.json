@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:22:01Z",
+ "updated": "2027-01-01T01:05:13Z",
  "sources": [
   "Electrek",
   "Teslarati",
@@ -7,6 +7,38 @@
   "InsideEVs"
  ],
  "items": [
+  {
+   "title": "Tesla FSD Will Soon Honk at Other Drivers and Pedestrians",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5284/tesla-fsd-will-soon-honk-at-other-drivers-and-pedestrians",
+   "date": "2027-01-01T00:13:00Z",
+   "snippet": "Tesla’s AI chief says FSD will soon be able to honk at other drivers and pedestrians, giving it a way to communicate with the world around it. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-honk-hero.webp/bdcef5ae54347c2e05cd9ff1e627ba57/tesla-fsd-honk-hero.jpg"
+  },
+  {
+   "title": "Tesla Launches New Track Package for Model 3 Performance: Price & Specs",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5283/tesla-launches-new-track-package-for-model-3-performance-price-specs",
+   "date": "2026-12-31T22:47:00Z",
+   "snippet": "Tesla’s $4,950 Track Package adds Warp wheels and Pirelli Trofeo RS tires for the 2024+ Model 3 Performance, with a 2–3 month wait. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/shop/tesla-model-3-performance-pirelli-track-package-1.webp/d3e2c8b3d0955a1359038236fd2b4edf/tesla-model-3-performance-pirelli-track-package-1.jpg"
+  },
+  {
+   "title": "Tesla Unveils Optimus 3 Playing Soccer on Its Own [VIDEO]",
+   "source": "Not a Tesla App",
+   "link": "https://www.notateslaapp.com/news/5282/tesla-unveils-optimus-3-playing-soccer-on-its-own-video",
+   "date": "2026-12-31T22:22:00Z",
+   "snippet": "Tesla’s Optimus 3 plays 3 minutes of uncut, fully autonomous soccer, as the robot heads toward factory deployment in 2027. Read More",
+   "image": "https://www.notateslaapp.com/img/containers/article_images/optimus/tesla-optimus-3-soccer-demo-1.webp/3d4f580bf6e43bcfac742bb35dc12946/tesla-optimus-3-soccer-demo-1.jpg"
+  },
+  {
+   "title": "Tesla Tap to Go solved my biggest Full Self-Driving complaint",
+   "source": "Teslarati",
+   "link": "https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/",
+   "date": "2026-12-31T20:21:17Z",
+   "snippet": "Tesla’s new Tap to Go feature that was introduced with the Full Self-Driving v15.2 update solved what was previously my biggest complaint about the suite. I’ve had my Tesla for…",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f6a8.png"
+  },
   {
    "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
    "source": "Teslarati",
@@ -70,38 +102,6 @@
    "date": "2026-12-30T22:14:00Z",
    "snippet": "Giga Shanghai built 1 million cars in 364 days, as exports more than doubled and passed half its output. Read More",
    "image": "https://www.notateslaapp.com/img/containers/article_images/2026/giga-shanghai-1-million-vehicles-produced.webp/deef4a93b214f3c5b38769a08b120b4b/giga-shanghai-1-million-vehicles-produced.jpg"
-  },
-  {
-   "title": "Tesla FSD V15.2.1 to Add Home Charger Parking Option That Will Back Your Vehicle In",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5277/tesla-fsd-v1521-will-include-a-new-home-charger-option-that-will-back-your-vehicle-in",
-   "date": "2026-12-30T21:23:00Z",
-   "snippet": "A Tesla engineer confirms FSD will get a home charger parking option in v15.2.1, building on v15.2’s Home Garage and back-in parking. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-reality-view-4.webp/168662ea4b64a169ee2bcc8c8c8b7447/tesla-reality-view-4.jpg"
-  },
-  {
-   "title": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
-   "source": "InsideEVs",
-   "link": "https://insideevs.com/news/820517/tesla-cybercab-first-owner-impressions/",
-   "date": "2026-12-30T20:52:10Z",
-   "snippet": "The first private Tesla Cybercab owners have had some time to live with their cars. Here's how robotaxi ownership is going.",
-   "image": "https://cdn.motor1.com/images/mgl/3WBb3A/s3/tesla-customer-takes-delivery-of-cybercab.jpg"
-  },
-  {
-   "title": "Tesla Robotaxi to Become First to Allow Pets on Autonomous Rides",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5276/tesla-robotaxi-to-become-first-to-allow-pets-on-autonomous-rides",
-   "date": "2026-12-30T20:48:00Z",
-   "snippet": "Musk says Tesla's Robotaxi service will allow pets soon, which rivals Waymo and Zoox don't do. Cleaning fees still apply. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/robotaxi/tesla-robotaxi-cybercab-pets-hero.webp/bac156357fdb66640215473f6429fc3a/tesla-robotaxi-cybercab-pets-hero.jpg"
-  },
-  {
-   "title": "Tesla FSD Approved in 3 New Countries in Asia & Middle East",
-   "source": "Not a Tesla App",
-   "link": "https://www.notateslaapp.com/news/5275/tesla-fsd-approved-in-3-new-countries-in-asia-middle-east",
-   "date": "2026-12-30T19:44:00Z",
-   "snippet": "Tesla says FSD v14 is coming soon to Malaysia and Thailand, and Saudi Arabia is on the horizon as well. Here's every country with FSD access. Read More",
-   "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/tesla-fsd-malaysia-thailand-approval-hero.jpg/f26a98836cd9b1fc960c9f5f7b9642f8/tesla-fsd-malaysia-thailand-approval-hero.jpg"
   }
  ]
 }
